@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atoms — Fusion Web Design System</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { corePlugins: { preflight: false } };</script>
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/bold/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="atoms.css" />
+</head>
+<body>
+<div class="catalog-page">
+
+  <!-- Header -->
+  <div class="catalog-header">
+    <h1>Atoms <span style="color:var(--color-primary-500)">·</span> Fusion Web</h1>
+    <p>Primitive building blocks — all colors from <code style="font-size:var(--fs-xs);background:var(--bg-secondary);padding:2px 6px;border-radius:var(--radius-md);border:1px solid var(--border-primary)">tokens-web.json</code></p>
+  </div>
+
+  <!-- Nav -->
+  <nav class="catalog-nav">
+    <a href="index.html"><i class="ph ph-house"></i> Home</a>
+    <a href="atoms.html" class="active"><i class="ph ph-atom"></i> Atoms</a>
+    <a href="molecules.html"><i class="ph ph-circles-three-plus"></i> Molecules</a>
+    <a href="organisms.html"><i class="ph ph-tree-structure"></i> Organisms</a>
+    <a href="templates.html"><i class="ph ph-layout"></i> Templates</a>
+    <a href="pages.html"><i class="ph ph-browser"></i> Pages</a>
+  </nav>
+
+  <!-- ── COLOR PALETTE ── -->
+  <div class="section">
+    <div class="section-title">Color Palette</div>
+    <p class="section-desc">5 brand palettes × 10 shades · 4 semantic state colors · Light mode shown</p>
+
+    <div class="component-group">
+      <div class="component-label">Primary (Blue)</div>
+      <div class="demo-row" style="flex-wrap:wrap;gap:var(--space-3)">
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-primary-50)"></div><div class="swatch-name">50</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-primary-100)"></div><div class="swatch-name">100</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-primary-200)"></div><div class="swatch-name">200</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-primary-300)"></div><div class="swatch-name">300</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-primary-400)"></div><div class="swatch-name">400</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-primary-500)"></div><div class="swatch-name">500</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-primary-600)"></div><div class="swatch-name">600</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-primary-700)"></div><div class="swatch-name">700</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-primary-800)"></div><div class="swatch-name">800</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-primary-900)"></div><div class="swatch-name">900</div></div>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <div class="component-label">Secondary (Orange)</div>
+      <div class="demo-row" style="flex-wrap:wrap;gap:var(--space-3)">
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-secondary-50)"></div><div class="swatch-name">50</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-secondary-100)"></div><div class="swatch-name">100</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-secondary-200)"></div><div class="swatch-name">200</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-secondary-300)"></div><div class="swatch-name">300</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-secondary-400)"></div><div class="swatch-name">400</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-secondary-500)"></div><div class="swatch-name">500</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-secondary-600)"></div><div class="swatch-name">600</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-secondary-700)"></div><div class="swatch-name">700</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-secondary-800)"></div><div class="swatch-name">800</div></div>
+        <div class="swatch"><div class="swatch-color" style="background:var(--color-secondary-900)"></div><div class="swatch-name">900</div></div>
+      </div>
+    </div>
+
+    <div class="demo-grid demo-grid-4" style="gap:var(--space-4);margin-top:var(--space-4)">
+      <div>
+        <div class="component-label">Tertiary (Teal)</div>
+        <div class="demo-row" style="gap:var(--space-2)">
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-tertiary-50);height:24px"></div></div>
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-tertiary-300);height:24px"></div></div>
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-tertiary-500);height:24px"></div></div>
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-tertiary-700);height:24px"></div></div>
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-tertiary-900);height:24px"></div></div>
+        </div>
+      </div>
+      <div>
+        <div class="component-label">Quaternary (Red)</div>
+        <div class="demo-row" style="gap:var(--space-2)">
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-quaternary-50);height:24px"></div></div>
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-quaternary-300);height:24px"></div></div>
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-quaternary-500);height:24px"></div></div>
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-quaternary-700);height:24px"></div></div>
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-quaternary-900);height:24px"></div></div>
+        </div>
+      </div>
+      <div>
+        <div class="component-label">Quinary (Purple)</div>
+        <div class="demo-row" style="gap:var(--space-2)">
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-quinary-50);height:24px"></div></div>
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-quinary-300);height:24px"></div></div>
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-quinary-500);height:24px"></div></div>
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-quinary-700);height:24px"></div></div>
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-quinary-900);height:24px"></div></div>
+        </div>
+      </div>
+      <div>
+        <div class="component-label">State Colors</div>
+        <div class="demo-row" style="gap:var(--space-2)">
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-success-500);height:24px"></div><div class="swatch-name">Success</div></div>
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-warning-500);height:24px"></div><div class="swatch-name">Warning</div></div>
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-error-500);height:24px"></div><div class="swatch-name">Error</div></div>
+          <div class="swatch" style="min-width:32px"><div class="swatch-color" style="background:var(--color-info-500);height:24px"></div><div class="swatch-name">Info</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── TYPOGRAPHY ── -->
+  <div class="section">
+    <div class="section-title">Typography</div>
+    <p class="section-desc">Inter — Display through Label Small · All weights</p>
+
+    <div class="demo-col">
+      <div><span class="component-label" style="display:block;margin-bottom:var(--space-2)">Display / 60px</span>
+        <div class="text-display fw-bold text-primary" style="line-height:1.23">Fusion Design System</div></div>
+      <div><span class="component-label" style="display:block;margin-bottom:var(--space-2)">H1 / 44px · Bold</span>
+        <div class="text-h1 fw-bold text-primary">Build faster, ship smarter</div></div>
+      <div><span class="component-label" style="display:block;margin-bottom:var(--space-2)">H2 / 36px · SemiBold</span>
+        <div class="text-h2 fw-semibold text-primary">Component Catalog</div></div>
+      <div><span class="component-label" style="display:block;margin-bottom:var(--space-2)">H3 / 28px · Medium</span>
+        <div class="text-h3 fw-medium text-primary">Design tokens drive everything</div></div>
+      <div><span class="component-label" style="display:block;margin-bottom:var(--space-2)">H4 / 24px · Regular</span>
+        <div class="text-h4 fw-regular text-primary">Every spacing, color, and radius value is tokenized</div></div>
+      <div><span class="component-label" style="display:block;margin-bottom:var(--space-2)">H5 / 20px</span>
+        <div class="text-h5 fw-semibold text-primary">Consistent interfaces at scale</div></div>
+      <div><span class="component-label" style="display:block;margin-bottom:var(--space-2)">H6 / 18px</span>
+        <div class="text-h6 fw-semibold text-primary">Use CSS variables, never hardcode values</div></div>
+      <hr class="divider" />
+      <div><span class="component-label" style="display:block;margin-bottom:var(--space-2)">Body Large / 16px</span>
+        <div class="text-body-lg text-secondary">The Fusion Design System provides a complete set of primitives and semantic tokens for building cohesive product experiences across web and mobile.</div></div>
+      <div><span class="component-label" style="display:block;margin-bottom:var(--space-2)">Body Medium / 14px</span>
+        <div class="text-body-md text-secondary">Secondary text provides context without competing for attention with primary content. Used for descriptions, helper text, and metadata.</div></div>
+      <div><span class="component-label" style="display:block;margin-bottom:var(--space-2)">Body Small / 12px</span>
+        <div class="text-body-sm text-placeholder">Smallest body text. Use for captions, footnotes, and fine-print disclosures only.</div></div>
+      <hr class="divider" />
+      <div style="display:flex;gap:var(--space-6)">
+        <div><div class="component-label">Label Large</div><div class="text-label-lg fw-semibold text-primary">Checkout Now</div></div>
+        <div><div class="component-label">Label Medium</div><div class="text-label-md fw-medium text-secondary">View details</div></div>
+        <div><div class="component-label">Label Small</div><div class="text-label-sm fw-regular text-placeholder">12 items</div></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── BUTTONS ── -->
+  <div class="section">
+    <div class="section-title">Buttons</div>
+    <p class="section-desc">6 variants · 4 sizes · disabled & loading states</p>
+
+    <div class="component-group">
+      <div class="component-label">Variants</div>
+      <div class="demo-row">
+        <button class="btn btn-primary btn-md"><i class="ph ph-shopping-bag-open"></i> Primary</button>
+        <button class="btn btn-secondary btn-md"><i class="ph ph-fire"></i> Secondary</button>
+        <button class="btn btn-outline btn-md"><i class="ph ph-star"></i> Outline</button>
+        <button class="btn btn-ghost btn-md"><i class="ph ph-heart"></i> Ghost</button>
+        <button class="btn btn-neutral btn-md"><i class="ph ph-sliders"></i> Neutral</button>
+        <button class="btn btn-destructive btn-md"><i class="ph ph-trash"></i> Destructive</button>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <div class="component-label">Sizes</div>
+      <div class="demo-row" style="align-items:flex-end">
+        <button class="btn btn-primary btn-sm">Small</button>
+        <button class="btn btn-primary btn-md">Medium</button>
+        <button class="btn btn-primary btn-lg">Large</button>
+        <button class="btn btn-primary btn-xl">X-Large</button>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <div class="component-label">States</div>
+      <div class="demo-row">
+        <button class="btn btn-primary btn-md">Default</button>
+        <button class="btn btn-primary btn-md" disabled>Disabled</button>
+        <button class="btn btn-primary btn-md"><span class="btn-spinner"></span> Loading...</button>
+        <button class="btn btn-outline btn-md" disabled>Outline Disabled</button>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <div class="component-label">Icon Buttons</div>
+      <div class="demo-row">
+        <button class="btn btn-primary btn-icon btn-sm"><i class="ph ph-plus"></i></button>
+        <button class="btn btn-primary btn-icon btn-md"><i class="ph ph-shopping-cart"></i></button>
+        <button class="btn btn-outline btn-icon btn-md"><i class="ph ph-heart"></i></button>
+        <button class="btn btn-ghost btn-icon btn-md"><i class="ph ph-bell"></i></button>
+        <button class="btn btn-neutral btn-icon btn-md"><i class="ph ph-dots-three"></i></button>
+        <button class="btn btn-destructive btn-icon btn-md"><i class="ph ph-trash"></i></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── INPUTS ── -->
+  <div class="section">
+    <div class="section-title">Inputs</div>
+    <p class="section-desc">Text · Password · Search · Textarea · with icons and addon</p>
+
+    <div class="demo-grid demo-grid-2" style="gap:var(--space-5)">
+      <div class="input-wrap">
+        <label class="input-label">Full Name <span class="required">*</span></label>
+        <div class="input-addon-wrap">
+          <i class="ph ph-user input-addon-left"></i>
+          <input class="input" placeholder="Fernando Cruz" type="text" />
+        </div>
+        <span class="input-helper">Enter your legal full name</span>
+      </div>
+      <div class="input-wrap">
+        <label class="input-label">Email Address <span class="required">*</span></label>
+        <div class="input-addon-wrap has-right">
+          <i class="ph ph-envelope input-addon-left"></i>
+          <input class="input" placeholder="you@example.com" type="email" />
+          <i class="ph ph-check-circle input-addon-right" style="color:var(--color-success-500)"></i>
+        </div>
+      </div>
+      <div class="input-wrap">
+        <label class="input-label">Password <span class="required">*</span></label>
+        <div class="input-addon-wrap has-right">
+          <i class="ph ph-lock input-addon-left"></i>
+          <input class="input" placeholder="••••••••" type="password" />
+          <i class="ph ph-eye input-addon-right" id="togglePwd"></i>
+        </div>
+      </div>
+      <div class="input-wrap">
+        <label class="input-label">Error State</label>
+        <input class="input input-error" value="invalid@" type="email" />
+        <span class="input-error-msg"><i class="ph ph-warning"></i> Please enter a valid email</span>
+      </div>
+      <div class="input-wrap">
+        <label class="input-label">Disabled</label>
+        <input class="input" value="Cannot edit this" disabled />
+      </div>
+      <div class="input-wrap">
+        <label class="input-label">Phone Number</label>
+        <div class="input-group">
+          <div class="input-group-addon"><i class="ph ph-phone"></i>&nbsp;+62</div>
+          <input class="input" placeholder="812 3456 7890" type="tel" />
+        </div>
+      </div>
+      <div class="input-wrap" style="grid-column:span 2">
+        <label class="input-label">Message / Notes</label>
+        <textarea class="input" placeholder="Leave a note for the seller..." rows="4"></textarea>
+      </div>
+    </div>
+
+    <div class="component-group" style="margin-top:var(--space-6)">
+      <div class="component-label">Sizes</div>
+      <div class="demo-col">
+        <input class="input input-sm" placeholder="Small input" />
+        <input class="input" placeholder="Medium input (default)" />
+        <input class="input input-lg" placeholder="Large input" />
+      </div>
+    </div>
+  </div>
+
+  <!-- ── CHECKBOX & RADIO ── -->
+  <div class="section">
+    <div class="section-title">Checkbox &amp; Radio</div>
+    <div class="demo-grid demo-grid-2" style="gap:var(--space-5)">
+      <div>
+        <div class="component-label">Checkbox</div>
+        <div class="demo-col">
+          <label class="checkbox-wrap">
+            <input type="checkbox" class="checkbox-input" checked />
+            <span class="checkbox-label">Accept terms &amp; conditions<small>Required to proceed</small></span>
+          </label>
+          <label class="checkbox-wrap">
+            <input type="checkbox" class="checkbox-input" />
+            <span class="checkbox-label">Subscribe to newsletter</span>
+          </label>
+          <label class="checkbox-wrap">
+            <input type="checkbox" class="checkbox-input" id="indeterminate" />
+            <span class="checkbox-label">Select all items</span>
+          </label>
+          <label class="checkbox-wrap">
+            <input type="checkbox" class="checkbox-input" disabled />
+            <span class="checkbox-label" style="color:var(--font-disabled)">Disabled option</span>
+          </label>
+        </div>
+      </div>
+      <div>
+        <div class="component-label">Radio</div>
+        <div class="demo-col">
+          <label class="radio-wrap">
+            <input type="radio" name="ship" class="radio-input" checked />
+            <span class="checkbox-label">Standard Shipping (3-5 days)<small>Free</small></span>
+          </label>
+          <label class="radio-wrap">
+            <input type="radio" name="ship" class="radio-input" />
+            <span class="checkbox-label">Express Shipping (1-2 days)<small>Rp 35,000</small></span>
+          </label>
+          <label class="radio-wrap">
+            <input type="radio" name="ship" class="radio-input" />
+            <span class="checkbox-label">Same-day Delivery<small>Rp 75,000</small></span>
+          </label>
+          <label class="radio-wrap">
+            <input type="radio" name="ship2" class="radio-input" disabled />
+            <span class="checkbox-label" style="color:var(--font-disabled)">Pickup (unavailable)</span>
+          </label>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SWITCH ── -->
+  <div class="section">
+    <div class="section-title">Switch</div>
+    <div class="demo-row">
+      <div class="switch-wrap on" onclick="this.classList.toggle('on')">
+        <div class="switch-track"><div class="switch-thumb"></div></div>
+        <span class="switch-label">Notifications enabled</span>
+      </div>
+      <div class="switch-wrap" onclick="this.classList.toggle('on')">
+        <div class="switch-track"><div class="switch-thumb"></div></div>
+        <span class="switch-label">Dark mode</span>
+      </div>
+      <div class="switch-wrap disabled">
+        <div class="switch-track"><div class="switch-thumb"></div></div>
+        <span class="switch-label" style="color:var(--font-disabled)">Unavailable</span>
+      </div>
+    </div>
+    <div class="demo-row" style="margin-top:var(--space-3)">
+      <div class="switch-wrap switch-sm on"><div class="switch-track"><div class="switch-thumb"></div></div><span class="switch-label" style="font-size:var(--fs-xs)">Small</span></div>
+      <div class="switch-wrap on"><div class="switch-track"><div class="switch-thumb"></div></div><span class="switch-label">Medium</span></div>
+      <div class="switch-wrap switch-lg on"><div class="switch-track"><div class="switch-thumb"></div></div><span class="switch-label">Large</span></div>
+    </div>
+  </div>
+
+  <!-- ── BADGE & TAG ── -->
+  <div class="section">
+    <div class="section-title">Badge &amp; Tag</div>
+
+    <div class="component-group">
+      <div class="component-label">Soft Badges</div>
+      <div class="demo-row">
+        <span class="badge badge-primary">Primary</span>
+        <span class="badge badge-secondary">Secondary</span>
+        <span class="badge badge-tertiary">Tertiary</span>
+        <span class="badge badge-quaternary">Quaternary</span>
+        <span class="badge badge-quinary">Quinary</span>
+        <span class="badge badge-neutral">Neutral</span>
+        <span class="badge badge-success badge-dot">Active</span>
+        <span class="badge badge-error badge-dot">Inactive</span>
+        <span class="badge badge-warning">Pending</span>
+        <span class="badge badge-info">In Review</span>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <div class="component-label">Solid Badges</div>
+      <div class="demo-row">
+        <span class="badge badge-solid badge-primary">New</span>
+        <span class="badge badge-solid badge-secondary">Hot</span>
+        <span class="badge badge-solid badge-tertiary">Eco</span>
+        <span class="badge badge-solid badge-success">In Stock</span>
+        <span class="badge badge-solid badge-error">Sold Out</span>
+        <span class="badge badge-solid badge-warning">Limited</span>
+        <span class="badge badge-solid badge-neutral">Draft</span>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <div class="component-label">Removable Tags</div>
+      <div class="demo-row">
+        <div class="tag">Electronics <span class="tag-remove" onclick="this.closest('.tag').remove()"><i class="ph ph-x"></i></span></div>
+        <div class="tag">Free Shipping <span class="tag-remove" onclick="this.closest('.tag').remove()"><i class="ph ph-x"></i></span></div>
+        <div class="tag">Under $50 <span class="tag-remove" onclick="this.closest('.tag').remove()"><i class="ph ph-x"></i></span></div>
+        <div class="tag">In Stock <span class="tag-remove" onclick="this.closest('.tag').remove()"><i class="ph ph-x"></i></span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── AVATAR ── -->
+  <div class="section">
+    <div class="section-title">Avatar</div>
+
+    <div class="component-group">
+      <div class="component-label">Sizes</div>
+      <div class="demo-row" style="align-items:flex-end">
+        <div class="avatar avatar-xs avatar-primary">XS</div>
+        <div class="avatar avatar-sm avatar-primary">SM</div>
+        <div class="avatar avatar-md avatar-primary">MD</div>
+        <div class="avatar avatar-lg avatar-primary">LG</div>
+        <div class="avatar avatar-xl avatar-primary">XL</div>
+        <div class="avatar avatar-2xl avatar-primary">2X</div>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <div class="component-label">Colors &amp; Shapes</div>
+      <div class="demo-row">
+        <div class="avatar avatar-md avatar-primary">FC</div>
+        <div class="avatar avatar-md avatar-secondary">AB</div>
+        <div class="avatar avatar-md avatar-tertiary">GH</div>
+        <div class="avatar avatar-md avatar-quaternary">IJ</div>
+        <div class="avatar avatar-md avatar-quinary">KL</div>
+        <div class="avatar avatar-md avatar-neutral">MN</div>
+        <div style="width:1px;background:var(--border-primary);height:40px"></div>
+        <div class="avatar avatar-md avatar-primary avatar-square">FC</div>
+        <div class="avatar avatar-md avatar-primary avatar-rounded">FC</div>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <div class="component-label">Status Indicators</div>
+      <div class="demo-row">
+        <div class="avatar-status online"><div class="avatar avatar-lg avatar-primary">FC</div></div>
+        <div class="avatar-status offline"><div class="avatar avatar-lg avatar-secondary">AB</div></div>
+        <div class="avatar-status busy"><div class="avatar avatar-lg avatar-tertiary">GH</div></div>
+        <div class="avatar-status away"><div class="avatar avatar-lg avatar-quinary">KL</div></div>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <div class="component-label">Avatar Group</div>
+      <div class="demo-row">
+        <div class="avatar-group">
+          <div class="avatar avatar-md avatar-primary">FC</div>
+          <div class="avatar avatar-md avatar-secondary">AB</div>
+          <div class="avatar avatar-md avatar-tertiary">GH</div>
+          <div class="avatar avatar-md avatar-quinary">KL</div>
+          <div class="avatar avatar-md avatar-neutral">+4</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── PROGRESS ── -->
+  <div class="section">
+    <div class="section-title">Progress</div>
+    <div class="demo-col">
+      <div class="progress-wrap">
+        <div class="progress-label"><span>Upload progress</span><span>68%</span></div>
+        <div class="progress-track"><div class="progress-bar" style="width:68%"></div></div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-label"><span>In stock</span><span>100%</span></div>
+        <div class="progress-track progress-success"><div class="progress-bar" style="width:100%"></div></div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-label"><span>Warning threshold</span><span>45%</span></div>
+        <div class="progress-track progress-warning"><div class="progress-bar" style="width:45%"></div></div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-label"><span>Error rate</span><span>12%</span></div>
+        <div class="progress-track progress-error"><div class="progress-bar" style="width:12%"></div></div>
+      </div>
+      <div class="progress-wrap">
+        <div class="progress-label"><span>Processing...</span><span></span></div>
+        <div class="progress-track progress-striped"><div class="progress-bar" style="width:55%"></div></div>
+      </div>
+      <div style="display:flex;gap:var(--space-6);align-items:center">
+        <div style="flex:1">
+          <div class="component-label">Thin (4px)</div>
+          <div class="progress-track sm"><div class="progress-bar" style="width:75%"></div></div>
+        </div>
+        <div style="flex:1">
+          <div class="component-label">Default (8px)</div>
+          <div class="progress-track"><div class="progress-bar" style="width:75%"></div></div>
+        </div>
+        <div style="flex:1">
+          <div class="component-label">Thick (12px)</div>
+          <div class="progress-track lg"><div class="progress-bar" style="width:75%"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SPINNER ── -->
+  <div class="section">
+    <div class="section-title">Spinner &amp; Loading</div>
+    <div class="demo-row" style="align-items:flex-end">
+      <div class="spinner spinner-sm"></div>
+      <div class="spinner spinner-md"></div>
+      <div class="spinner spinner-lg"></div>
+      <div class="spinner spinner-xl"></div>
+      <div style="background:var(--color-primary-500);padding:var(--space-3);border-radius:var(--radius-lg)">
+        <div class="spinner spinner-md spinner-white"></div>
+      </div>
+      <div class="spinner spinner-lg spinner-secondary"></div>
+      <div class="spinner spinner-lg spinner-tertiary"></div>
+    </div>
+  </div>
+
+  <!-- ── SKELETON ── -->
+  <div class="section">
+    <div class="section-title">Skeleton</div>
+    <div class="demo-grid demo-grid-3" style="gap:var(--space-5)">
+      <div style="display:flex;align-items:flex-start;gap:var(--space-3);padding:var(--space-4);background:var(--bg-primary);border:1px solid var(--border-primary);border-radius:var(--radius-2xl)">
+        <div class="skeleton skeleton-circle avatar-md"></div>
+        <div style="flex:1">
+          <div class="skeleton skeleton-title" style="width:60%"></div>
+          <div class="skeleton skeleton-text" style="width:100%"></div>
+          <div class="skeleton skeleton-text" style="width:80%"></div>
+        </div>
+      </div>
+      <div style="padding:var(--space-4);background:var(--bg-primary);border:1px solid var(--border-primary);border-radius:var(--radius-2xl)">
+        <div class="skeleton skeleton-img" style="height:120px;width:100%;margin-bottom:var(--space-3)"></div>
+        <div class="skeleton skeleton-title" style="width:70%"></div>
+        <div class="skeleton skeleton-text" style="width:100%"></div>
+        <div class="skeleton skeleton-text" style="width:50%"></div>
+      </div>
+      <div style="padding:var(--space-4);background:var(--bg-primary);border:1px solid var(--border-primary);border-radius:var(--radius-2xl)">
+        <div class="skeleton skeleton-text" style="height:10px;width:30%;margin-bottom:var(--space-3)"></div>
+        <div class="skeleton skeleton-text" style="width:100%"></div>
+        <div class="skeleton skeleton-text" style="width:100%"></div>
+        <div class="skeleton skeleton-text" style="width:90%"></div>
+        <div class="skeleton skeleton-text" style="width:40%"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── TOOLTIP ── -->
+  <div class="section">
+    <div class="section-title">Tooltip</div>
+    <div class="demo-row" style="gap:var(--space-8);padding:var(--space-10)">
+      <div class="tooltip-wrap">
+        <button class="btn btn-neutral btn-md">Hover me (top)</button>
+        <div class="tooltip-body">This is a tooltip message</div>
+      </div>
+      <div class="tooltip-wrap tooltip-bottom">
+        <button class="btn btn-neutral btn-md">Hover me (bottom)</button>
+        <div class="tooltip-body">Opens below the trigger</div>
+      </div>
+      <div class="tooltip-wrap">
+        <button class="btn btn-icon btn-ghost btn-md"><i class="ph ph-info"></i></button>
+        <div class="tooltip-body">Icon tooltips</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── DIVIDER ── -->
+  <div class="section">
+    <div class="section-title">Divider</div>
+    <div class="demo-col">
+      <hr class="divider" />
+      <div class="divider-label">or continue with</div>
+      <div style="display:flex;align-items:center;gap:var(--space-3)">
+        <span>Left</span>
+        <div class="divider-vertical"></div>
+        <span>Middle</span>
+        <div class="divider-vertical"></div>
+        <span>Right</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── KBD & LINK ── -->
+  <div class="section">
+    <div class="section-title">Keyboard &amp; Links</div>
+    <div class="demo-row">
+      <kbd class="kbd">⌘</kbd>
+      <kbd class="kbd">K</kbd>
+      <span style="font-size:var(--fs-sm);color:var(--font-secondary)">Open command palette</span>
+      <div style="width:1px;height:24px;background:var(--border-primary)"></div>
+      <kbd class="kbd">Ctrl</kbd> + <kbd class="kbd">S</kbd>
+      <span style="font-size:var(--fs-sm);color:var(--font-secondary)">Save</span>
+      <div style="width:1px;height:24px;background:var(--border-primary)"></div>
+      <a href="#" class="link text-body-md">Learn more about tokens</a>
+      <a href="#" class="link text-body-sm">View documentation</a>
+    </div>
+  </div>
+
+</div>
+<script src="atoms.js"></script>
+</body>
+</html>

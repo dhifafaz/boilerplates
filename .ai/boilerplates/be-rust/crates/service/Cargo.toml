@@ -1,0 +1,21 @@
+[package]
+name = "be-service"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+chrono = { workspace = true }
+be-config = { workspace = true }
+be-core = { workspace = true }
+be-crypto = { workspace = true }
+be-auth = { workspace = true }
+be-db = { workspace = true }
+be-dto = { workspace = true }
+mongodb = { workspace = true }
+be-messaging = { workspace = true }
+be-storage = { workspace = true }
+redis = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }

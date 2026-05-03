@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Templates — Fusion Web Design System</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { corePlugins: { preflight: false } };</script>
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/bold/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="atoms.css" />
+  <link rel="stylesheet" href="molecules.css" />
+  <link rel="stylesheet" href="organisms.css" />
+  <link rel="stylesheet" href="templates.css" />
+</head>
+<body>
+<div class="catalog-page">
+
+  <!-- Header -->
+  <div class="catalog-header">
+    <h1>Templates <span style="color:var(--color-quinary-500)">·</span> Fusion Web</h1>
+    <p>Page layout skeletons — structural scaffolding with placeholder content</p>
+  </div>
+
+  <!-- Nav -->
+  <nav class="catalog-nav">
+    <a href="index.html"><i class="ph ph-house"></i> Home</a>
+    <a href="atoms.html"><i class="ph ph-atom"></i> Atoms</a>
+    <a href="molecules.html"><i class="ph ph-circles-three-plus"></i> Molecules</a>
+    <a href="organisms.html"><i class="ph ph-tree-structure"></i> Organisms</a>
+    <a href="templates.html" class="active"><i class="ph ph-layout"></i> Templates</a>
+    <a href="pages.html"><i class="ph ph-browser"></i> Pages</a>
+  </nav>
+
+  <!-- ── AUTH LAYOUT ── -->
+  <div class="section">
+    <div class="section-title">Auth Layout</div>
+    <p class="section-desc">Split-panel: brand hero left · form right — used for Login, Register, Forgot Password</p>
+    <div class="web-frame">
+      <div class="web-frame-bar">
+        <div class="web-frame-dot" style="background:var(--color-quaternary-500)"></div>
+        <div class="web-frame-dot" style="background:var(--color-warning-500)"></div>
+        <div class="web-frame-dot" style="background:var(--color-success-500)"></div>
+        <div style="flex:1;text-align:center;font-size:var(--fs-xs);color:var(--font-placeholder)">fusion.app/login</div>
+      </div>
+      <div class="auth-layout" style="min-height:560px">
+        <div class="auth-panel-left">
+          <div class="auth-logo">
+            <div class="auth-logo-icon"><i class="ph ph-sparkle"></i></div>
+            Fusion Commerce
+          </div>
+          <div>
+            <h2 class="auth-hero-title">Shop smarter, live better.</h2>
+            <p class="auth-hero-desc">Discover thousands of products from top brands delivered right to your door.</p>
+          </div>
+          <div class="auth-features">
+            <div class="auth-feature-item"><div class="auth-feature-icon"><i class="ph ph-shield-check"></i></div>Secure payments with SSL encryption</div>
+            <div class="auth-feature-item"><div class="auth-feature-icon"><i class="ph ph-truck"></i></div>Free shipping on orders over Rp 200.000</div>
+            <div class="auth-feature-item"><div class="auth-feature-icon"><i class="ph ph-arrow-counter-clockwise"></i></div>30-day hassle-free returns</div>
+          </div>
+        </div>
+        <div class="auth-panel-right">
+          <div class="auth-form-header">
+            <h3 class="auth-form-title">Welcome back</h3>
+            <p class="auth-form-subtitle">Sign in to your Fusion account</p>
+          </div>
+          <div class="auth-form">
+            <div class="input-wrap">
+              <label class="input-label">Email Address</label>
+              <div class="input-addon-wrap"><i class="ph ph-envelope input-addon-left"></i><input class="input" type="email" placeholder="you@example.com" /></div>
+            </div>
+            <div class="input-wrap">
+              <label class="input-label" style="display:flex;justify-content:space-between">Password <a href="#" class="link" style="font-weight:var(--fw-regular)">Forgot password?</a></label>
+              <div class="input-addon-wrap has-right"><i class="ph ph-lock input-addon-left"></i><input class="input" type="password" placeholder="••••••••" /><i class="ph ph-eye input-addon-right"></i></div>
+            </div>
+            <label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" checked /><span class="checkbox-label">Remember me for 30 days</span></label>
+            <button class="btn btn-primary btn-md btn-full">Sign In</button>
+            <div class="auth-divider">or continue with</div>
+            <div class="auth-social-btns">
+              <button class="btn btn-neutral btn-md btn-full"><i class="ph ph-google-logo" style="color:#4285F4"></i> Continue with Google</button>
+              <button class="btn btn-neutral btn-md btn-full"><i class="ph ph-apple-logo"></i> Continue with Apple</button>
+            </div>
+          </div>
+          <p class="auth-footer-text">Don't have an account? <a href="#" class="link fw-semibold">Sign up free</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── DASHBOARD LAYOUT ── -->
+  <div class="section">
+    <div class="section-title">Dashboard Layout</div>
+    <p class="section-desc">Sidebar + topbar + content grid — used for admin and seller dashboards</p>
+    <div class="web-frame">
+      <div class="web-frame-bar">
+        <div class="web-frame-dot" style="background:var(--color-quaternary-500)"></div>
+        <div class="web-frame-dot" style="background:var(--color-warning-500)"></div>
+        <div class="web-frame-dot" style="background:var(--color-success-500)"></div>
+        <div style="flex:1;text-align:center;font-size:var(--fs-xs);color:var(--font-placeholder)">fusion.app/dashboard</div>
+      </div>
+      <div style="display:flex;height:560px;overflow:hidden">
+        <!-- Sidebar -->
+        <div class="sidebar" style="min-height:0">
+          <div class="sidebar-header">
+            <div class="sidebar-logo"><i class="ph ph-sparkle"></i></div>
+            <span class="sidebar-brand-name">Fusion Admin</span>
+          </div>
+          <div class="sidebar-body">
+            <div class="sidebar-group">
+              <div class="sidebar-group-label">Main</div>
+              <div class="sidebar-item active"><i class="ph ph-squares-four sidebar-item-icon"></i><span class="sidebar-item-label">Dashboard</span></div>
+              <div class="sidebar-item"><i class="ph ph-package sidebar-item-icon"></i><span class="sidebar-item-label">Products</span></div>
+              <div class="sidebar-item"><i class="ph ph-shopping-bag sidebar-item-icon"></i><span class="sidebar-item-label">Orders</span><span class="sidebar-item-badge"><span class="badge badge-error">7</span></span></div>
+              <div class="sidebar-item"><i class="ph ph-users sidebar-item-icon"></i><span class="sidebar-item-label">Customers</span></div>
+            </div>
+            <div class="sidebar-group">
+              <div class="sidebar-group-label">Analytics</div>
+              <div class="sidebar-item"><i class="ph ph-chart-line sidebar-item-icon"></i><span class="sidebar-item-label">Revenue</span></div>
+              <div class="sidebar-item"><i class="ph ph-chart-bar sidebar-item-icon"></i><span class="sidebar-item-label">Reports</span></div>
+            </div>
+          </div>
+          <div class="sidebar-footer">
+            <div class="sidebar-item"><div class="avatar avatar-sm avatar-secondary" style="flex-shrink:0">FC</div><span class="sidebar-item-label">Fernando Cruz</span></div>
+          </div>
+        </div>
+        <!-- Main area -->
+        <div class="dashboard-body" style="overflow:hidden">
+          <div class="dashboard-topbar">
+            <div style="flex:1">
+              <div class="dashboard-page-title">Dashboard</div>
+            </div>
+            <div style="display:flex;align-items:center;gap:var(--space-3)">
+              <div class="search-bar" style="max-width:220px"><i class="ph ph-magnifying-glass search-icon"></i><input type="text" placeholder="Search..." /></div>
+              <button class="btn btn-icon btn-ghost btn-md"><i class="ph ph-bell"></i></button>
+            </div>
+          </div>
+          <div class="dashboard-content" style="overflow-y:auto">
+            <!-- Stats -->
+            <div class="stats-grid" style="grid-template-columns:repeat(4,1fr)">
+              <div class="stat-card"><div class="stat-card-header"><div><div class="stat-card-label">Revenue</div><div class="stat-card-value" style="font-size:var(--fs-2xl)">Rp 847M</div></div><div class="stat-card-icon stat-icon-primary"><i class="ph ph-currency-circle-dollar"></i></div></div><div class="stat-card-footer"><span class="stat-trend-up"><i class="ph ph-trend-up"></i> +18%</span> vs last month</div></div>
+              <div class="stat-card"><div class="stat-card-header"><div><div class="stat-card-label">Orders</div><div class="stat-card-value" style="font-size:var(--fs-2xl)">4,821</div></div><div class="stat-card-icon stat-icon-secondary"><i class="ph ph-shopping-bag"></i></div></div><div class="stat-card-footer"><span class="stat-trend-up"><i class="ph ph-trend-up"></i> +6.4%</span> vs last month</div></div>
+              <div class="stat-card"><div class="stat-card-header"><div><div class="stat-card-label">Customers</div><div class="stat-card-value" style="font-size:var(--fs-2xl)">12.4K</div></div><div class="stat-card-icon stat-icon-tertiary"><i class="ph ph-users"></i></div></div><div class="stat-card-footer"><span class="stat-trend-up"><i class="ph ph-trend-up"></i> +9.1%</span> vs last month</div></div>
+              <div class="stat-card"><div class="stat-card-header"><div><div class="stat-card-label">Returns</div><div class="stat-card-value" style="font-size:var(--fs-2xl)">127</div></div><div class="stat-card-icon stat-icon-quaternary"><i class="ph ph-arrow-counter-clockwise"></i></div></div><div class="stat-card-footer"><span class="stat-trend-down"><i class="ph ph-trend-down"></i> -3.2%</span> vs last month</div></div>
+            </div>
+            <!-- Charts -->
+            <div class="charts-row">
+              <div class="chart-card"><div class="chart-card-header"><span class="chart-card-title">Revenue Overview</span><button class="btn btn-neutral btn-sm">This Month</button></div><div class="chart-placeholder"><i class="ph ph-chart-line" style="font-size:2rem;margin-right:var(--space-3)"></i> Chart placeholder</div></div>
+              <div class="chart-card"><div class="chart-card-header"><span class="chart-card-title">Top Categories</span></div><div class="chart-placeholder"><i class="ph ph-chart-donut" style="font-size:2rem;margin-right:var(--space-3)"></i> Chart placeholder</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── PRODUCT LISTING LAYOUT ── -->
+  <div class="section">
+    <div class="section-title">Product Listing Layout</div>
+    <p class="section-desc">Filter sidebar + product grid + toolbar — used for category, search results pages</p>
+    <div class="web-frame">
+      <div class="web-frame-bar">
+        <div class="web-frame-dot" style="background:var(--color-quaternary-500)"></div>
+        <div class="web-frame-dot" style="background:var(--color-warning-500)"></div>
+        <div class="web-frame-dot" style="background:var(--color-success-500)"></div>
+        <div style="flex:1;text-align:center;font-size:var(--fs-xs);color:var(--font-placeholder)">fusion.app/shop/electronics</div>
+      </div>
+      <div style="padding:var(--space-6);background:var(--bg-secondary)">
+        <div class="product-listing-layout" style="gap:var(--space-5)">
+          <!-- Filter -->
+          <div class="product-listing-sidebar" style="position:static">
+            <div class="filter-panel">
+              <div class="filter-panel-header"><span class="filter-panel-title">Filters</span><span class="filter-panel-clear">Clear all</span></div>
+              <div class="filter-section"><div class="filter-section-title">Category</div><div class="filter-options"><label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" checked /><span class="checkbox-label">Electronics</span></label><label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" /><span class="checkbox-label">Audio</span></label><label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" /><span class="checkbox-label">Wearables</span></label></div></div>
+              <div class="filter-section"><div class="filter-section-title">Price</div><div class="price-range-inputs"><input class="input input-sm" type="number" placeholder="Min" /><span class="price-range-sep">–</span><input class="input input-sm" type="number" placeholder="Max" /></div></div>
+              <button class="btn btn-primary btn-sm btn-full">Apply</button>
+            </div>
+          </div>
+          <!-- Main -->
+          <div class="product-listing-main">
+            <div class="product-listing-toolbar">
+              <span class="product-listing-count">248 products found</span>
+              <div class="product-listing-sort">
+                <span style="font-size:var(--fs-xs);color:var(--font-secondary)">Sort:</span>
+                <div class="select-wrap"><select class="select" style="padding:var(--space-1-5) var(--space-8) var(--space-1-5) var(--space-3);font-size:var(--fs-xs)"><option>Best Match</option><option>Newest</option><option>Price ↑</option></select><i class="ph ph-caret-down select-chevron"></i></div>
+                <div class="btn-group"><button class="btn btn-neutral btn-sm"><i class="ph ph-list"></i></button><button class="btn btn-primary btn-sm"><i class="ph ph-grid-four"></i></button></div>
+              </div>
+            </div>
+            <div class="product-grid product-grid-3">
+              <div class="product-card"><div class="product-card-img-wrap" style="min-height:140px"><div style="width:100%;height:100%;background:var(--bg-secondary);display:flex;align-items:center;justify-content:center;font-size:3rem;color:var(--font-disabled)"><i class="ph ph-device-mobile"></i></div><span class="badge badge-solid badge-secondary product-card-badge">HOT</span><div class="product-card-wishlist"><i class="ph ph-heart"></i></div></div><div class="product-card-body"><div class="product-card-brand">Apple</div><div class="product-card-name">iPhone 15 Pro Max 256GB</div><div class="product-card-price"><span class="price-current">Rp 22.999.000</span></div></div></div>
+              <div class="product-card"><div class="product-card-img-wrap" style="min-height:140px"><div style="width:100%;height:100%;background:var(--bg-secondary);display:flex;align-items:center;justify-content:center;font-size:3rem;color:var(--font-disabled)"><i class="ph ph-headphones"></i></div><span class="badge badge-solid badge-error product-card-badge">-30%</span><div class="product-card-wishlist"><i class="ph ph-heart"></i></div></div><div class="product-card-body"><div class="product-card-brand">Sony</div><div class="product-card-name">WH-1000XM5 Headphones</div><div class="product-card-price"><span class="price-current">Rp 3.499.000</span><span class="price-original">Rp 4.999.000</span></div></div></div>
+              <div class="product-card"><div class="product-card-img-wrap" style="min-height:140px"><div style="width:100%;height:100%;background:var(--bg-secondary);display:flex;align-items:center;justify-content:center;font-size:3rem;color:var(--font-disabled)"><i class="ph ph-watch"></i></div><div class="product-card-wishlist"><i class="ph ph-heart"></i></div></div><div class="product-card-body"><div class="product-card-brand">Samsung</div><div class="product-card-name">Galaxy Watch 6 Classic</div><div class="product-card-price"><span class="price-current">Rp 5.299.000</span></div></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── PRODUCT DETAIL LAYOUT ── -->
+  <div class="section">
+    <div class="section-title">Product Detail Layout</div>
+    <p class="section-desc">Gallery left · Info right — product page scaffold</p>
+    <div class="web-frame">
+      <div class="web-frame-bar">
+        <div class="web-frame-dot" style="background:var(--color-quaternary-500)"></div>
+        <div class="web-frame-dot" style="background:var(--color-warning-500)"></div>
+        <div class="web-frame-dot" style="background:var(--color-success-500)"></div>
+        <div style="flex:1;text-align:center;font-size:var(--fs-xs);color:var(--font-placeholder)">fusion.app/product/iphone-15-pro-max</div>
+      </div>
+      <div style="padding:var(--space-8);background:var(--bg-primary)">
+        <div class="product-detail-layout" style="grid-template-columns:1fr 1fr;gap:var(--space-8)">
+          <!-- Gallery -->
+          <div class="product-gallery">
+            <div class="product-main-img" style="height:320px;display:flex;align-items:center;justify-content:center;font-size:5rem;color:var(--font-disabled)">
+              <i class="ph ph-device-mobile"></i>
+            </div>
+            <div class="product-thumbs">
+              <div class="product-thumb active" style="display:flex;align-items:center;justify-content:center;background:var(--bg-secondary);font-size:1.2rem;color:var(--font-disabled)"><i class="ph ph-device-mobile"></i></div>
+              <div class="product-thumb" style="display:flex;align-items:center;justify-content:center;background:var(--bg-secondary);font-size:1.2rem;color:var(--font-disabled)"><i class="ph ph-device-mobile"></i></div>
+              <div class="product-thumb" style="display:flex;align-items:center;justify-content:center;background:var(--bg-secondary);font-size:1.2rem;color:var(--font-disabled)"><i class="ph ph-device-mobile"></i></div>
+              <div class="product-thumb" style="display:flex;align-items:center;justify-content:center;background:var(--bg-secondary);font-size:1.2rem;color:var(--font-disabled)"><i class="ph ph-device-mobile"></i></div>
+            </div>
+          </div>
+          <!-- Info -->
+          <div class="product-info">
+            <div>
+              <div class="product-info-brand">Apple</div>
+              <h1 class="product-info-name">iPhone 15 Pro Max 256GB Natural Titanium</h1>
+            </div>
+            <div style="display:flex;align-items:center;gap:var(--space-4)">
+              <div class="rating"><div class="rating-stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star-half"></i></div><span class="rating-count">4.7 (421 reviews)</span></div>
+              <span class="badge badge-success badge-dot">In Stock</span>
+            </div>
+            <div class="product-info-price">Rp 22.999.000</div>
+            <div class="product-options">
+              <div>
+                <div class="product-option-title">Color</div>
+                <div class="option-swatches">
+                  <div class="option-swatch-color active" style="background:var(--color-neutral-300)" title="Natural Titanium"></div>
+                  <div class="option-swatch-color" style="background:var(--color-neutral-900)" title="Black Titanium"></div>
+                  <div class="option-swatch-color" style="background:#C0C0C0" title="White Titanium"></div>
+                  <div class="option-swatch-color" style="background:#4A90D9" title="Blue Titanium"></div>
+                </div>
+              </div>
+              <div>
+                <div class="product-option-title">Storage</div>
+                <div class="option-sizes">
+                  <div class="option-size">128GB</div>
+                  <div class="option-size active">256GB</div>
+                  <div class="option-size">512GB</div>
+                  <div class="option-size">1TB</div>
+                </div>
+              </div>
+            </div>
+            <div class="product-cta">
+              <button class="btn btn-primary btn-lg" style="flex:1"><i class="ph ph-shopping-cart"></i> Add to Cart</button>
+              <button class="btn btn-icon btn-outline btn-lg"><i class="ph ph-heart"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SETTINGS LAYOUT ── -->
+  <div class="section">
+    <div class="section-title">Settings Layout</div>
+    <p class="section-desc">Vertical nav + sectioned form panels — account and app settings</p>
+    <div class="web-frame">
+      <div class="web-frame-bar">
+        <div class="web-frame-dot" style="background:var(--color-quaternary-500)"></div>
+        <div class="web-frame-dot" style="background:var(--color-warning-500)"></div>
+        <div class="web-frame-dot" style="background:var(--color-success-500)"></div>
+        <div style="flex:1;text-align:center;font-size:var(--fs-xs);color:var(--font-placeholder)">fusion.app/settings</div>
+      </div>
+      <div style="padding:var(--space-8);background:var(--bg-secondary)">
+        <div class="settings-layout">
+          <!-- Nav -->
+          <div class="settings-nav">
+            <div class="settings-nav-group">
+              <div class="settings-nav-group-label">Account</div>
+              <div class="settings-nav-item active"><i class="ph ph-user"></i> Profile</div>
+              <div class="settings-nav-item"><i class="ph ph-lock-key"></i> Security</div>
+              <div class="settings-nav-item"><i class="ph ph-bell"></i> Notifications</div>
+            </div>
+            <div class="settings-nav-group">
+              <div class="settings-nav-group-label">Preferences</div>
+              <div class="settings-nav-item"><i class="ph ph-palette"></i> Appearance</div>
+              <div class="settings-nav-item"><i class="ph ph-translate"></i> Language</div>
+              <div class="settings-nav-item"><i class="ph ph-currency-circle-dollar"></i> Payments</div>
+            </div>
+          </div>
+          <!-- Panel -->
+          <div class="settings-panel">
+            <div class="settings-section">
+              <div class="settings-section-header">
+                <div class="settings-section-title">Personal Information</div>
+                <div class="settings-section-desc">Update your name, email, and profile photo</div>
+              </div>
+              <div class="settings-section-body">
+                <div class="settings-row">
+                  <div class="settings-row-info">
+                    <div class="settings-row-label">Profile Photo</div>
+                    <div class="settings-row-desc">JPG, PNG or WebP. Max 2MB.</div>
+                  </div>
+                  <div class="settings-row-control" style="display:flex;align-items:center;gap:var(--space-3)">
+                    <div class="avatar avatar-xl avatar-primary">FC</div>
+                    <button class="btn btn-neutral btn-sm">Change Photo</button>
+                  </div>
+                </div>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)">
+                  <div class="input-wrap"><label class="input-label">First Name</label><input class="input" value="Fernando" /></div>
+                  <div class="input-wrap"><label class="input-label">Last Name</label><input class="input" value="Cruz" /></div>
+                </div>
+                <div class="input-wrap"><label class="input-label">Email Address</label><input class="input" value="buildwithnando@gmail.com" /></div>
+              </div>
+              <div class="settings-section-footer">
+                <button class="btn btn-neutral btn-md">Cancel</button>
+                <button class="btn btn-primary btn-md">Save Changes</button>
+              </div>
+            </div>
+            <div class="settings-section">
+              <div class="settings-section-header">
+                <div class="settings-section-title">Notifications</div>
+                <div class="settings-section-desc">Choose what you want to be notified about</div>
+              </div>
+              <div class="settings-section-body">
+                <div class="settings-row">
+                  <div class="settings-row-info"><div class="settings-row-label">Order Updates</div><div class="settings-row-desc">Shipping, delivery and return notifications</div></div>
+                  <div class="settings-row-control"><div class="switch-wrap on" onclick="this.classList.toggle('on')"><div class="switch-track"><div class="switch-thumb"></div></div></div></div>
+                </div>
+                <div class="settings-row">
+                  <div class="settings-row-info"><div class="settings-row-label">Price Alerts</div><div class="settings-row-desc">When wishlist items drop in price</div></div>
+                  <div class="settings-row-control"><div class="switch-wrap on" onclick="this.classList.toggle('on')"><div class="switch-track"><div class="switch-thumb"></div></div></div></div>
+                </div>
+                <div class="settings-row">
+                  <div class="settings-row-info"><div class="settings-row-label">Promotions &amp; Deals</div><div class="settings-row-desc">Flash sales, coupons and seasonal offers</div></div>
+                  <div class="settings-row-control"><div class="switch-wrap" onclick="this.classList.toggle('on')"><div class="switch-track"><div class="switch-thumb"></div></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+<script src="templates.js"></script>
+</body>
+</html>

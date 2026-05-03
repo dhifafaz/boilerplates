@@ -1,0 +1,15 @@
+{
+    "appbar_title": "Todos",
+    "no_data": "No Data",
+    "finish": "Finish",
+    "unfinished": "Unfinished",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "status": "Status",
+    "form_todos": {
+        "title": "Add Todos",
+        "hint_text_activity_input": "Masukkan Kegiatan",
+        "validation_minimum_character": "Minimal masukkan 1 karakter.",
+        "button_text_add": "Add"
+    }
+}

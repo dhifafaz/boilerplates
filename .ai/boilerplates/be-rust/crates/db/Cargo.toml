@@ -1,0 +1,13 @@
+[package]
+name = "be-db"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+be-config = { workspace = true }
+be-core = { workspace = true }
+mongodb = { workspace = true }
+redis = { workspace = true }
+sqlx = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }

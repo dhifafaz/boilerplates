@@ -1,0 +1,28 @@
+[package]
+name = "be-middleware"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+axum = { workspace = true }
+be-core = { workspace = true }
+tokio = { workspace = true }
+tower = { workspace = true }
+tracing = { workspace = true }
+
+# These are enabled incrementally as middleware is implemented
+[dependencies.be-auth]
+workspace = true
+optional = true
+
+[dependencies.be-crypto]
+workspace = true
+optional = true
+
+[dependencies.be-db]
+workspace = true
+optional = true
+
+[features]
+default = []
+full = ["be-auth", "be-crypto", "be-db"]

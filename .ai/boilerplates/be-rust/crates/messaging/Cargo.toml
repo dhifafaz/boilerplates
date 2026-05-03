@@ -1,0 +1,25 @@
+[package]
+name = "be-messaging"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+be-config = { workspace = true }
+be-core = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+
+# Heavy deps — enabled when actual implementations are built (Phase 5)
+[dependencies.rdkafka]
+workspace = true
+optional = true
+
+[dependencies.lapin]
+workspace = true
+optional = true
+
+[features]
+default = []
+kafka = ["rdkafka"]
+rabbitmq = ["lapin"]
+full = ["kafka", "rabbitmq"]

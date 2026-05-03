@@ -1,0 +1,21 @@
+{
+  "metadata": {
+    "title": "Data Statistik Penduduk",
+    "tahun": 2024,
+    "total_penduduk": 12480000
+  },
+  "per_kelompok_usia": [
+    { "kelompok": "0-14", "jumlah": 2430000, "persentase": 19.5 },
+    { "kelompok": "15-64", "jumlah": 8780000, "persentase": 70.4 },
+    { "kelompok": "65+", "jumlah": 1270000, "persentase": 10.1 }
+  ],
+  "per_jenis_kelamin": {
+    "laki_laki": { "jumlah": 6290000, "persentase": 50.4 },
+    "perempuan": { "jumlah": 6190000, "persentase": 49.6 }
+  },
+  "per_wilayah": [
+    { "kecamatan": "Kecamatan Utara", "jumlah": 2340000 },
+    { "kecamatan": "Kecamatan Selatan", "jumlah": 1980000 },
+    { "kecamatan": "Kecamatan Barat", "jumlah": 2870000 }
+  ]
+}

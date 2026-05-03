@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@plugin "tailwindcss-animate";
+
+/* Core design tokens and variables */
+@import "./styles/variables.css";
+
+/* Tailwind theme configuration */
+@import "./styles/theme.css";
+
+/* Components & Utilities */
+@import "./styles/components.css";
+
+/* ============================================
+  BASE LAYER
+  html font-size: 100% = 16px (default browser 16px × 1).
+  This makes 1rem = 16px — all design-token rem values
+  render at their intended pixel sizes.
+  Using % instead of fixed 16px respects user's browser
+  zoom/accessibility preferences.
+   ============================================ */
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+    font-size: 1rem; /* 16px */
+    line-height: 1.5;
+  }
+}

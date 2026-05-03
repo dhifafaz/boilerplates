@@ -1,0 +1,15 @@
+{
+    "appbar_title": "Kegiatan",
+    "no_data": "Tidak Ada Data",
+    "finish": "Selesai",
+    "unfinished": "Belum Selesai",
+    "cancel": "Batal",
+    "delete": "Hapus",
+    "status": "Status",
+    "form_todos": {
+        "title": "Tambah Kegiatan",
+        "hint_text_activity_input": "Masukkan Kegiatan",
+        "validation_minimum_character": "Minimal masukkan 1 karakter.",
+        "button_text_add": "Tambah"
+    }
+}

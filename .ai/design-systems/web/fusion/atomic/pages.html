@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pages — Fusion Web Design System</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { corePlugins: { preflight: false } };</script>
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/bold/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="atoms.css" />
+  <link rel="stylesheet" href="molecules.css" />
+  <link rel="stylesheet" href="organisms.css" />
+  <link rel="stylesheet" href="templates.css" />
+  <link rel="stylesheet" href="pages.css" />
+</head>
+<body>
+<div class="catalog-page">
+
+  <!-- Header -->
+  <div class="catalog-header">
+    <h1>Pages <span style="color:var(--color-quaternary-500)">·</span> Fusion Web</h1>
+    <p>Full page compositions — real content in browser chrome preview</p>
+  </div>
+
+  <!-- Nav -->
+  <nav class="catalog-nav">
+    <a href="index.html"><i class="ph ph-house"></i> Home</a>
+    <a href="atoms.html"><i class="ph ph-atom"></i> Atoms</a>
+    <a href="molecules.html"><i class="ph ph-circles-three-plus"></i> Molecules</a>
+    <a href="organisms.html"><i class="ph ph-tree-structure"></i> Organisms</a>
+    <a href="templates.html"><i class="ph ph-layout"></i> Templates</a>
+    <a href="pages.html" class="active"><i class="ph ph-browser"></i> Pages</a>
+  </nav>
+
+  <!-- ── HOME / FEED PAGE ── -->
+  <div class="section">
+    <div class="section-title">Home / Feed Page</div>
+    <p class="section-desc">Hero banner · category chips · featured products · promotional section</p>
+    <div class="page-chrome">
+      <div class="browser-bar">
+        <div class="browser-dots"><div class="browser-dot dot-red"></div><div class="browser-dot dot-yellow"></div><div class="browser-dot dot-green"></div></div>
+        <div class="browser-address"><i class="ph ph-lock-simple" style="color:var(--color-success-500)"></i> fusion.app</div>
+      </div>
+      <!-- Topbar -->
+      <div class="topbar" style="position:static">
+        <a href="#" class="topbar-brand"><div class="topbar-brand-icon"><i class="ph ph-sparkle"></i></div>Fusion</a>
+        <nav class="topbar-nav">
+          <div class="topbar-nav-item active"><i class="ph ph-house"></i> Home</div>
+          <div class="topbar-nav-item"><i class="ph ph-storefront"></i> Shop</div>
+          <div class="topbar-nav-item"><i class="ph ph-tag"></i> Deals</div>
+        </nav>
+        <div class="topbar-spacer"></div>
+        <div class="search-bar" style="max-width:240px"><i class="ph ph-magnifying-glass search-icon"></i><input type="text" placeholder="Search products..." /></div>
+        <div class="topbar-actions">
+          <button class="btn btn-icon btn-ghost btn-md" style="position:relative"><i class="ph ph-shopping-cart"></i><span style="position:absolute;top:3px;right:3px;width:8px;height:8px;background:var(--color-secondary-500);border-radius:var(--radius-full);border:2px solid white"></span></button>
+          <div class="avatar avatar-sm avatar-primary">FC</div>
+        </div>
+      </div>
+      <!-- Hero -->
+      <div class="home-page">
+        <div class="home-hero">
+          <div class="home-hero-eyebrow">New Season Collection</div>
+          <h1 class="home-hero-title">Discover the Latest in Tech &amp; Fashion</h1>
+          <p class="home-hero-desc">Up to 70% off top brands. Free shipping on all orders this week.</p>
+          <div class="home-hero-cta">
+            <button class="btn btn-lg" style="background:white;color:var(--color-primary-700);border-color:white"><i class="ph ph-storefront"></i> Shop Now</button>
+            <button class="btn btn-lg" style="background:rgba(255,255,255,0.15);color:white;border-color:rgba(255,255,255,0.4)"><i class="ph ph-tag"></i> View Deals</button>
+          </div>
+        </div>
+        <!-- Categories -->
+        <div class="home-section">
+          <div class="category-chips">
+            <div class="category-chip active"><i class="ph ph-squares-four category-chip-icon"></i> All</div>
+            <div class="category-chip"><i class="ph ph-device-mobile category-chip-icon"></i> Electronics</div>
+            <div class="category-chip"><i class="ph ph-t-shirt category-chip-icon"></i> Fashion</div>
+            <div class="category-chip"><i class="ph ph-house category-chip-icon"></i> Home &amp; Living</div>
+            <div class="category-chip"><i class="ph ph-barbell category-chip-icon"></i> Sports</div>
+            <div class="category-chip"><i class="ph ph-baby category-chip-icon"></i> Kids</div>
+            <div class="category-chip"><i class="ph ph-flower category-chip-icon"></i> Beauty</div>
+          </div>
+          <div class="home-section-header">
+            <span class="home-section-title">Featured Products</span>
+            <a href="#" class="link text-body-sm">View all <i class="ph ph-arrow-right"></i></a>
+          </div>
+          <div class="product-grid product-grid-4">
+            <div class="product-card"><div class="product-card-img-wrap" style="min-height:160px"><div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:3.5rem;color:var(--font-disabled)"><i class="ph ph-device-mobile"></i></div><span class="badge badge-solid badge-secondary product-card-badge">HOT</span><div class="product-card-wishlist"><i class="ph ph-heart"></i></div></div><div class="product-card-body"><div class="product-card-brand">Apple</div><div class="product-card-name">iPhone 15 Pro Max 256GB</div><div class="product-card-price"><span class="price-current">Rp 22.999.000</span></div></div></div>
+            <div class="product-card"><div class="product-card-img-wrap" style="min-height:160px"><div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:3.5rem;color:var(--font-disabled)"><i class="ph ph-headphones"></i></div><span class="badge badge-solid badge-error product-card-badge">-30%</span><div class="product-card-wishlist active"><i class="ph ph-heart-fill"></i></div></div><div class="product-card-body"><div class="product-card-brand">Sony</div><div class="product-card-name">WH-1000XM5 Wireless</div><div class="product-card-price"><span class="price-current">Rp 3.499.000</span><span class="price-original">Rp 4.999.000</span></div></div></div>
+            <div class="product-card"><div class="product-card-img-wrap" style="min-height:160px"><div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:3.5rem;color:var(--font-disabled)"><i class="ph ph-sneaker"></i></div><div class="product-card-wishlist"><i class="ph ph-heart"></i></div></div><div class="product-card-body"><div class="product-card-brand">Nike</div><div class="product-card-name">Air Max 270 React Men's</div><div class="product-card-price"><span class="price-current">Rp 1.899.000</span></div></div></div>
+            <div class="product-card"><div class="product-card-img-wrap" style="min-height:160px"><div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:3.5rem;color:var(--font-disabled)"><i class="ph ph-watch"></i></div><span class="badge badge-solid badge-neutral product-card-badge">New</span><div class="product-card-wishlist"><i class="ph ph-heart"></i></div></div><div class="product-card-body"><div class="product-card-brand">Samsung</div><div class="product-card-name">Galaxy Watch 6 Classic 47mm</div><div class="product-card-price"><span class="price-current">Rp 5.299.000</span></div></div></div>
+          </div>
+        </div>
+        <!-- Promo Banner -->
+        <div style="background:linear-gradient(135deg,var(--color-secondary-500),var(--color-secondary-300));margin:0 var(--space-8) var(--space-8);border-radius:var(--radius-3xl);padding:var(--space-8) var(--space-10);display:flex;align-items:center;justify-content:space-between;color:white;gap:var(--space-6)">
+          <div>
+            <div style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:0.1em;opacity:0.8;margin-bottom:var(--space-2)">Flash Sale — Ends in 02:47:33</div>
+            <h3 style="font-size:var(--fs-3xl);font-weight:var(--fw-bold);margin-bottom:var(--space-2)">Up to 70% Off Electronics</h3>
+            <p style="opacity:0.85">Limited time offer on top brands. Don't miss out!</p>
+          </div>
+          <button class="btn btn-lg" style="background:white;color:var(--color-secondary-700);border:none;flex-shrink:0"><i class="ph ph-lightning"></i> Shop Flash Sale</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── PRODUCT LISTING PAGE ── -->
+  <div class="section">
+    <div class="section-title">Product Listing Page</div>
+    <p class="section-desc">Category page with active filters, sort toolbar, and result grid</p>
+    <div class="page-chrome">
+      <div class="browser-bar">
+        <div class="browser-dots"><div class="browser-dot dot-red"></div><div class="browser-dot dot-yellow"></div><div class="browser-dot dot-green"></div></div>
+        <div class="browser-address"><i class="ph ph-lock-simple" style="color:var(--color-success-500)"></i> fusion.app/shop/electronics</div>
+      </div>
+      <div class="listing-page">
+        <div class="listing-header">
+          <div>
+            <ol class="breadcrumb listing-breadcrumb">
+              <li class="breadcrumb-item"><a href="#">Home</a></li>
+              <li class="breadcrumb-sep"><i class="ph ph-caret-right"></i></li>
+              <li class="breadcrumb-item"><a href="#">Shop</a></li>
+              <li class="breadcrumb-sep"><i class="ph ph-caret-right"></i></li>
+              <li class="breadcrumb-item active">Electronics</li>
+            </ol>
+            <h1 class="listing-title">Electronics</h1>
+            <span class="listing-count">248 products</span>
+          </div>
+        </div>
+        <div class="listing-body">
+          <!-- Filter col -->
+          <div class="listing-filter-col">
+            <div class="filter-panel" style="border:none;padding:0">
+              <div class="filter-panel-header"><span class="filter-panel-title">Filters</span><span class="filter-panel-clear">Clear all</span></div>
+              <div class="filter-section"><div class="filter-section-title">Sub-Category</div><div class="filter-options"><label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" checked /><span class="checkbox-label">Smartphones</span></label><label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" /><span class="checkbox-label">Laptops</span></label><label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" checked /><span class="checkbox-label">Audio</span></label><label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" /><span class="checkbox-label">Wearables</span></label><label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" /><span class="checkbox-label">Cameras</span></label></div></div>
+              <div class="filter-section"><div class="filter-section-title">Brand</div><div class="filter-options"><label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" checked /><span class="checkbox-label">Apple</span></label><label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" /><span class="checkbox-label">Samsung</span></label><label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" checked /><span class="checkbox-label">Sony</span></label><label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" /><span class="checkbox-label">Xiaomi</span></label></div></div>
+              <div class="filter-section"><div class="filter-section-title">Price</div><div class="price-range-inputs"><input class="input input-sm" type="number" placeholder="Min" value="0" /><span class="price-range-sep">–</span><input class="input input-sm" type="number" placeholder="Max" value="30000000" /></div></div>
+              <button class="btn btn-primary btn-md btn-full">Apply Filters</button>
+            </div>
+          </div>
+          <!-- Results -->
+          <div class="listing-results-col">
+            <div class="listing-toolbar">
+              <div class="listing-active-filters">
+                <div class="tag">Smartphones <span class="tag-remove"><i class="ph ph-x"></i></span></div>
+                <div class="tag">Audio <span class="tag-remove"><i class="ph ph-x"></i></span></div>
+                <div class="tag">Apple <span class="tag-remove"><i class="ph ph-x"></i></span></div>
+                <div class="tag">Sony <span class="tag-remove"><i class="ph ph-x"></i></span></div>
+              </div>
+              <div style="display:flex;align-items:center;gap:var(--space-3);flex-shrink:0">
+                <div class="select-wrap"><select class="select" style="font-size:var(--fs-xs);padding:var(--space-1-5) var(--space-8) var(--space-1-5) var(--space-3)"><option>Best Match</option><option>Price ↑</option><option>Price ↓</option><option>Newest</option></select><i class="ph ph-caret-down select-chevron"></i></div>
+                <div class="btn-group"><button class="btn btn-primary btn-sm"><i class="ph ph-grid-four"></i></button><button class="btn btn-neutral btn-sm"><i class="ph ph-list"></i></button></div>
+              </div>
+            </div>
+            <div class="product-grid product-grid-3">
+              <div class="product-card"><div class="product-card-img-wrap" style="min-height:150px"><div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:3rem;color:var(--font-disabled)"><i class="ph ph-device-mobile"></i></div><span class="badge badge-solid badge-secondary product-card-badge">HOT</span><div class="product-card-wishlist"><i class="ph ph-heart"></i></div></div><div class="product-card-body"><div class="product-card-brand">Apple</div><div class="product-card-name">iPhone 15 Pro Max 256GB</div><div style="display:flex;gap:2px;margin-bottom:var(--space-1)"><i class="ph-fill ph-star" style="font-size:0.75rem;color:var(--color-warning-500)"></i><i class="ph-fill ph-star" style="font-size:0.75rem;color:var(--color-warning-500)"></i><i class="ph-fill ph-star" style="font-size:0.75rem;color:var(--color-warning-500)"></i><i class="ph-fill ph-star" style="font-size:0.75rem;color:var(--color-warning-500)"></i><i class="ph-fill ph-star" style="font-size:0.75rem;color:var(--color-warning-500)"></i><span style="font-size:var(--fs-xs);color:var(--font-secondary)">(421)</span></div><div class="product-card-price"><span class="price-current">Rp 22.999.000</span></div></div></div>
+              <div class="product-card"><div class="product-card-img-wrap" style="min-height:150px"><div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:3rem;color:var(--font-disabled)"><i class="ph ph-headphones"></i></div><span class="badge badge-solid badge-error product-card-badge">-30%</span><div class="product-card-wishlist active"><i class="ph ph-heart-fill"></i></div></div><div class="product-card-body"><div class="product-card-brand">Sony</div><div class="product-card-name">WH-1000XM5 Wireless</div><div style="display:flex;gap:2px;margin-bottom:var(--space-1)"><i class="ph-fill ph-star" style="font-size:0.75rem;color:var(--color-warning-500)"></i><i class="ph-fill ph-star" style="font-size:0.75rem;color:var(--color-warning-500)"></i><i class="ph-fill ph-star" style="font-size:0.75rem;color:var(--color-warning-500)"></i><i class="ph-fill ph-star" style="font-size:0.75rem;color:var(--color-warning-500)"></i><i class="ph ph-star" style="font-size:0.75rem;color:var(--color-neutral-300)"></i><span style="font-size:var(--fs-xs);color:var(--font-secondary)">(128)</span></div><div class="product-card-price"><span class="price-current">Rp 3.499.000</span><span class="price-original">Rp 4.999.000</span><span class="price-discount">-30%</span></div></div></div>
+              <div class="product-card"><div class="product-card-img-wrap" style="min-height:150px"><div style="width:100%;height:100%;display:flex;align-items:center;justify-content:center;font-size:3rem;color:var(--font-disabled)"><i class="ph ph-laptop"></i></div><div class="product-card-wishlist"><i class="ph ph-heart"></i></div></div><div class="product-card-body"><div class="product-card-brand">Apple</div><div class="product-card-name">MacBook Pro 14" M3 Pro</div><div style="display:flex;gap:2px;margin-bottom:var(--space-1)"><i class="ph-fill ph-star" style="font-size:0.75rem;color:var(--color-warning-500)"></i><i class="ph-fill ph-star" style="font-size:0.75rem;color:var(--color-warning-500)"></i><i class="ph-fill ph-star" style="font-size:0.75rem;color:var(--color-warning-500)"></i><i class="ph-fill ph-star" style="font-size:0.75rem;color:var(--color-warning-500)"></i><i class="ph-fill ph-star-half" style="font-size:0.75rem;color:var(--color-warning-500)"></i><span style="font-size:var(--fs-xs);color:var(--font-secondary)">(89)</span></div><div class="product-card-price"><span class="price-current">Rp 34.999.000</span></div></div></div>
+            </div>
+            <div style="display:flex;justify-content:center;margin-top:var(--space-8)">
+              <div class="pagination"><div class="page-item disabled"><i class="ph ph-caret-left"></i></div><div class="page-item active">1</div><div class="page-item">2</div><div class="page-item">3</div><div class="page-item ellipsis">…</div><div class="page-item">21</div><div class="page-item"><i class="ph ph-caret-right"></i></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── PRODUCT DETAIL PAGE ── -->
+  <div class="section">
+    <div class="section-title">Product Detail Page</div>
+    <p class="section-desc">Gallery · info panel · options · reviews tab — complete PDP</p>
+    <div class="page-chrome">
+      <div class="browser-bar">
+        <div class="browser-dots"><div class="browser-dot dot-red"></div><div class="browser-dot dot-yellow"></div><div class="browser-dot dot-green"></div></div>
+        <div class="browser-address"><i class="ph ph-lock-simple" style="color:var(--color-success-500)"></i> fusion.app/product/iphone-15-pro-max</div>
+      </div>
+      <div class="pdp-page">
+        <div class="pdp-topbar">
+          <ol class="breadcrumb"><li class="breadcrumb-item"><a href="#">Home</a></li><li class="breadcrumb-sep"><i class="ph ph-caret-right"></i></li><li class="breadcrumb-item"><a href="#">Electronics</a></li><li class="breadcrumb-sep"><i class="ph ph-caret-right"></i></li><li class="breadcrumb-item active">iPhone 15 Pro Max</li></ol>
+        </div>
+        <div class="pdp-body">
+          <div class="product-detail-layout">
+            <div class="product-gallery">
+              <div class="product-main-img" style="height:360px;display:flex;align-items:center;justify-content:center;font-size:6rem;color:var(--font-disabled)"><i class="ph ph-device-mobile"></i></div>
+              <div class="product-thumbs">
+                <div class="product-thumb active" style="display:flex;align-items:center;justify-content:center;font-size:1.2rem;color:var(--font-disabled)"><i class="ph ph-device-mobile"></i></div>
+                <div class="product-thumb" style="display:flex;align-items:center;justify-content:center;font-size:1.2rem;color:var(--font-disabled)"><i class="ph ph-device-mobile"></i></div>
+                <div class="product-thumb" style="display:flex;align-items:center;justify-content:center;font-size:1.2rem;color:var(--font-disabled)"><i class="ph ph-device-mobile"></i></div>
+              </div>
+            </div>
+            <div class="product-info">
+              <div>
+                <div class="product-info-brand">Apple</div>
+                <h1 class="product-info-name">iPhone 15 Pro Max 256GB Natural Titanium</h1>
+              </div>
+              <div style="display:flex;align-items:center;gap:var(--space-4)">
+                <div class="rating"><div class="rating-stars"><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star-half"></i></div><span class="rating-count">4.7 (421 reviews)</span></div>
+                <span class="badge badge-success badge-dot">In Stock</span>
+                <span style="font-size:var(--fs-xs);color:var(--font-secondary)">47 units left</span>
+              </div>
+              <div style="display:flex;align-items:baseline;gap:var(--space-3)">
+                <div class="product-info-price">Rp 22.999.000</div>
+                <span class="price-original" style="font-size:var(--fs-base)">Rp 24.999.000</span>
+                <span class="badge badge-solid badge-error">Save 8%</span>
+              </div>
+              <div class="product-options">
+                <div>
+                  <div class="product-option-title">Color — <span style="color:var(--font-secondary);font-weight:var(--fw-regular)">Natural Titanium</span></div>
+                  <div class="option-swatches">
+                    <div class="option-swatch-color active" style="background:var(--color-neutral-300)" title="Natural Titanium"></div>
+                    <div class="option-swatch-color" style="background:var(--color-neutral-900)" title="Black Titanium"></div>
+                    <div class="option-swatch-color" style="background:#C0C0C0" title="White Titanium"></div>
+                    <div class="option-swatch-color" style="background:#4A90D9" title="Blue Titanium"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="product-option-title">Storage</div>
+                  <div class="option-sizes">
+                    <div class="option-size">128GB</div>
+                    <div class="option-size active">256GB</div>
+                    <div class="option-size">512GB</div>
+                    <div class="option-size out-of-stock">1TB</div>
+                  </div>
+                </div>
+              </div>
+              <div style="padding:var(--space-4);background:var(--color-primary-50);border-radius:var(--radius-xl);border:1px solid var(--color-primary-100)">
+                <div style="display:flex;align-items:center;gap:var(--space-2);font-size:var(--fs-sm);color:var(--color-primary-700)"><i class="ph ph-truck"></i> <strong>Free shipping</strong> on this item — Arrives Jan 28</div>
+              </div>
+              <div class="product-cta">
+                <button class="btn btn-primary btn-lg" style="flex:1"><i class="ph ph-shopping-cart"></i> Add to Cart</button>
+                <button class="btn btn-secondary btn-lg" style="flex:1"><i class="ph ph-lightning"></i> Buy Now</button>
+                <button class="btn btn-icon btn-outline btn-lg"><i class="ph ph-heart"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tabs section -->
+          <div class="pdp-tabs-section">
+            <div class="tabs">
+              <div class="tabs-list">
+                <div class="tab-item active">Description</div>
+                <div class="tab-item">Specifications</div>
+                <div class="tab-item">Reviews <span class="tab-badge">421</span></div>
+                <div class="tab-item">Q&amp;A <span class="tab-badge">38</span></div>
+              </div>
+              <div class="tab-panel">
+                <p style="font-size:var(--fs-sm);color:var(--font-secondary);line-height:1.8;max-width:680px">The iPhone 15 Pro Max features a titanium design with the industry's best iPhone camera system, the powerful A17 Pro chip, a customizable Action button, and USB 3 speeds via USB-C.</p>
+                <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-4);margin-top:var(--space-6)">
+                  <div style="padding:var(--space-4);border:1px solid var(--border-primary);border-radius:var(--radius-xl);text-align:center"><i class="ph ph-camera" style="font-size:1.5rem;color:var(--color-primary-500);margin-bottom:var(--space-2)"></i><div style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);color:var(--font-primary)">48MP Main Camera</div></div>
+                  <div style="padding:var(--space-4);border:1px solid var(--border-primary);border-radius:var(--radius-xl);text-align:center"><i class="ph ph-cpu" style="font-size:1.5rem;color:var(--color-secondary-500);margin-bottom:var(--space-2)"></i><div style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);color:var(--font-primary)">A17 Pro Chip</div></div>
+                  <div style="padding:var(--space-4);border:1px solid var(--border-primary);border-radius:var(--radius-xl);text-align:center"><i class="ph ph-battery-charging" style="font-size:1.5rem;color:var(--color-tertiary-500);margin-bottom:var(--space-2)"></i><div style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);color:var(--font-primary)">29-hr Battery</div></div>
+                  <div style="padding:var(--space-4);border:1px solid var(--border-primary);border-radius:var(--radius-xl);text-align:center"><i class="ph ph-shield-check" style="font-size:1.5rem;color:var(--color-quinary-500);margin-bottom:var(--space-2)"></i><div style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);color:var(--font-primary)">Titanium Build</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── CHECKOUT PAGE ── -->
+  <div class="section">
+    <div class="section-title">Checkout Page</div>
+    <p class="section-desc">Multi-step checkout: cart items · shipping · payment · order summary sidebar</p>
+    <div class="page-chrome">
+      <div class="browser-bar">
+        <div class="browser-dots"><div class="browser-dot dot-red"></div><div class="browser-dot dot-yellow"></div><div class="browser-dot dot-green"></div></div>
+        <div class="browser-address"><i class="ph ph-lock-simple" style="color:var(--color-success-500)"></i> fusion.app/checkout</div>
+      </div>
+      <div class="checkout-page">
+        <div style="padding:var(--space-5) var(--space-8);background:var(--bg-primary);border-bottom:1px solid var(--border-primary);display:flex;align-items:center;gap:var(--space-6)">
+          <a href="#" class="topbar-brand" style="font-size:var(--fs-base)"><div class="topbar-brand-icon" style="width:28px;height:28px;font-size:0.8rem"><i class="ph ph-sparkle"></i></div>Fusion</a>
+          <div class="stepper" style="flex:1">
+            <div class="stepper-item completed"><div class="stepper-header"><div class="stepper-circle"><i class="ph ph-check"></i></div><div class="stepper-line"></div></div><div class="stepper-label"><div class="stepper-title">Cart</div></div></div>
+            <div class="stepper-item active"><div class="stepper-header"><div class="stepper-circle">2</div><div class="stepper-line"></div></div><div class="stepper-label"><div class="stepper-title">Shipping</div></div></div>
+            <div class="stepper-item"><div class="stepper-header"><div class="stepper-circle">3</div><div class="stepper-line"></div></div><div class="stepper-label"><div class="stepper-title">Payment</div></div></div>
+            <div class="stepper-item"><div class="stepper-header"><div class="stepper-circle">4</div></div><div class="stepper-label"><div class="stepper-title">Review</div></div></div>
+          </div>
+        </div>
+        <div class="checkout-layout">
+          <!-- Main -->
+          <div class="checkout-main">
+            <!-- Cart items -->
+            <div class="checkout-section">
+              <div class="checkout-section-header">
+                <div class="checkout-step-num"><i class="ph ph-check" style="font-size:0.7rem"></i></div>
+                <span class="checkout-section-title">Cart Items (2)</span>
+              </div>
+              <div class="checkout-section-body">
+                <div class="cart-item">
+                  <div class="cart-item-img" style="display:flex;align-items:center;justify-content:center;font-size:1.8rem;color:var(--font-disabled)"><i class="ph ph-device-mobile"></i></div>
+                  <div class="cart-item-info">
+                    <div class="cart-item-name">iPhone 15 Pro Max 256GB — Natural Titanium</div>
+                    <div class="cart-item-meta">Color: Natural Titanium · Storage: 256GB</div>
+                    <div style="display:flex;align-items:center;justify-content:space-between">
+                      <div class="cart-qty"><button class="cart-qty-btn"><i class="ph ph-minus"></i></button><span class="cart-qty-val">1</span><button class="cart-qty-btn"><i class="ph ph-plus"></i></button></div>
+                      <span class="cart-item-price">Rp 22.999.000</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="cart-item">
+                  <div class="cart-item-img" style="display:flex;align-items:center;justify-content:center;font-size:1.8rem;color:var(--font-disabled)"><i class="ph ph-headphones"></i></div>
+                  <div class="cart-item-info">
+                    <div class="cart-item-name">Sony WH-1000XM5 Wireless Headphones</div>
+                    <div class="cart-item-meta">Color: Black</div>
+                    <div style="display:flex;align-items:center;justify-content:space-between">
+                      <div class="cart-qty"><button class="cart-qty-btn"><i class="ph ph-minus"></i></button><span class="cart-qty-val">1</span><button class="cart-qty-btn"><i class="ph ph-plus"></i></button></div>
+                      <span class="cart-item-price">Rp 3.499.000</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- Shipping -->
+            <div class="checkout-section">
+              <div class="checkout-section-header">
+                <div class="checkout-step-num">2</div>
+                <span class="checkout-section-title">Shipping Address</span>
+              </div>
+              <div class="checkout-section-body">
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)">
+                  <div class="input-wrap"><label class="input-label">Full Name <span class="required">*</span></label><input class="input" value="Fernando Cruz" /></div>
+                  <div class="input-wrap"><label class="input-label">Phone <span class="required">*</span></label><input class="input" value="+62 812 3456 7890" /></div>
+                  <div class="input-wrap"><label class="input-label">Province</label><div class="select-wrap"><select class="select"><option>DKI Jakarta</option></select><i class="ph ph-caret-down select-chevron"></i></div></div>
+                  <div class="input-wrap"><label class="input-label">City</label><input class="input" value="South Jakarta" /></div>
+                  <div class="input-wrap" style="grid-column:span 2"><label class="input-label">Full Address</label><textarea class="input" rows="2">Jl. Sudirman No. 123, Kebayoran Baru</textarea></div>
+                </div>
+              </div>
+            </div>
+            <!-- Shipping method -->
+            <div class="checkout-section">
+              <div class="checkout-section-header">
+                <div class="checkout-step-num">3</div>
+                <span class="checkout-section-title">Shipping Method</span>
+              </div>
+              <div class="checkout-section-body">
+                <div style="display:flex;flex-direction:column;gap:var(--space-3)">
+                  <label style="display:flex;align-items:center;justify-content:space-between;padding:var(--space-4);border:2px solid var(--color-primary-500);border-radius:var(--radius-xl);background:var(--color-primary-50);cursor:pointer">
+                    <div style="display:flex;align-items:center;gap:var(--space-3)"><input type="radio" class="radio-input" name="ship" checked /><div><div style="font-size:var(--fs-sm);font-weight:var(--fw-semibold);color:var(--font-primary)">Standard Shipping</div><div style="font-size:var(--fs-xs);color:var(--font-secondary)">Estimated 3–5 business days</div></div></div>
+                    <span style="font-size:var(--fs-sm);font-weight:var(--fw-semibold);color:var(--color-success-500)">FREE</span>
+                  </label>
+                  <label style="display:flex;align-items:center;justify-content:space-between;padding:var(--space-4);border:1px solid var(--border-secondary);border-radius:var(--radius-xl);cursor:pointer">
+                    <div style="display:flex;align-items:center;gap:var(--space-3)"><input type="radio" class="radio-input" name="ship" /><div><div style="font-size:var(--fs-sm);font-weight:var(--fw-semibold);color:var(--font-primary)">Express Shipping</div><div style="font-size:var(--fs-xs);color:var(--font-secondary)">Estimated 1–2 business days</div></div></div>
+                    <span style="font-size:var(--fs-sm);font-weight:var(--fw-semibold);color:var(--font-primary)">Rp 35.000</span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Sidebar -->
+          <div class="checkout-sidebar">
+            <div class="order-summary">
+              <div class="order-summary-header"><div class="order-summary-title">Order Summary</div></div>
+              <div class="order-summary-body">
+                <div class="order-line"><span class="order-line-label">Subtotal (2 items)</span><span class="order-line-value">Rp 26.498.000</span></div>
+                <div class="order-line discount"><span class="order-line-label">Discount</span><span class="order-line-value">-Rp 2.000.000</span></div>
+                <div class="order-line"><span class="order-line-label">Shipping</span><span class="order-line-value" style="color:var(--color-success-500)">FREE</span></div>
+                <div class="order-line"><span class="order-line-label">Tax (11%)</span><span class="order-line-value">Rp 2.694.780</span></div>
+              </div>
+              <div class="order-total"><span class="order-total-label">Total</span><span class="order-total-value">Rp 27.192.780</span></div>
+              <div class="order-cta">
+                <div class="input-wrap"><label class="input-label">Promo Code</label><div class="input-group"><input class="input" placeholder="Enter code" /><div class="input-group-addon" style="cursor:pointer;color:var(--color-primary-500);font-weight:var(--fw-semibold)">Apply</div></div></div>
+                <button class="btn btn-primary btn-lg btn-full"><i class="ph ph-lock-simple"></i> Proceed to Payment</button>
+                <div style="display:flex;align-items:center;justify-content:center;gap:var(--space-2);font-size:var(--fs-xs);color:var(--font-placeholder)"><i class="ph ph-shield-check"></i> SSL secured · All payments encrypted</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── ORDER SUCCESS PAGE ── -->
+  <div class="section">
+    <div class="section-title">Order Success Page</div>
+    <p class="section-desc">Post-purchase confirmation with order ID and next steps</p>
+    <div class="page-chrome">
+      <div class="browser-bar">
+        <div class="browser-dots"><div class="browser-dot dot-red"></div><div class="browser-dot dot-yellow"></div><div class="browser-dot dot-green"></div></div>
+        <div class="browser-address"><i class="ph ph-lock-simple" style="color:var(--color-success-500)"></i> fusion.app/order/success</div>
+      </div>
+      <div class="success-page">
+        <div class="success-card">
+          <div class="success-icon-wrap"><i class="ph-fill ph-check-circle"></i></div>
+          <div>
+            <div class="success-title">Order Placed!</div>
+            <p class="success-subtitle">Thank you, Fernando. Your order has been confirmed and will be shipped within 24 hours.</p>
+          </div>
+          <div class="success-order-id"><i class="ph ph-package"></i> Order ID: <span>#FUS-2024-8821</span></div>
+          <div class="success-steps">
+            <div class="success-step"><i class="ph-fill ph-check-circle"></i><span>Order confirmed — Jan 24, 2025 at 14:32</span></div>
+            <div class="success-step"><i class="ph ph-circle" style="color:var(--font-disabled)"></i><span>Packing &amp; processing — estimated 1–2 hours</span></div>
+            <div class="success-step"><i class="ph ph-circle" style="color:var(--font-disabled)"></i><span>Shipped — estimated Jan 25</span></div>
+            <div class="success-step"><i class="ph ph-circle" style="color:var(--font-disabled)"></i><span>Delivered — estimated Jan 28</span></div>
+          </div>
+          <div class="success-cta">
+            <button class="btn btn-primary btn-md" style="flex:1"><i class="ph ph-package"></i> Track Order</button>
+            <button class="btn btn-neutral btn-md" style="flex:1"><i class="ph ph-storefront"></i> Continue Shopping</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── DASHBOARD PAGE ── -->
+  <div class="section">
+    <div class="section-title">Dashboard Page</div>
+    <p class="section-desc">Admin/seller dashboard — KPIs, charts, orders table, in-app shell</p>
+    <div class="page-chrome">
+      <div class="browser-bar">
+        <div class="browser-dots"><div class="browser-dot dot-red"></div><div class="browser-dot dot-yellow"></div><div class="browser-dot dot-green"></div></div>
+        <div class="browser-address"><i class="ph ph-lock-simple" style="color:var(--color-success-500)"></i> admin.fusion.app/dashboard</div>
+      </div>
+      <div style="display:flex;height:620px;overflow:hidden">
+        <!-- Sidebar -->
+        <div class="sidebar" style="min-height:0">
+          <div class="sidebar-header"><div class="sidebar-logo"><i class="ph ph-sparkle"></i></div><span class="sidebar-brand-name">Fusion Admin</span></div>
+          <div class="sidebar-body">
+            <div class="sidebar-group">
+              <div class="sidebar-group-label">Main</div>
+              <div class="sidebar-item active"><i class="ph ph-squares-four sidebar-item-icon"></i><span class="sidebar-item-label">Dashboard</span></div>
+              <div class="sidebar-item"><i class="ph ph-package sidebar-item-icon"></i><span class="sidebar-item-label">Products</span><span class="sidebar-item-badge"><span class="badge badge-primary">124</span></span></div>
+              <div class="sidebar-item"><i class="ph ph-shopping-bag sidebar-item-icon"></i><span class="sidebar-item-label">Orders</span><span class="sidebar-item-badge"><span class="badge badge-error">7</span></span></div>
+              <div class="sidebar-item"><i class="ph ph-users sidebar-item-icon"></i><span class="sidebar-item-label">Customers</span></div>
+            </div>
+            <div class="sidebar-group">
+              <div class="sidebar-group-label">Analytics</div>
+              <div class="sidebar-item"><i class="ph ph-chart-line sidebar-item-icon"></i><span class="sidebar-item-label">Revenue</span></div>
+              <div class="sidebar-item"><i class="ph ph-chart-bar sidebar-item-icon"></i><span class="sidebar-item-label">Reports</span></div>
+            </div>
+            <div class="sidebar-group">
+              <div class="sidebar-group-label">Config</div>
+              <div class="sidebar-item"><i class="ph ph-gear sidebar-item-icon"></i><span class="sidebar-item-label">Settings</span></div>
+            </div>
+          </div>
+          <div class="sidebar-footer"><div class="sidebar-item"><div class="avatar avatar-sm avatar-secondary" style="flex-shrink:0">FC</div><span class="sidebar-item-label">Fernando Cruz</span></div></div>
+        </div>
+        <!-- Content -->
+        <div class="dashboard-body" style="overflow:hidden">
+          <div class="dashboard-topbar">
+            <div><div class="dashboard-page-title" style="font-size:var(--fs-2xl)">Dashboard</div><div class="dashboard-page-subtitle">Jan 24, 2025 · Welcome back, Fernando</div></div>
+            <div style="display:flex;align-items:center;gap:var(--space-3)">
+              <div class="search-bar" style="max-width:200px"><i class="ph ph-magnifying-glass search-icon"></i><input type="text" placeholder="Search..." /></div>
+              <button class="btn btn-icon btn-ghost btn-md" style="position:relative"><i class="ph ph-bell"></i><span style="position:absolute;top:4px;right:4px;width:8px;height:8px;background:var(--color-error-500);border-radius:var(--radius-full);border:2px solid white"></span></button>
+              <button class="btn btn-primary btn-sm"><i class="ph ph-plus"></i> Add Product</button>
+            </div>
+          </div>
+          <div class="dashboard-content" style="overflow-y:auto">
+            <!-- Stats -->
+            <div class="stats-grid">
+              <div class="stat-card"><div class="stat-card-header"><div><div class="stat-card-label">Revenue</div><div class="stat-card-value" style="font-size:var(--fs-2xl)">Rp 847M</div></div><div class="stat-card-icon stat-icon-primary"><i class="ph ph-currency-circle-dollar"></i></div></div><div class="stat-card-footer"><span class="stat-trend-up"><i class="ph ph-trend-up"></i> +18%</span> vs last month</div></div>
+              <div class="stat-card"><div class="stat-card-header"><div><div class="stat-card-label">Orders</div><div class="stat-card-value" style="font-size:var(--fs-2xl)">4,821</div></div><div class="stat-card-icon stat-icon-secondary"><i class="ph ph-shopping-bag"></i></div></div><div class="stat-card-footer"><span class="stat-trend-up"><i class="ph ph-trend-up"></i> +6.4%</span> vs last month</div></div>
+              <div class="stat-card"><div class="stat-card-header"><div><div class="stat-card-label">Customers</div><div class="stat-card-value" style="font-size:var(--fs-2xl)">12.4K</div></div><div class="stat-card-icon stat-icon-tertiary"><i class="ph ph-users"></i></div></div><div class="stat-card-footer"><span class="stat-trend-up"><i class="ph ph-trend-up"></i> +9.1%</span> vs last month</div></div>
+              <div class="stat-card"><div class="stat-card-header"><div><div class="stat-card-label">Returns</div><div class="stat-card-value" style="font-size:var(--fs-2xl)">127</div></div><div class="stat-card-icon stat-icon-quaternary"><i class="ph ph-arrow-counter-clockwise"></i></div></div><div class="stat-card-footer"><span class="stat-trend-down"><i class="ph ph-trend-down"></i> -3.2%</span> vs last month</div></div>
+            </div>
+            <!-- Charts -->
+            <div class="charts-row">
+              <div class="chart-card"><div class="chart-card-header"><span class="chart-card-title">Revenue Overview</span><div style="display:flex;gap:var(--space-2)"><button class="btn btn-neutral btn-sm">Week</button><button class="btn btn-primary btn-sm">Month</button><button class="btn btn-neutral btn-sm">Year</button></div></div><div class="chart-placeholder"><i class="ph ph-chart-line-up" style="font-size:2.5rem;margin-right:var(--space-3)"></i> Revenue chart renders here</div></div>
+              <div class="chart-card"><div class="chart-card-header"><span class="chart-card-title">Categories</span></div><div class="chart-placeholder"><i class="ph ph-chart-donut" style="font-size:2.5rem;margin-right:var(--space-3)"></i> Donut chart renders here</div></div>
+            </div>
+            <!-- Recent Orders -->
+            <div class="chart-card">
+              <div class="chart-card-header">
+                <span class="chart-card-title">Recent Orders</span>
+                <button class="btn btn-neutral btn-sm">View All</button>
+              </div>
+              <div class="table-wrap" style="border:none;border-radius:0">
+                <table class="table">
+                  <thead><tr><th>Order</th><th>Customer</th><th>Product</th><th>Amount</th><th>Status</th><th>Date</th></tr></thead>
+                  <tbody>
+                    <tr><td style="font-weight:var(--fw-medium)">#FUS-8821</td><td><div style="display:flex;align-items:center;gap:var(--space-2)"><div class="avatar avatar-xs avatar-primary">FC</div>Fernando Cruz</div></td><td style="color:var(--font-secondary)">iPhone 15 Pro Max</td><td style="font-weight:var(--fw-semibold)">Rp 22.999.000</td><td><span class="badge badge-info badge-dot">Shipped</span></td><td style="color:var(--font-secondary);font-size:var(--fs-xs)">Jan 24, 2025</td></tr>
+                    <tr><td style="font-weight:var(--fw-medium)">#FUS-8820</td><td><div style="display:flex;align-items:center;gap:var(--space-2)"><div class="avatar avatar-xs avatar-secondary">AB</div>Alex Brown</div></td><td style="color:var(--font-secondary)">Sony WH-1000XM5</td><td style="font-weight:var(--fw-semibold)">Rp 3.499.000</td><td><span class="badge badge-success badge-dot">Delivered</span></td><td style="color:var(--font-secondary);font-size:var(--fs-xs)">Jan 23, 2025</td></tr>
+                    <tr><td style="font-weight:var(--fw-medium)">#FUS-8819</td><td><div style="display:flex;align-items:center;gap:var(--space-2)"><div class="avatar avatar-xs avatar-tertiary">MJ</div>Maria Johnson</div></td><td style="color:var(--font-secondary)">MacBook Pro 14" M3</td><td style="font-weight:var(--fw-semibold)">Rp 34.999.000</td><td><span class="badge badge-warning badge-dot">Processing</span></td><td style="color:var(--font-secondary);font-size:var(--fs-xs)">Jan 23, 2025</td></tr>
+                    <tr><td style="font-weight:var(--fw-medium)">#FUS-8818</td><td><div style="display:flex;align-items:center;gap:var(--space-2)"><div class="avatar avatar-xs avatar-quinary">PK</div>Peter Kim</div></td><td style="color:var(--font-secondary)">Nike Air Max 270</td><td style="font-weight:var(--fw-semibold)">Rp 1.899.000</td><td><span class="badge badge-error badge-dot">Cancelled</span></td><td style="color:var(--font-secondary);font-size:var(--fs-xs)">Jan 22, 2025</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+<script src="pages.js"></script>
+</body>
+</html>

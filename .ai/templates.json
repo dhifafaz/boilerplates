@@ -1,0 +1,60 @@
+{
+  "web": [
+    {
+      "name": "web-reactjs",
+      "description": "ReactJS Base Project Template for Web App",
+      "path": "https://git.blackeye.id/fullstack/vibe-code/fs-vibe-base/-/tree/master/.ai/boilerplates/web-reactjs",
+      "skills": "https://git.blackeye.id/fullstack/vibe-code/fs-vibe-base/-/tree/master/.ai/brains/reactjs/skills",
+      "rules": "https://git.blackeye.id/fullstack/vibe-code/fs-vibe-base/-/tree/master/.ai/brains/reactjs/rules",
+      "design_systems": [
+        {
+          "name": "fusion",
+          "path": "https://git.blackeye.id/fullstack/vibe-code/fs-vibe-base/-/tree/master/.ai/design-systems/web/fusion"
+        },
+        {
+          "name": "tactical",
+          "path": "https://git.blackeye.id/fullstack/vibe-code/fs-vibe-base/-/tree/master/.ai/design-systems/web/tactical"
+        }
+      ]
+    },
+    {
+      "name": "web-nextjs",
+      "description": "NextJS Base Project Template for Web App",
+      "path": "",
+      "skills": "",
+      "rules": "",
+      "design_systems": []
+    }
+  ],
+  "backend": [
+    {
+      "name": "be-python",
+      "description": "FastAPI Base Project Template for Backend Service",
+      "path": "https://git.blackeye.id/fullstack/vibe-code/fs-vibe-base/-/tree/master/.ai/boilerplates/be-python",
+      "skills": "https://git.blackeye.id/fullstack/vibe-code/fs-vibe-base/-/tree/master/.ai/brains/python/skills",
+      "rules": "https://git.blackeye.id/fullstack/vibe-code/fs-vibe-base/-/tree/master/.ai/brains/python/rules"
+    },
+    {
+      "name": "be-rust",
+      "description": "Rust Base Project Template for Backend Service",
+      "path": "https://git.blackeye.id/fullstack/vibe-code/fs-vibe-base/-/tree/master/.ai/boilerplates/be-rust",
+      "skills": "https://git.blackeye.id/fullstack/vibe-code/fs-vibe-base/-/tree/master/.ai/brains/rust/skills",
+      "rules": "https://git.blackeye.id/fullstack/vibe-code/fs-vibe-base/-/tree/master/.ai/brains/rust/rules"
+    }
+  ],
+  "mobile": [
+    {
+      "name": "mobile-flutter",
+      "description": "Flutter Base Project Template for Mobile App",
+      "path": "https://git.blackeye.id/fullstack/vibe-code/fs-vibe-base/-/tree/master/.ai/boilerplates/mobile-flutter",
+      "skills": "https://git.blackeye.id/fullstack/vibe-code/fs-vibe-base/-/tree/master/.ai/brains/flutter/skills",
+      "rules": "https://git.blackeye.id/fullstack/vibe-code/fs-vibe-base/-/tree/master/.ai/brains/flutter/rules",
+      "design_systems": [
+        {
+          "name": "fusion",
+          "path": "https://git.blackeye.id/fullstack/vibe-code/fs-vibe-base/-/tree/master/.ai/design-systems/mobile/fusion"
+        }
+      ]
+    }
+  ]
+}

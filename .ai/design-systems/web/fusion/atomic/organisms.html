@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Organisms — Fusion Web Design System</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { corePlugins: { preflight: false } };</script>
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/bold/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="atoms.css" />
+  <link rel="stylesheet" href="molecules.css" />
+  <link rel="stylesheet" href="organisms.css" />
+</head>
+<body>
+<div class="catalog-page">
+
+  <!-- Header -->
+  <div class="catalog-header">
+    <h1>Organisms <span style="color:var(--color-tertiary-500)">·</span> Fusion Web</h1>
+    <p>Complex, self-contained UI sections composed of molecules and atoms</p>
+  </div>
+
+  <!-- Nav -->
+  <nav class="catalog-nav">
+    <a href="index.html"><i class="ph ph-house"></i> Home</a>
+    <a href="atoms.html"><i class="ph ph-atom"></i> Atoms</a>
+    <a href="molecules.html"><i class="ph ph-circles-three-plus"></i> Molecules</a>
+    <a href="organisms.html" class="active"><i class="ph ph-tree-structure"></i> Organisms</a>
+    <a href="templates.html"><i class="ph ph-layout"></i> Templates</a>
+    <a href="pages.html"><i class="ph ph-browser"></i> Pages</a>
+  </nav>
+
+  <!-- ── TOPBAR ── -->
+  <div class="section">
+    <div class="section-title">Top Navigation Bar</div>
+    <p class="section-desc">Sticky header with brand, nav items, search, and actions</p>
+    <div class="web-frame">
+      <div class="topbar">
+        <a href="#" class="topbar-brand">
+          <div class="topbar-brand-icon"><i class="ph ph-sparkle"></i></div>
+          Fusion
+        </a>
+        <nav class="topbar-nav">
+          <div class="topbar-nav-item active"><i class="ph ph-house"></i> Home</div>
+          <div class="topbar-nav-item"><i class="ph ph-storefront"></i> Shop</div>
+          <div class="topbar-nav-item"><i class="ph ph-tag"></i> Deals</div>
+          <div class="topbar-nav-item"><i class="ph ph-grid-four"></i> Categories</div>
+        </nav>
+        <div class="topbar-spacer"></div>
+        <div class="search-bar" style="max-width:260px">
+          <i class="ph ph-magnifying-glass search-icon"></i>
+          <input type="text" placeholder="Search products..." />
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-icon btn-ghost btn-md" style="position:relative">
+            <i class="ph ph-bell"></i>
+            <span style="position:absolute;top:4px;right:4px;width:8px;height:8px;background:var(--color-error-500);border-radius:var(--radius-full);border:2px solid white"></span>
+          </button>
+          <button class="btn btn-icon btn-ghost btn-md"><i class="ph ph-shopping-cart"></i></button>
+          <div class="avatar avatar-sm avatar-primary">FC</div>
+        </div>
+      </div>
+      <div style="padding:var(--space-6);text-align:center;color:var(--font-placeholder);font-size:var(--fs-sm);background:var(--bg-secondary)">
+        Page content area
+      </div>
+    </div>
+  </div>
+
+  <!-- ── SIDEBAR ── -->
+  <div class="section">
+    <div class="section-title">Sidebar Navigation</div>
+    <p class="section-desc">Collapsible sidebar with grouped nav items, badges, and user profile</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-6)">
+      <!-- Expanded -->
+      <div>
+        <div class="component-label">Expanded (256px)</div>
+        <div class="web-frame" style="height:420px;overflow:hidden">
+          <div style="display:flex;height:100%">
+            <div class="sidebar" style="min-height:0">
+              <div class="sidebar-header">
+                <div class="sidebar-logo"><i class="ph ph-sparkle"></i></div>
+                <span class="sidebar-brand-name">Fusion Admin</span>
+                <button class="btn btn-icon btn-ghost btn-sm" style="margin-left:auto"><i class="ph ph-sidebar"></i></button>
+              </div>
+              <div class="sidebar-body">
+                <div class="sidebar-group">
+                  <div class="sidebar-group-label">Main</div>
+                  <div class="sidebar-item active"><i class="ph ph-squares-four sidebar-item-icon"></i><span class="sidebar-item-label">Dashboard</span></div>
+                  <div class="sidebar-item"><i class="ph ph-package sidebar-item-icon"></i><span class="sidebar-item-label">Products</span><span class="sidebar-item-badge"><span class="badge badge-primary">124</span></span></div>
+                  <div class="sidebar-item"><i class="ph ph-shopping-bag sidebar-item-icon"></i><span class="sidebar-item-label">Orders</span><span class="sidebar-item-badge"><span class="badge badge-error">7</span></span></div>
+                  <div class="sidebar-item"><i class="ph ph-users sidebar-item-icon"></i><span class="sidebar-item-label">Customers</span></div>
+                </div>
+                <div class="sidebar-group">
+                  <div class="sidebar-group-label">Analytics</div>
+                  <div class="sidebar-item"><i class="ph ph-chart-line sidebar-item-icon"></i><span class="sidebar-item-label">Revenue</span></div>
+                  <div class="sidebar-item"><i class="ph ph-chart-bar sidebar-item-icon"></i><span class="sidebar-item-label">Reports</span></div>
+                </div>
+              </div>
+              <div class="sidebar-footer">
+                <div class="sidebar-item"><div class="avatar avatar-sm avatar-secondary" style="flex-shrink:0">AB</div><span class="sidebar-item-label">Admin User</span></div>
+              </div>
+            </div>
+            <div style="flex:1;background:var(--bg-secondary);display:flex;align-items:center;justify-content:center;color:var(--font-placeholder);font-size:var(--fs-sm)">Content</div>
+          </div>
+        </div>
+      </div>
+      <!-- Collapsed -->
+      <div>
+        <div class="component-label">Collapsed (72px)</div>
+        <div class="web-frame" style="height:420px;overflow:hidden">
+          <div style="display:flex;height:100%">
+            <div class="sidebar collapsed" style="min-height:0">
+              <div class="sidebar-header">
+                <div class="sidebar-logo"><i class="ph ph-sparkle"></i></div>
+              </div>
+              <div class="sidebar-body">
+                <div class="sidebar-group">
+                  <div class="sidebar-group-label">M</div>
+                  <div class="sidebar-item active"><i class="ph ph-squares-four sidebar-item-icon"></i></div>
+                  <div class="sidebar-item"><i class="ph ph-package sidebar-item-icon"></i></div>
+                  <div class="sidebar-item"><i class="ph ph-shopping-bag sidebar-item-icon"></i></div>
+                  <div class="sidebar-item"><i class="ph ph-users sidebar-item-icon"></i></div>
+                </div>
+              </div>
+            </div>
+            <div style="flex:1;background:var(--bg-secondary);display:flex;align-items:center;justify-content:center;color:var(--font-placeholder);font-size:var(--fs-sm)">Content</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── MODAL ── -->
+  <div class="section">
+    <div class="section-title">Modal / Dialog</div>
+    <p class="section-desc">Overlay dialog — sizes sm · default · lg · confirmation</p>
+    <div class="demo-row" style="gap:var(--space-4)">
+      <button class="btn btn-primary btn-md" onclick="document.getElementById('modal1').classList.add('open')">Open Modal</button>
+      <button class="btn btn-destructive btn-md" onclick="document.getElementById('modal2').classList.add('open')">Delete Confirm</button>
+      <button class="btn btn-neutral btn-md" onclick="document.getElementById('modal3').classList.add('open')">Large Modal</button>
+    </div>
+
+    <!-- Modal 1 -->
+    <div class="modal-overlay" id="modal1" onclick="if(event.target===this)this.classList.remove('open')">
+      <div class="modal">
+        <div class="modal-header">
+          <div>
+            <div class="modal-title">Add Shipping Address</div>
+            <div class="modal-subtitle">Fill in the delivery details below</div>
+          </div>
+          <button class="modal-close" onclick="document.getElementById('modal1').classList.remove('open')"><i class="ph ph-x"></i></button>
+        </div>
+        <div class="modal-body">
+          <div style="display:flex;flex-direction:column;gap:var(--space-4)">
+            <div class="input-wrap">
+              <label class="input-label">Full Name <span class="required">*</span></label>
+              <input class="input" placeholder="Fernando Cruz" type="text" />
+            </div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)">
+              <div class="input-wrap">
+                <label class="input-label">Province <span class="required">*</span></label>
+                <div class="select-wrap"><select class="select"><option>DKI Jakarta</option><option>Jawa Barat</option></select><i class="ph ph-caret-down select-chevron"></i></div>
+              </div>
+              <div class="input-wrap">
+                <label class="input-label">City <span class="required">*</span></label>
+                <input class="input" placeholder="South Jakarta" type="text" />
+              </div>
+            </div>
+            <div class="input-wrap">
+              <label class="input-label">Full Address <span class="required">*</span></label>
+              <textarea class="input" rows="3" placeholder="Jl. Sudirman No. 123, Kebayoran Baru..."></textarea>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-neutral btn-md" onclick="document.getElementById('modal1').classList.remove('open')">Cancel</button>
+          <button class="btn btn-primary btn-md"><i class="ph ph-check"></i> Save Address</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 2 — Confirm Delete -->
+    <div class="modal-overlay" id="modal2" onclick="if(event.target===this)this.classList.remove('open')">
+      <div class="modal modal-sm">
+        <div class="modal-header">
+          <div style="display:flex;align-items:center;gap:var(--space-3)">
+            <div style="width:40px;height:40px;border-radius:var(--radius-xl);background:var(--color-error-50);display:flex;align-items:center;justify-content:center;color:var(--color-error-500);font-size:1.25rem"><i class="ph ph-trash"></i></div>
+            <div class="modal-title">Delete Product</div>
+          </div>
+          <button class="modal-close" onclick="document.getElementById('modal2').classList.remove('open')"><i class="ph ph-x"></i></button>
+        </div>
+        <div class="modal-body">
+          Are you sure you want to delete <strong>iPhone 15 Pro Max</strong>? This action cannot be undone and will remove all associated data.
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-neutral btn-md" onclick="document.getElementById('modal2').classList.remove('open')">Cancel</button>
+          <button class="btn btn-destructive btn-md"><i class="ph ph-trash"></i> Delete</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Modal 3 — Large -->
+    <div class="modal-overlay" id="modal3" onclick="if(event.target===this)this.classList.remove('open')">
+      <div class="modal modal-lg">
+        <div class="modal-header">
+          <div class="modal-title">Order Details — #FUS-2024-8821</div>
+          <button class="modal-close" onclick="document.getElementById('modal3').classList.remove('open')"><i class="ph ph-x"></i></button>
+        </div>
+        <div class="modal-body">
+          <div style="display:flex;flex-direction:column;gap:var(--space-5)">
+            <div class="alert alert-success"><i class="ph ph-check-circle alert-icon"></i><div class="alert-body"><div class="alert-title">Order Shipped</div><div class="alert-desc">Your order is on the way. Expected delivery Jan 28.</div></div></div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4)">
+              <div style="padding:var(--space-4);border:1px solid var(--border-primary);border-radius:var(--radius-xl)"><div style="font-size:var(--fs-xs);color:var(--font-placeholder);margin-bottom:var(--space-1)">Shipping To</div><div style="font-size:var(--fs-sm);font-weight:var(--fw-medium);color:var(--font-primary)">Fernando Cruz</div><div style="font-size:var(--fs-xs);color:var(--font-secondary)">Jl. Sudirman 123, Jakarta</div></div>
+              <div style="padding:var(--space-4);border:1px solid var(--border-primary);border-radius:var(--radius-xl)"><div style="font-size:var(--fs-xs);color:var(--font-placeholder);margin-bottom:var(--space-1)">Payment</div><div style="font-size:var(--fs-sm);font-weight:var(--fw-medium);color:var(--font-primary)">BCA Virtual Account</div><div style="font-size:var(--fs-xs);color:var(--color-success-500)">Paid · Jan 24, 2025</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-neutral btn-md" onclick="document.getElementById('modal3').classList.remove('open')">Close</button>
+          <button class="btn btn-outline btn-md"><i class="ph ph-download"></i> Download Invoice</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── DRAWER ── -->
+  <div class="section">
+    <div class="section-title">Drawer</div>
+    <div class="demo-row">
+      <button class="btn btn-primary btn-md" onclick="document.getElementById('drawer1').classList.add('open')"><i class="ph ph-shopping-cart"></i> Open Cart Drawer</button>
+      <button class="btn btn-neutral btn-md" onclick="document.getElementById('drawer2').classList.add('open')"><i class="ph ph-funnel"></i> Open Filter Drawer</button>
+    </div>
+    <!-- Cart Drawer -->
+    <div class="drawer-overlay" id="drawer1" onclick="if(event.target===this)this.classList.remove('open')">
+      <div class="drawer">
+        <div class="drawer-header">
+          <div class="drawer-title"><i class="ph ph-shopping-cart"></i> My Cart <span class="badge badge-primary" style="margin-left:var(--space-2)">3</span></div>
+          <button class="modal-close" onclick="document.getElementById('drawer1').classList.remove('open')"><i class="ph ph-x"></i></button>
+        </div>
+        <div class="drawer-body">
+          <div style="display:flex;flex-direction:column;gap:0">
+            <div style="display:flex;gap:var(--space-3);padding:var(--space-4) 0;border-bottom:1px solid var(--border-primary)">
+              <div style="width:64px;height:64px;border-radius:var(--radius-xl);background:var(--bg-secondary);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:1.5rem;color:var(--font-disabled)"><i class="ph ph-device-mobile"></i></div>
+              <div style="flex:1"><div style="font-size:var(--fs-sm);font-weight:var(--fw-medium);color:var(--font-primary);margin-bottom:4px">iPhone 15 Pro Max 256GB</div><div style="font-size:var(--fs-xs);color:var(--font-secondary);margin-bottom:var(--space-2)">Natural Titanium</div><div style="font-size:var(--fs-base);font-weight:var(--fw-bold);color:var(--font-primary)">Rp 22.999.000</div></div>
+            </div>
+            <div style="display:flex;gap:var(--space-3);padding:var(--space-4) 0;border-bottom:1px solid var(--border-primary)">
+              <div style="width:64px;height:64px;border-radius:var(--radius-xl);background:var(--bg-secondary);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:1.5rem;color:var(--font-disabled)"><i class="ph ph-headphones"></i></div>
+              <div style="flex:1"><div style="font-size:var(--fs-sm);font-weight:var(--fw-medium);color:var(--font-primary);margin-bottom:4px">Sony WH-1000XM5</div><div style="font-size:var(--fs-xs);color:var(--font-secondary);margin-bottom:var(--space-2)">Black</div><div style="font-size:var(--fs-base);font-weight:var(--fw-bold);color:var(--font-primary)">Rp 3.499.000</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="drawer-footer" style="flex-direction:column;gap:var(--space-3)">
+          <div style="display:flex;justify-content:space-between;font-size:var(--fs-base);font-weight:var(--fw-bold);color:var(--font-primary);padding:0 0 var(--space-3)">
+            <span>Total</span><span>Rp 26.498.000</span>
+          </div>
+          <button class="btn btn-primary btn-md btn-full">Checkout Now</button>
+          <button class="btn btn-neutral btn-md btn-full" onclick="document.getElementById('drawer1').classList.remove('open')">Continue Shopping</button>
+        </div>
+      </div>
+    </div>
+    <!-- Filter Drawer -->
+    <div class="drawer-overlay" id="drawer2" onclick="if(event.target===this)this.classList.remove('open')">
+      <div class="drawer drawer-left">
+        <div class="drawer-header">
+          <div class="drawer-title">Filters</div>
+          <button class="modal-close" onclick="document.getElementById('drawer2').classList.remove('open')"><i class="ph ph-x"></i></button>
+        </div>
+        <div class="drawer-body">
+          <div class="filter-panel" style="border:none;padding:0">
+            <div class="filter-section">
+              <div class="filter-section-title">Category</div>
+              <div class="filter-options">
+                <label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" checked /><span class="checkbox-label">Electronics</span></label>
+                <label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" /><span class="checkbox-label">Fashion</span></label>
+                <label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" /><span class="checkbox-label">Home & Living</span></label>
+              </div>
+            </div>
+            <div class="filter-section">
+              <div class="filter-section-title">Price Range</div>
+              <div class="price-range-inputs">
+                <input class="input input-sm" type="number" placeholder="Min" value="0" />
+                <span class="price-range-sep">–</span>
+                <input class="input input-sm" type="number" placeholder="Max" value="5000000" />
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="drawer-footer">
+          <button class="btn btn-neutral btn-md" style="flex:1">Reset</button>
+          <button class="btn btn-primary btn-md" style="flex:1" onclick="document.getElementById('drawer2').classList.remove('open')">Apply Filters</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── TOAST ── -->
+  <div class="section">
+    <div class="section-title">Toast Notifications</div>
+    <div class="demo-row" style="gap:var(--space-3)">
+      <button class="btn btn-neutral btn-sm" onclick="showToast('default')">Default</button>
+      <button class="btn btn-neutral btn-sm" onclick="showToast('success')"><i class="ph ph-check-circle" style="color:var(--color-success-500)"></i> Success</button>
+      <button class="btn btn-neutral btn-sm" onclick="showToast('error')"><i class="ph ph-x-circle" style="color:var(--color-error-500)"></i> Error</button>
+      <button class="btn btn-neutral btn-sm" onclick="showToast('warning')"><i class="ph ph-warning" style="color:var(--color-warning-500)"></i> Warning</button>
+      <button class="btn btn-neutral btn-sm" onclick="showToast('info')"><i class="ph ph-info" style="color:var(--color-info-500)"></i> Info</button>
+    </div>
+    <div class="toast-container" id="toastContainer"></div>
+  </div>
+
+  <!-- ── DATA TABLE ── -->
+  <div class="section">
+    <div class="section-title">Data Table</div>
+    <p class="section-desc">Sortable columns · row selection · status badges</p>
+    <div class="table-wrap">
+      <table class="table">
+        <thead>
+          <tr>
+            <th class="table-checkbox-col"><input type="checkbox" class="checkbox-input" /></th>
+            <th class="sortable sort-asc">Product <i class="ph ph-arrows-down-up sort-icon"></i></th>
+            <th class="sortable">Category <i class="ph ph-arrows-down-up sort-icon"></i></th>
+            <th class="sortable">Price <i class="ph ph-arrows-down-up sort-icon"></i></th>
+            <th>Stock</th>
+            <th>Status</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="selected">
+            <td class="table-checkbox-col"><input type="checkbox" class="checkbox-input" checked /></td>
+            <td><div style="display:flex;align-items:center;gap:var(--space-3)"><div style="width:36px;height:36px;border-radius:var(--radius-lg);background:var(--bg-secondary);display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:var(--font-disabled)"><i class="ph ph-device-mobile"></i></div><div><div style="font-weight:var(--fw-medium)">iPhone 15 Pro Max</div><div style="font-size:var(--fs-xs);color:var(--font-placeholder)">SKU: APL-IP15PM</div></div></div></td>
+            <td>Electronics</td>
+            <td style="font-weight:var(--fw-semibold)">Rp 22.999.000</td>
+            <td><span style="font-weight:var(--fw-semibold);color:var(--color-success-500)">47</span></td>
+            <td><span class="badge badge-success badge-dot">Active</span></td>
+            <td><div style="display:flex;gap:var(--space-1)"><button class="btn btn-icon btn-ghost btn-sm"><i class="ph ph-pencil-simple"></i></button><button class="btn btn-icon btn-ghost btn-sm"><i class="ph ph-trash" style="color:var(--color-error-500)"></i></button></div></td>
+          </tr>
+          <tr>
+            <td class="table-checkbox-col"><input type="checkbox" class="checkbox-input" /></td>
+            <td><div style="display:flex;align-items:center;gap:var(--space-3)"><div style="width:36px;height:36px;border-radius:var(--radius-lg);background:var(--bg-secondary);display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:var(--font-disabled)"><i class="ph ph-headphones"></i></div><div><div style="font-weight:var(--fw-medium)">Sony WH-1000XM5</div><div style="font-size:var(--fs-xs);color:var(--font-placeholder)">SKU: SNY-WH5</div></div></div></td>
+            <td>Audio</td>
+            <td style="font-weight:var(--fw-semibold)">Rp 3.499.000</td>
+            <td><span style="font-weight:var(--fw-semibold);color:var(--color-warning-700)">3</span></td>
+            <td><span class="badge badge-warning badge-dot">Low Stock</span></td>
+            <td><div style="display:flex;gap:var(--space-1)"><button class="btn btn-icon btn-ghost btn-sm"><i class="ph ph-pencil-simple"></i></button><button class="btn btn-icon btn-ghost btn-sm"><i class="ph ph-trash" style="color:var(--color-error-500)"></i></button></div></td>
+          </tr>
+          <tr>
+            <td class="table-checkbox-col"><input type="checkbox" class="checkbox-input" /></td>
+            <td><div style="display:flex;align-items:center;gap:var(--space-3)"><div style="width:36px;height:36px;border-radius:var(--radius-lg);background:var(--bg-secondary);display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:var(--font-disabled)"><i class="ph ph-sneaker"></i></div><div><div style="font-weight:var(--fw-medium)">Nike Air Max 270</div><div style="font-size:var(--fs-xs);color:var(--font-placeholder)">SKU: NKE-AM270</div></div></div></td>
+            <td>Fashion</td>
+            <td style="font-weight:var(--fw-semibold)">Rp 1.899.000</td>
+            <td><span style="font-weight:var(--fw-semibold);color:var(--color-error-500)">0</span></td>
+            <td><span class="badge badge-error badge-dot">Out of Stock</span></td>
+            <td><div style="display:flex;gap:var(--space-1)"><button class="btn btn-icon btn-ghost btn-sm"><i class="ph ph-pencil-simple"></i></button><button class="btn btn-icon btn-ghost btn-sm"><i class="ph ph-trash" style="color:var(--color-error-500)"></i></button></div></td>
+          </tr>
+          <tr>
+            <td class="table-checkbox-col"><input type="checkbox" class="checkbox-input" /></td>
+            <td><div style="display:flex;align-items:center;gap:var(--space-3)"><div style="width:36px;height:36px;border-radius:var(--radius-lg);background:var(--bg-secondary);display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:var(--font-disabled)"><i class="ph ph-watch"></i></div><div><div style="font-weight:var(--fw-medium)">Samsung Galaxy Watch 6</div><div style="font-size:var(--fs-xs);color:var(--font-placeholder)">SKU: SAM-GW6C</div></div></div></td>
+            <td>Wearables</td>
+            <td style="font-weight:var(--fw-semibold)">Rp 5.299.000</td>
+            <td><span style="font-weight:var(--fw-semibold);color:var(--color-success-500)">19</span></td>
+            <td><span class="badge badge-info badge-dot">Pre-order</span></td>
+            <td><div style="display:flex;gap:var(--space-1)"><button class="btn btn-icon btn-ghost btn-sm"><i class="ph ph-pencil-simple"></i></button><button class="btn btn-icon btn-ghost btn-sm"><i class="ph ph-trash" style="color:var(--color-error-500)"></i></button></div></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- ── COMMAND PALETTE ── -->
+  <div class="section">
+    <div class="section-title">Command Palette</div>
+    <div class="demo-row">
+      <button class="btn btn-neutral btn-md" onclick="document.getElementById('cmdPalette').classList.add('open')">
+        <i class="ph ph-magnifying-glass"></i> Open Command Palette
+        <kbd class="kbd" style="margin-left:var(--space-2)">⌘</kbd><kbd class="kbd">K</kbd>
+      </button>
+    </div>
+    <div class="command-palette-overlay" id="cmdPalette" onclick="if(event.target===this)this.classList.remove('open')">
+      <div class="command-palette">
+        <div class="command-input-wrap">
+          <i class="ph ph-magnifying-glass" style="color:var(--font-placeholder)"></i>
+          <input class="command-input" placeholder="Search products, orders, customers..." />
+          <kbd class="kbd" onclick="document.getElementById('cmdPalette').classList.remove('open')">Esc</kbd>
+        </div>
+        <div class="command-results">
+          <div class="command-group-label">Products</div>
+          <div class="command-item focused"><i class="ph ph-device-mobile command-item-icon"></i>iPhone 15 Pro Max<div class="command-item-shortcut"><kbd class="kbd">↵</kbd></div></div>
+          <div class="command-item"><i class="ph ph-headphones command-item-icon"></i>Sony WH-1000XM5</div>
+          <div class="command-group-label">Orders</div>
+          <div class="command-item"><i class="ph ph-package command-item-icon"></i>Order #FUS-2024-8821<div class="command-item-shortcut"><span class="badge badge-warning" style="font-size:9px">In Transit</span></div></div>
+          <div class="command-item"><i class="ph ph-package command-item-icon"></i>Order #FUS-2024-8720</div>
+          <div class="command-group-label">Actions</div>
+          <div class="command-item"><i class="ph ph-plus-circle command-item-icon"></i>Add New Product<div class="command-item-shortcut"><kbd class="kbd">⌘</kbd><kbd class="kbd">N</kbd></div></div>
+          <div class="command-item"><i class="ph ph-gear command-item-icon"></i>Open Settings<div class="command-item-shortcut"><kbd class="kbd">⌘</kbd><kbd class="kbd">,</kbd></div></div>
+        </div>
+        <div class="command-footer">
+          <div class="command-hint"><kbd class="kbd">↑↓</kbd> Navigate</div>
+          <div class="command-hint"><kbd class="kbd">↵</kbd> Select</div>
+          <div class="command-hint"><kbd class="kbd">Esc</kbd> Close</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── EMPTY STATE ── -->
+  <div class="section">
+    <div class="section-title">Empty State</div>
+    <div class="demo-grid demo-grid-3" style="gap:var(--space-5)">
+      <div class="web-frame">
+        <div class="empty-state">
+          <div class="empty-state-icon"><i class="ph ph-shopping-bag"></i></div>
+          <div class="empty-state-title">No Products Found</div>
+          <p class="empty-state-desc">We couldn't find any products matching your filters. Try adjusting your search criteria.</p>
+          <button class="btn btn-primary btn-md">Clear Filters</button>
+        </div>
+      </div>
+      <div class="web-frame">
+        <div class="empty-state">
+          <div class="empty-state-icon"><i class="ph ph-package"></i></div>
+          <div class="empty-state-title">No Orders Yet</div>
+          <p class="empty-state-desc">You haven't placed any orders. Start shopping to see your orders here.</p>
+          <button class="btn btn-primary btn-md">Start Shopping</button>
+        </div>
+      </div>
+      <div class="web-frame">
+        <div class="empty-state">
+          <div class="empty-state-icon"><i class="ph ph-heart"></i></div>
+          <div class="empty-state-title">Wishlist is Empty</div>
+          <p class="empty-state-desc">Save items you love to your wishlist and find them here anytime.</p>
+          <button class="btn btn-outline btn-md">Explore Products</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── STAT CARDS ── -->
+  <div class="section">
+    <div class="section-title">Stat Cards</div>
+    <div class="demo-grid demo-grid-4" style="gap:var(--space-5)">
+      <div class="stat-card">
+        <div class="stat-card-header">
+          <div><div class="stat-card-label">Total Revenue</div><div class="stat-card-value">Rp 847M</div></div>
+          <div class="stat-card-icon stat-icon-primary"><i class="ph ph-currency-circle-dollar"></i></div>
+        </div>
+        <div class="stat-card-footer">
+          <span class="stat-trend-up"><i class="ph ph-trend-up"></i> +18.2%</span>
+          vs last month
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card-header">
+          <div><div class="stat-card-label">Total Orders</div><div class="stat-card-value">4,821</div></div>
+          <div class="stat-card-icon stat-icon-secondary"><i class="ph ph-shopping-bag"></i></div>
+        </div>
+        <div class="stat-card-footer">
+          <span class="stat-trend-up"><i class="ph ph-trend-up"></i> +6.4%</span>
+          vs last month
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card-header">
+          <div><div class="stat-card-label">Customers</div><div class="stat-card-value">12,490</div></div>
+          <div class="stat-card-icon stat-icon-tertiary"><i class="ph ph-users"></i></div>
+        </div>
+        <div class="stat-card-footer">
+          <span class="stat-trend-up"><i class="ph ph-trend-up"></i> +9.1%</span>
+          vs last month
+        </div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-card-header">
+          <div><div class="stat-card-label">Returns</div><div class="stat-card-value">127</div></div>
+          <div class="stat-card-icon stat-icon-quaternary"><i class="ph ph-arrow-counter-clockwise"></i></div>
+        </div>
+        <div class="stat-card-footer">
+          <span class="stat-trend-down"><i class="ph ph-trend-down"></i> -3.2%</span>
+          vs last month
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── FILTER PANEL ── -->
+  <div class="section">
+    <div class="section-title">Filter Panel</div>
+    <div style="max-width:280px">
+      <div class="filter-panel">
+        <div class="filter-panel-header">
+          <span class="filter-panel-title">Filters</span>
+          <span class="filter-panel-clear">Clear all</span>
+        </div>
+        <div class="filter-section">
+          <div class="filter-section-title">Category</div>
+          <div class="filter-options">
+            <label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" checked /><span class="checkbox-label">Electronics <span style="color:var(--font-placeholder);font-size:var(--fs-xs)">(248)</span></span></label>
+            <label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" /><span class="checkbox-label">Fashion <span style="color:var(--font-placeholder);font-size:var(--fs-xs)">(182)</span></span></label>
+            <label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" checked /><span class="checkbox-label">Home &amp; Living <span style="color:var(--font-placeholder);font-size:var(--fs-xs)">(95)</span></span></label>
+            <label class="checkbox-wrap"><input type="checkbox" class="checkbox-input" /><span class="checkbox-label">Sports <span style="color:var(--font-placeholder);font-size:var(--fs-xs)">(73)</span></span></label>
+          </div>
+        </div>
+        <div class="filter-section">
+          <div class="filter-section-title">Price Range</div>
+          <div class="price-range-inputs">
+            <input class="input input-sm" type="number" placeholder="Min" value="0" />
+            <span class="price-range-sep">–</span>
+            <input class="input input-sm" type="number" placeholder="Max" value="5000000" />
+          </div>
+        </div>
+        <div class="filter-section">
+          <div class="filter-section-title">Rating</div>
+          <div class="filter-options">
+            <label class="radio-wrap"><input type="radio" name="rating" class="radio-input" checked /><span class="checkbox-label">All Ratings</span></label>
+            <label class="radio-wrap"><input type="radio" name="rating" class="radio-input" /><span class="checkbox-label">4★ &amp; above</span></label>
+            <label class="radio-wrap"><input type="radio" name="rating" class="radio-input" /><span class="checkbox-label">3★ &amp; above</span></label>
+          </div>
+        </div>
+        <button class="btn btn-primary btn-md btn-full">Apply Filters</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── NOTIFICATION DROPDOWN ── -->
+  <div class="section">
+    <div class="section-title">Notification List</div>
+    <div style="max-width:400px;border:1px solid var(--border-primary);border-radius:var(--radius-2xl);overflow:hidden">
+      <div style="display:flex;align-items:center;justify-content:space-between;padding:var(--space-4) var(--space-5);border-bottom:1px solid var(--border-primary)">
+        <span style="font-size:var(--fs-base);font-weight:var(--fw-semibold);color:var(--font-primary)">Notifications</span>
+        <span style="font-size:var(--fs-xs);color:var(--color-primary-500);cursor:pointer">Mark all read</span>
+      </div>
+      <div class="notif-list">
+        <div class="notif-item unread">
+          <div class="notif-dot"></div>
+          <div class="avatar avatar-sm avatar-secondary">SH</div>
+          <div class="notif-body">
+            <div class="notif-title">Your order has been shipped!</div>
+            <div class="notif-desc">Order #FUS-8821 is on the way. Track your shipment.</div>
+            <div class="notif-time">2 minutes ago</div>
+          </div>
+        </div>
+        <div class="notif-item unread">
+          <div class="notif-dot"></div>
+          <div class="avatar avatar-sm avatar-tertiary">PR</div>
+          <div class="notif-body">
+            <div class="notif-title">Price drop alert!</div>
+            <div class="notif-desc">Sony WH-1000XM5 is now 30% off — limited time offer.</div>
+            <div class="notif-time">1 hour ago</div>
+          </div>
+        </div>
+        <div class="notif-item read">
+          <div class="notif-dot"></div>
+          <div class="avatar avatar-sm avatar-neutral">RV</div>
+          <div class="notif-body">
+            <div class="notif-title">Review request</div>
+            <div class="notif-desc">How was your experience with Nike Air Max 270?</div>
+            <div class="notif-time">Yesterday</div>
+          </div>
+        </div>
+        <div class="notif-item read">
+          <div class="notif-dot"></div>
+          <div class="avatar avatar-sm avatar-quinary">WL</div>
+          <div class="notif-body">
+            <div class="notif-title">Back in stock</div>
+            <div class="notif-desc">An item on your wishlist is now available.</div>
+            <div class="notif-time">3 days ago</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+<script src="organisms.js"></script>
+</body>
+</html>

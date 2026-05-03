@@ -1,0 +1,29 @@
+[package]
+name = "be-worker"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "be-worker"
+path = "src/main.rs"
+
+[dependencies]
+clap = { workspace = true }
+be-config = { workspace = true }
+be-core = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+
+# Heavy deps — enabled when implementations are built (Phase 5)
+[dependencies.be-messaging]
+workspace = true
+optional = true
+
+[dependencies.be-service]
+workspace = true
+optional = true
+
+[features]
+default = []
+full = ["be-messaging", "be-service"]

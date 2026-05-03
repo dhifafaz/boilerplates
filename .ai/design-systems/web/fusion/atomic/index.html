@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fusion Web Design System</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { corePlugins: { preflight: false } };</script>
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/bold/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/fill/style.css" />
+  <link rel="stylesheet" href="tokens.css" />
+  <style>
+    .hero-gradient {
+      background: linear-gradient(135deg, var(--color-primary-700) 0%, var(--color-primary-400) 55%, var(--color-secondary-400) 100%);
+    }
+    .level-card {
+      background: var(--bg-primary);
+      border: 1px solid var(--border-primary);
+      border-radius: var(--radius-3xl);
+      padding: var(--space-8);
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-4);
+      text-decoration: none;
+      transition: all 0.2s;
+      position: relative;
+      overflow: hidden;
+    }
+    .level-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      border-radius: var(--radius-3xl) var(--radius-3xl) 0 0;
+    }
+    .level-card:hover { box-shadow: var(--shadow-lg); transform: translateY(-3px); }
+    .level-card.atoms::before    { background: var(--color-primary-500); }
+    .level-card.molecules::before{ background: var(--color-secondary-500); }
+    .level-card.organisms::before{ background: var(--color-tertiary-500); }
+    .level-card.templates::before{ background: var(--color-quinary-500); }
+    .level-card.pages::before    { background: var(--color-quaternary-500); }
+    .level-icon {
+      width: 56px; height: 56px;
+      border-radius: var(--radius-2xl);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.5rem;
+    }
+    .level-name   { font-size: var(--fs-xl); font-weight: var(--fw-bold); color: var(--font-primary); }
+    .level-count  { font-size: var(--fs-xs); font-weight: var(--fw-semibold); color: var(--font-placeholder); text-transform: uppercase; letter-spacing: 0.07em; }
+    .level-desc   { font-size: var(--fs-sm); color: var(--font-secondary); line-height: 1.6; flex: 1; }
+    .level-arrow  { display: flex; align-items: center; gap: var(--space-2); font-size: var(--fs-sm); font-weight: var(--fw-medium); }
+    .token-row {
+      display: flex; align-items: center; gap: var(--space-3);
+      padding: var(--space-3) var(--space-4);
+      background: var(--bg-secondary);
+      border-radius: var(--radius-xl);
+      font-size: var(--fs-xs);
+    }
+    .token-swatch { width: 20px; height: 20px; border-radius: var(--radius-md); border: 1px solid var(--border-primary); flex-shrink: 0; }
+    .token-name  { font-weight: var(--fw-semibold); color: var(--font-primary); font-family: monospace; }
+    .token-value { color: var(--font-placeholder); font-family: monospace; margin-left: auto; }
+  </style>
+</head>
+<body style="background:var(--bg-secondary);min-height:100vh;">
+
+  <!-- Hero -->
+  <div class="hero-gradient" style="padding:var(--space-16) var(--space-12);color:white;position:relative;overflow:hidden;">
+    <div style="position:absolute;right:-80px;bottom:-80px;width:360px;height:360px;border-radius:var(--radius-full);background:rgba(255,255,255,0.06)"></div>
+    <div style="position:absolute;top:-40px;left:-40px;width:220px;height:220px;border-radius:var(--radius-full);background:rgba(255,255,255,0.04)"></div>
+    <div style="max-width:var(--content-max);margin:0 auto;position:relative;z-index:1">
+      <div style="display:flex;align-items:center;gap:var(--space-3);margin-bottom:var(--space-8)">
+        <div style="width:44px;height:44px;border-radius:var(--radius-xl);background:rgba(255,255,255,0.2);display:flex;align-items:center;justify-content:center;font-size:1.25rem"><i class="ph ph-sparkle"></i></div>
+        <span style="font-size:var(--fs-base);font-weight:var(--fw-bold);letter-spacing:0.05em;text-transform:uppercase;opacity:0.85">Fusion Design System</span>
+      </div>
+      <h1 style="font-size:var(--fs-display);font-weight:var(--fw-bold);line-height:1.1;margin-bottom:var(--space-5);max-width:760px">
+        Component Catalog<br><span style="opacity:0.7">Web Platform</span>
+      </h1>
+      <p style="font-size:var(--fs-xl);opacity:0.8;max-width:520px;margin-bottom:var(--space-8);line-height:1.5">
+        Atomic design system built from <code style="background:rgba(255,255,255,0.15);padding:2px 8px;border-radius:var(--radius-md)">tokens-web.json</code>. Zero hardcoded values.
+      </p>
+      <div style="display:flex;gap:var(--space-3);flex-wrap:wrap">
+        <div style="display:flex;align-items:center;gap:var(--space-2);padding:var(--space-2) var(--space-4);background:rgba(255,255,255,0.15);border-radius:var(--radius-full);font-size:var(--fs-sm)">
+          <i class="ph ph-check-circle-fill"></i> Tailwind CSS
+        </div>
+        <div style="display:flex;align-items:center;gap:var(--space-2);padding:var(--space-2) var(--space-4);background:rgba(255,255,255,0.15);border-radius:var(--radius-full);font-size:var(--fs-sm)">
+          <i class="ph ph-check-circle-fill"></i> Phosphor Icons
+        </div>
+        <div style="display:flex;align-items:center;gap:var(--space-2);padding:var(--space-2) var(--space-4);background:rgba(255,255,255,0.15);border-radius:var(--radius-full);font-size:var(--fs-sm)">
+          <i class="ph ph-check-circle-fill"></i> CSS Variables Only
+        </div>
+        <div style="display:flex;align-items:center;gap:var(--space-2);padding:var(--space-2) var(--space-4);background:rgba(255,255,255,0.15);border-radius:var(--radius-full);font-size:var(--fs-sm)">
+          <i class="ph ph-check-circle-fill"></i> Light / Dark Tokens
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Catalog Grid -->
+  <div style="max-width:var(--content-max);margin:0 auto;padding:var(--space-12) var(--space-8)">
+    <h2 style="font-size:var(--fs-2xl);font-weight:var(--fw-bold);color:var(--font-primary);margin-bottom:var(--space-2)">Design Hierarchy</h2>
+    <p style="font-size:var(--fs-sm);color:var(--font-secondary);margin-bottom:var(--space-8)">Browse by Atomic Design level — each layer builds on the previous</p>
+
+    <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:var(--space-5)">
+      <a href="atoms.html" class="level-card atoms">
+        <div class="level-icon" style="background:var(--color-primary-50);color:var(--color-primary-600)"><i class="ph ph-atom"></i></div>
+        <div>
+          <div class="level-count">Level 1</div>
+          <div class="level-name">Atoms</div>
+        </div>
+        <p class="level-desc">Colors, Typography, Buttons, Inputs, Badges, Avatars, Progress, Spinners, Tooltips, Dividers</p>
+        <div class="level-arrow" style="color:var(--color-primary-500)">View Atoms <i class="ph ph-arrow-right"></i></div>
+      </a>
+
+      <a href="molecules.html" class="level-card molecules">
+        <div class="level-icon" style="background:var(--color-secondary-50);color:var(--color-secondary-600)"><i class="ph ph-circles-three-plus"></i></div>
+        <div>
+          <div class="level-count">Level 2</div>
+          <div class="level-name">Molecules</div>
+        </div>
+        <p class="level-desc">Search Bar, Dropdowns, Alerts, Breadcrumb, Tabs, Accordion, Pagination, Cards, Rating, OTP, Stepper</p>
+        <div class="level-arrow" style="color:var(--color-secondary-500)">View Molecules <i class="ph ph-arrow-right"></i></div>
+      </a>
+
+      <a href="organisms.html" class="level-card organisms">
+        <div class="level-icon" style="background:var(--color-tertiary-50);color:var(--color-tertiary-600)"><i class="ph ph-tree-structure"></i></div>
+        <div>
+          <div class="level-count">Level 3</div>
+          <div class="level-name">Organisms</div>
+        </div>
+        <p class="level-desc">Topbar, Sidebar, Modals, Drawers, Toasts, Data Table, Command Palette, Empty State, Stat Cards, Filter Panel</p>
+        <div class="level-arrow" style="color:var(--color-tertiary-500)">View Organisms <i class="ph ph-arrow-right"></i></div>
+      </a>
+
+      <a href="templates.html" class="level-card templates">
+        <div class="level-icon" style="background:var(--color-quinary-50);color:var(--color-quinary-600)"><i class="ph ph-layout"></i></div>
+        <div>
+          <div class="level-count">Level 4</div>
+          <div class="level-name">Templates</div>
+        </div>
+        <p class="level-desc">Auth Layout, Dashboard Shell, Product Listing Layout, Product Detail Layout, Settings Layout</p>
+        <div class="level-arrow" style="color:var(--color-quinary-500)">View Templates <i class="ph ph-arrow-right"></i></div>
+      </a>
+
+      <a href="pages.html" class="level-card pages">
+        <div class="level-icon" style="background:var(--color-quaternary-50);color:var(--color-quaternary-600)"><i class="ph ph-browser"></i></div>
+        <div>
+          <div class="level-count">Level 5</div>
+          <div class="level-name">Pages</div>
+        </div>
+        <p class="level-desc">Login, Home/Feed, Product Listing, Product Detail, Cart/Checkout, Order Success, Dashboard</p>
+        <div class="level-arrow" style="color:var(--color-quaternary-500)">View Pages <i class="ph ph-arrow-right"></i></div>
+      </a>
+    </div>
+
+    <!-- Token Snapshot -->
+    <div style="margin-top:var(--space-16)">
+      <h2 style="font-size:var(--fs-2xl);font-weight:var(--fw-bold);color:var(--font-primary);margin-bottom:var(--space-2)">Token Reference</h2>
+      <p style="font-size:var(--fs-sm);color:var(--font-secondary);margin-bottom:var(--space-6)">Key semantic tokens from <code style="font-size:var(--fs-xs);background:var(--bg-secondary);padding:2px 6px;border-radius:var(--radius-md);border:1px solid var(--border-primary)">tokens-web.json</code></p>
+
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:var(--space-5)">
+        <!-- Brand -->
+        <div style="background:var(--bg-primary);border:1px solid var(--border-primary);border-radius:var(--radius-2xl);padding:var(--space-5)">
+          <div style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:0.07em;color:var(--font-placeholder);margin-bottom:var(--space-4)">Brand Palette</div>
+          <div style="display:flex;flex-direction:column;gap:var(--space-2)">
+            <div class="token-row"><div class="token-swatch" style="background:var(--color-primary-500)"></div><span class="token-name">--color-primary-500</span><span class="token-value">#0d5eba</span></div>
+            <div class="token-row"><div class="token-swatch" style="background:var(--color-secondary-500)"></div><span class="token-name">--color-secondary-500</span><span class="token-value">#ff6f00</span></div>
+            <div class="token-row"><div class="token-swatch" style="background:var(--color-tertiary-500)"></div><span class="token-name">--color-tertiary-500</span><span class="token-value">#16a085</span></div>
+            <div class="token-row"><div class="token-swatch" style="background:var(--color-quaternary-500)"></div><span class="token-name">--color-quaternary-500</span><span class="token-value">#c70039</span></div>
+            <div class="token-row"><div class="token-swatch" style="background:var(--color-quinary-500)"></div><span class="token-name">--color-quinary-500</span><span class="token-value">#8e44ad</span></div>
+          </div>
+        </div>
+        <!-- State -->
+        <div style="background:var(--bg-primary);border:1px solid var(--border-primary);border-radius:var(--radius-2xl);padding:var(--space-5)">
+          <div style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:0.07em;color:var(--font-placeholder);margin-bottom:var(--space-4)">State Colors</div>
+          <div style="display:flex;flex-direction:column;gap:var(--space-2)">
+            <div class="token-row"><div class="token-swatch" style="background:var(--color-success-500)"></div><span class="token-name">--color-success-500</span><span class="token-value">#167c30</span></div>
+            <div class="token-row"><div class="token-swatch" style="background:var(--color-error-500)"></div><span class="token-name">--color-error-500</span><span class="token-value">#d12727</span></div>
+            <div class="token-row"><div class="token-swatch" style="background:var(--color-warning-500)"></div><span class="token-name">--color-warning-500</span><span class="token-value">#ffaf05</span></div>
+            <div class="token-row"><div class="token-swatch" style="background:var(--color-info-500)"></div><span class="token-name">--color-info-500</span><span class="token-value">#0177ad</span></div>
+          </div>
+        </div>
+        <!-- Spacing -->
+        <div style="background:var(--bg-primary);border:1px solid var(--border-primary);border-radius:var(--radius-2xl);padding:var(--space-5)">
+          <div style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:0.07em;color:var(--font-placeholder);margin-bottom:var(--space-4)">Spacing Scale</div>
+          <div style="display:flex;flex-direction:column;gap:var(--space-2)">
+            <div class="token-row"><span class="token-name">--space-1</span><span class="token-value">4px</span></div>
+            <div class="token-row"><span class="token-name">--space-2</span><span class="token-value">8px</span></div>
+            <div class="token-row"><span class="token-name">--space-4</span><span class="token-value">16px</span></div>
+            <div class="token-row"><span class="token-name">--space-6</span><span class="token-value">24px</span></div>
+            <div class="token-row"><span class="token-name">--space-8</span><span class="token-value">32px</span></div>
+            <div class="token-row"><span class="token-name">--space-10</span><span class="token-value">40px</span></div>
+          </div>
+        </div>
+        <!-- Radius & Shadow -->
+        <div style="background:var(--bg-primary);border:1px solid var(--border-primary);border-radius:var(--radius-2xl);padding:var(--space-5)">
+          <div style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:0.07em;color:var(--font-placeholder);margin-bottom:var(--space-4)">Radius & Shadow</div>
+          <div style="display:flex;flex-direction:column;gap:var(--space-2)">
+            <div class="token-row"><span class="token-name">--radius-sm</span><span class="token-value">4px</span></div>
+            <div class="token-row"><span class="token-name">--radius-lg</span><span class="token-value">8px</span></div>
+            <div class="token-row"><span class="token-name">--radius-2xl</span><span class="token-value">12px</span></div>
+            <div class="token-row"><span class="token-name">--radius-full</span><span class="token-value">360px</span></div>
+            <div class="token-row"><span class="token-name">--shadow-sm</span><span class="token-value">0 2px 8px</span></div>
+            <div class="token-row"><span class="token-name">--shadow-modal</span><span class="token-value">0 8px 36px</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

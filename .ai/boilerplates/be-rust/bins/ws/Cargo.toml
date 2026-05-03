@@ -1,0 +1,18 @@
+[package]
+name = "be-ws"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "be-ws"
+path = "src/main.rs"
+
+[dependencies]
+axum = { workspace = true }
+be-auth = { workspace = true }
+be-config = { workspace = true }
+be-core = { workspace = true }
+be-service = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }

@@ -1,0 +1,35 @@
+[package]
+name = "be-auth"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+async-trait = "0.1"
+axum = { workspace = true }
+bcrypt = { workspace = true }
+chrono = { workspace = true }
+be-config = { workspace = true }
+be-core = { workspace = true }
+be-db = { workspace = true }
+jsonwebtoken = { workspace = true }
+redis = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+uuid = { workspace = true }
+
+# Optional — stub for Phase 4
+[dependencies.totp-rs]
+workspace = true
+optional = true
+
+[dependencies.be-crypto]
+workspace = true
+optional = true
+
+[features]
+default = []
+otp = ["totp-rs"]
+keycloak = ["be-crypto"]
+full = ["otp", "keycloak"]

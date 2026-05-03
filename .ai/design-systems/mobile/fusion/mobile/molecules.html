@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Molecules — Fusion Mobile Design System</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { corePlugins: { preflight: false } };</script>
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/bold/style.css" />
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="atoms.css" />
+  <link rel="stylesheet" href="molecules.css" />
+</head>
+<body>
+<div class="catalog-page">
+
+  <header class="catalog-header">
+    <h1>Fusion Mobile — Molecules</h1>
+    <p>Composites assembled from atoms. Interaction-ready.</p>
+  </header>
+
+  <nav class="catalog-nav">
+    <a href="index.html"><i class="ph ph-house"></i> Index</a>
+    <a href="atoms.html"><i class="ph ph-atom"></i> Atoms</a>
+    <a href="molecules.html" class="active"><i class="ph ph-circles-three-plus"></i> Molecules</a>
+    <a href="organisms.html"><i class="ph ph-tree-structure"></i> Organisms</a>
+    <a href="templates.html"><i class="ph ph-layout"></i> Templates</a>
+    <a href="pages.html"><i class="ph ph-device-mobile"></i> Pages</a>
+  </nav>
+
+  <!-- ══ RADIO GROUP ══ -->
+  <section class="section">
+    <h2 class="section-title">Radio Group</h2>
+    <p class="section-desc">Card-style radio selection for plan/option choices.</p>
+
+    <div class="demo-grid demo-grid-2" style="max-width:800px;">
+      <!-- Stacked card -->
+      <div>
+        <p class="component-label">Card Variant</p>
+        <div class="radio-group">
+          <label class="radio-card selected" onclick="selectRadioCard(this,'plan-group')">
+            <input class="radio-input" type="radio" name="plan-group" checked style="margin-top:2px;" />
+            <div class="radio-card-content">
+              <div class="radio-card-title">Free</div>
+              <div class="radio-card-desc">$0 / month · Up to 3 projects</div>
+            </div>
+            <span class="badge badge-success">Current</span>
+          </label>
+          <label class="radio-card" onclick="selectRadioCard(this,'plan-group')">
+            <input class="radio-input" type="radio" name="plan-group" style="margin-top:2px;" />
+            <div class="radio-card-content">
+              <div class="radio-card-title">Pro</div>
+              <div class="radio-card-desc">$9 / month · Unlimited projects</div>
+            </div>
+            <span class="badge badge-primary">Popular</span>
+          </label>
+          <label class="radio-card" onclick="selectRadioCard(this,'plan-group')">
+            <input class="radio-input" type="radio" name="plan-group" style="margin-top:2px;" />
+            <div class="radio-card-content">
+              <div class="radio-card-title">Enterprise</div>
+              <div class="radio-card-desc">Custom · SSO + priority support</div>
+            </div>
+          </label>
+        </div>
+      </div>
+
+      <!-- Segmented -->
+      <div>
+        <p class="component-label">Segmented Control</p>
+        <div style="display:flex;flex-direction:column;gap:var(--space-4);">
+          <div class="segmented">
+            <button class="segmented-item active" onclick="selectSegment(this)">Day</button>
+            <button class="segmented-item" onclick="selectSegment(this)">Week</button>
+            <button class="segmented-item" onclick="selectSegment(this)">Month</button>
+          </div>
+          <div class="segmented">
+            <button class="segmented-item active" onclick="selectSegment(this)"><i class="ph ph-list"></i> List</button>
+            <button class="segmented-item" onclick="selectSegment(this)"><i class="ph ph-squares-four"></i> Grid</button>
+            <button class="segmented-item" onclick="selectSegment(this)"><i class="ph ph-map-pin"></i> Map</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ BUTTON GROUP ══ -->
+  <section class="section">
+    <h2 class="section-title">Button Group</h2>
+    <p class="section-desc">Horizontally grouped actions sharing a container.</p>
+
+    <div class="component-group">
+      <p class="component-label">Joined</p>
+      <div class="demo-row">
+        <div class="btn-group">
+          <button class="btn btn-neutral btn-sm active"><i class="ph ph-text-b"></i></button>
+          <button class="btn btn-neutral btn-sm"><i class="ph ph-text-italic"></i></button>
+          <button class="btn btn-neutral btn-sm"><i class="ph ph-text-underline"></i></button>
+          <button class="btn btn-neutral btn-sm"><i class="ph ph-text-strikethrough"></i></button>
+        </div>
+        <div class="btn-group">
+          <button class="btn btn-neutral btn-sm active">All</button>
+          <button class="btn btn-neutral btn-sm">Active</button>
+          <button class="btn btn-neutral btn-sm">Inactive</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <p class="component-label">Separated</p>
+      <div class="demo-row">
+        <button class="btn btn-outline btn-sm"><i class="ph ph-arrow-left"></i> Back</button>
+        <button class="btn btn-primary btn-sm">Continue <i class="ph ph-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ ACCORDION ══ -->
+  <section class="section">
+    <h2 class="section-title">Accordion</h2>
+    <p class="section-desc">Collapsible content panels. One or multiple can be open.</p>
+
+    <div style="max-width:480px;">
+      <div class="accordion">
+        <div class="accordion-item open" id="acc-1">
+          <button class="accordion-trigger" onclick="toggleAccordion('acc-1')">
+            <span>What payment methods do you accept?</span>
+            <i class="ph ph-caret-down accordion-icon"></i>
+          </button>
+          <div class="accordion-body">
+            <div class="accordion-body-inner">
+              We accept Visa, Mastercard, American Express, PayPal, and Apple Pay. All transactions are secured with 256-bit SSL encryption.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item" id="acc-2">
+          <button class="accordion-trigger" onclick="toggleAccordion('acc-2')">
+            <span>Can I cancel my subscription?</span>
+            <i class="ph ph-caret-down accordion-icon"></i>
+          </button>
+          <div class="accordion-body">
+            <div class="accordion-body-inner">
+              Yes, you can cancel at any time from your account settings. Your plan stays active until the end of the billing period.
+            </div>
+          </div>
+        </div>
+
+        <div class="accordion-item" id="acc-3">
+          <button class="accordion-trigger" onclick="toggleAccordion('acc-3')">
+            <span>How do I get a refund?</span>
+            <i class="ph ph-caret-down accordion-icon"></i>
+          </button>
+          <div class="accordion-body">
+            <div class="accordion-body-inner">
+              Refunds are processed within 5-7 business days. Contact support with your order ID and reason for the refund request.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ ALERT ══ -->
+  <section class="section">
+    <h2 class="section-title">Alert</h2>
+    <p class="section-desc">Inline feedback for actions or system status.</p>
+
+    <div class="demo-col" style="max-width:480px;">
+      <div class="alert alert-success" id="alert-success">
+        <i class="ph ph-check-circle alert-icon"></i>
+        <div class="alert-content">
+          <div class="alert-title">Payment successful</div>
+          <div class="alert-desc">Your order #12847 has been confirmed and will ship within 2 business days.</div>
+        </div>
+        <button class="alert-close" onclick="dismissAlert('alert-success')"><i class="ph ph-x"></i></button>
+      </div>
+
+      <div class="alert alert-error" id="alert-error">
+        <i class="ph ph-warning-circle alert-icon"></i>
+        <div class="alert-content">
+          <div class="alert-title">Card declined</div>
+          <div class="alert-desc">Your card ending in 4242 was declined. Please update your payment method.</div>
+        </div>
+        <button class="alert-close" onclick="dismissAlert('alert-error')"><i class="ph ph-x"></i></button>
+      </div>
+
+      <div class="alert alert-warning">
+        <i class="ph ph-warning alert-icon"></i>
+        <div class="alert-content">
+          <div class="alert-title">Session expiring</div>
+          <div class="alert-desc">You'll be signed out in 5 minutes due to inactivity.</div>
+        </div>
+      </div>
+
+      <div class="alert alert-info">
+        <i class="ph ph-info alert-icon"></i>
+        <div class="alert-content">
+          <div class="alert-title">New feature available</div>
+          <div class="alert-desc">Dark mode is now available. Enable it in your display settings.</div>
+        </div>
+        <button class="alert-close"><i class="ph ph-x"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ BREADCRUMB ══ -->
+  <section class="section">
+    <h2 class="section-title">Breadcrumb</h2>
+    <p class="section-desc">Hierarchical location indicator.</p>
+
+    <div class="demo-col">
+      <nav class="breadcrumb">
+        <div class="breadcrumb-item">
+          <i class="ph ph-house" style="color:var(--font-secondary);"></i>
+          <a href="#">Home</a>
+        </div>
+        <span class="breadcrumb-sep"><i class="ph ph-caret-right"></i></span>
+        <div class="breadcrumb-item"><a href="#">Electronics</a></div>
+        <span class="breadcrumb-sep"><i class="ph ph-caret-right"></i></span>
+        <div class="breadcrumb-item"><a href="#">Smartphones</a></div>
+        <span class="breadcrumb-sep"><i class="ph ph-caret-right"></i></span>
+        <div class="breadcrumb-item current">iPhone 16 Pro</div>
+      </nav>
+
+      <nav class="breadcrumb">
+        <div class="breadcrumb-item"><a href="#">Dashboard</a></div>
+        <span class="breadcrumb-sep">/</span>
+        <div class="breadcrumb-item"><a href="#">Orders</a></div>
+        <span class="breadcrumb-sep">/</span>
+        <div class="breadcrumb-item current">#ORD-8834</div>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ══ PAGINATION ══ -->
+  <section class="section">
+    <h2 class="section-title">Pagination</h2>
+    <p class="section-desc">Navigate between pages of content.</p>
+
+    <div class="demo-col" style="align-items:center;">
+      <div class="pagination">
+        <button class="page-btn" disabled><i class="ph ph-caret-left"></i></button>
+        <button class="page-btn active">1</button>
+        <button class="page-btn">2</button>
+        <button class="page-btn">3</button>
+        <span class="page-dots">•••</span>
+        <button class="page-btn">12</button>
+        <button class="page-btn"><i class="ph ph-caret-right"></i></button>
+      </div>
+
+      <div class="pagination">
+        <button class="page-btn"><i class="ph ph-caret-double-left"></i></button>
+        <button class="page-btn"><i class="ph ph-caret-left"></i></button>
+        <span style="font-size:var(--fs-sm);color:var(--font-secondary);">Page 4 of 20</span>
+        <button class="page-btn"><i class="ph ph-caret-right"></i></button>
+        <button class="page-btn"><i class="ph ph-caret-double-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ OTP INPUT ══ -->
+  <section class="section">
+    <h2 class="section-title">OTP Input</h2>
+    <p class="section-desc">6-digit one-time password verification field.</p>
+
+    <div class="demo-col" style="max-width:400px;">
+      <div class="otp-wrap">
+        <p class="otp-label">Enter the code sent to <strong>+234 801 *** 4567</strong></p>
+        <div class="otp-fields">
+          <input class="otp-input filled" type="text" maxlength="1" value="5" inputmode="numeric" />
+          <input class="otp-input filled" type="text" maxlength="1" value="8" inputmode="numeric" />
+          <input class="otp-input" type="text" maxlength="1" id="otp-3" inputmode="numeric" autofocus />
+          <input class="otp-input" type="text" maxlength="1" inputmode="numeric" />
+          <input class="otp-input" type="text" maxlength="1" inputmode="numeric" />
+          <input class="otp-input" type="text" maxlength="1" inputmode="numeric" />
+        </div>
+        <p class="otp-helper">Resend code in 0:42 · <a class="otp-resend" href="#">Resend</a></p>
+      </div>
+
+      <!-- Error state -->
+      <div class="otp-wrap" style="margin-top:var(--space-6);">
+        <p class="otp-label">Incorrect code</p>
+        <div class="otp-fields">
+          <input class="otp-input error" type="text" maxlength="1" value="1" inputmode="numeric" />
+          <input class="otp-input error" type="text" maxlength="1" value="2" inputmode="numeric" />
+          <input class="otp-input error" type="text" maxlength="1" value="3" inputmode="numeric" />
+          <input class="otp-input error" type="text" maxlength="1" value="4" inputmode="numeric" />
+          <input class="otp-input error" type="text" maxlength="1" value="5" inputmode="numeric" />
+          <input class="otp-input error" type="text" maxlength="1" value="6" inputmode="numeric" />
+        </div>
+        <p class="otp-helper" style="color:var(--color-error-500);">Incorrect code. 2 attempts remaining.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ POPOVER ══ -->
+  <section class="section">
+    <h2 class="section-title">Popover</h2>
+    <p class="section-desc">Contextual overlay anchored to a trigger element.</p>
+
+    <div class="demo-row" style="padding-bottom:var(--space-16);">
+      <div class="popover-wrap">
+        <button class="btn btn-outline btn-md" onclick="togglePopover('pop1')">
+          <i class="ph ph-info"></i> Info
+        </button>
+        <div class="popover" id="pop1">
+          <div style="position:relative;">
+            <div class="popover-arrow-border"></div>
+            <div class="popover-arrow"></div>
+          </div>
+          <div class="popover-title">Shipping info</div>
+          <div class="popover-body">Free standard shipping on orders over $50. Express delivery available at checkout.</div>
+        </div>
+      </div>
+
+      <div class="popover-wrap">
+        <button class="btn btn-ghost btn-icon btn-md" onclick="togglePopover('pop2')">
+          <i class="ph ph-dots-three-vertical"></i>
+        </button>
+        <div class="popover" id="pop2" style="left:auto;right:0;">
+          <div class="popover-title">Actions</div>
+          <div style="display:flex;flex-direction:column;gap:var(--space-1);margin-top:var(--space-2);">
+            <button class="btn btn-ghost btn-sm" style="justify-content:flex-start;gap:var(--space-2);"><i class="ph ph-pencil"></i> Edit</button>
+            <button class="btn btn-ghost btn-sm" style="justify-content:flex-start;gap:var(--space-2);"><i class="ph ph-copy"></i> Duplicate</button>
+            <button class="btn btn-ghost btn-sm" style="justify-content:flex-start;gap:var(--space-2);color:var(--color-error-500);"><i class="ph ph-trash"></i> Delete</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ STEPPER ══ -->
+  <section class="section">
+    <h2 class="section-title">Stepper</h2>
+    <p class="section-desc">Multi-step process indicator. Mobile-optimised.</p>
+
+    <div class="demo-col" style="max-width:480px;">
+      <div class="stepper">
+        <div class="step completed">
+          <div class="step-circle"><i class="ph ph-check" style="font-size:14px;"></i></div>
+          <span class="step-label">Account</span>
+        </div>
+        <div class="step completed">
+          <div class="step-circle"><i class="ph ph-check" style="font-size:14px;"></i></div>
+          <span class="step-label">Address</span>
+        </div>
+        <div class="step active">
+          <div class="step-circle">3</div>
+          <span class="step-label">Payment</span>
+        </div>
+        <div class="step">
+          <div class="step-circle">4</div>
+          <span class="step-label">Review</span>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:var(--space-3);margin-top:var(--space-4);">
+        <button class="btn btn-outline btn-sm"><i class="ph ph-arrow-left"></i> Back</button>
+        <button class="btn btn-primary btn-sm btn-full">Continue <i class="ph ph-arrow-right"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ UPLOAD ══ -->
+  <section class="section">
+    <h2 class="section-title">Upload</h2>
+    <p class="section-desc">File upload dropzone with attached file list.</p>
+
+    <div style="max-width:480px;">
+      <div class="upload-zone" onclick="triggerUpload()" id="upload-zone"
+           ondragover="event.preventDefault();this.classList.add('dragover')"
+           ondragleave="this.classList.remove('dragover')"
+           ondrop="handleDrop(event)">
+        <div class="upload-icon"><i class="ph ph-cloud-arrow-up"></i></div>
+        <div class="upload-title">Drop files here</div>
+        <div class="upload-sub">or <span class="upload-btn">browse files</span></div>
+        <div class="upload-sub">PNG, JPG, PDF up to 10MB</div>
+        <input type="file" id="file-input" style="display:none;" multiple onchange="handleFiles(this.files)" />
+      </div>
+
+      <div class="upload-file-list" id="file-list">
+        <div class="upload-file-item">
+          <i class="ph ph-image upload-file-icon"></i>
+          <div class="upload-file-info">
+            <div class="upload-file-name">product-photo.jpg</div>
+            <div class="upload-file-size">2.4 MB</div>
+          </div>
+          <button class="upload-file-remove"><i class="ph ph-x"></i></button>
+        </div>
+        <div class="upload-file-item">
+          <i class="ph ph-file-pdf upload-file-icon" style="color:var(--color-error-500);"></i>
+          <div class="upload-file-info">
+            <div class="upload-file-name">invoice-2024.pdf</div>
+            <div class="upload-file-size">548 KB</div>
+          </div>
+          <button class="upload-file-remove"><i class="ph ph-x"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+<script src="molecules.js"></script>
+</body>
+</html>

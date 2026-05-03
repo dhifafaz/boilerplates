@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Molecules — Tactical Design System</title>
+  <link rel="stylesheet" href="css/tokens.css"/>
+  <link rel="stylesheet" href="css/catalog.css"/>
+  <link rel="stylesheet" href="css/components.css"/>
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+</head>
+<body>
+<div class="catalog-shell">
+
+  <header class="topbar">
+    <a href="index.html" class="topbar-logo">
+      <div class="topbar-logo-mark">
+        <i class="ph ph-stack"></i>
+      </div>
+      <span class="topbar-title">Tactical DS</span>
+    </a>
+    <div class="topbar-divider"></div>
+    <span class="topbar-subtitle">Molecules</span>
+    <div class="topbar-spacer"></div>
+    <span class="topbar-badge">14 components</span>
+    <div class="topbar-search">
+      <i class="ph ph-magnifying-glass"></i>
+      <input id="catalog-search" type="text" placeholder="Search molecules…"/>
+    </div>
+  </header>
+
+  <nav class="sidebar">
+    <div class="sidebar-section">
+      <div class="sidebar-section-label">Navigation</div>
+      <a href="index.html"     class="sidebar-link">Overview</a>
+      <a href="atoms.html"     class="sidebar-link">Atoms</a>
+      <a href="molecules.html" class="sidebar-link active">Molecules</a>
+      <a href="organisms.html" class="sidebar-link">Organisms</a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-label">Molecules</div>
+      <a href="#radio-group"    class="sidebar-link">Radio Group</a>
+      <a href="#checkbox-group" class="sidebar-link">Checkbox Group</a>
+      <a href="#pagination"     class="sidebar-link">Pagination</a>
+      <a href="#otp"            class="sidebar-link">OTP Input</a>
+      <a href="#breadcrumb"     class="sidebar-link">Breadcrumb</a>
+      <a href="#toggle-group"   class="sidebar-link">Toggle Group</a>
+      <a href="#accordion"      class="sidebar-link">Accordion</a>
+      <a href="#toast"          class="sidebar-link">Toast</a>
+      <a href="#alert"          class="sidebar-link">Alert</a>
+      <a href="#tab-bar"        class="sidebar-link">Tab Bar</a>
+      <a href="#tooltip"        class="sidebar-link">Tooltip</a>
+      <a href="#dialog"         class="sidebar-link">Dialog</a>
+      <a href="#header"         class="sidebar-link">Header</a>
+      <a href="#sidebar-nav"    class="sidebar-link">Side Bar</a>
+    </div>
+  </nav>
+
+  <main class="catalog-main">
+    <div class="page-header">
+      <div class="page-header-eyebrow">Atomic Design › Level 2</div>
+      <h1 class="page-header-title">Molecules</h1>
+      <p class="page-header-desc">Compound components formed by combining atoms. Each molecule serves a specific interactive function within the larger interface.</p>
+      <div class="page-header-meta">
+        <span class="page-header-meta-tag">14 component groups</span>
+        <span class="page-header-meta-tag">Node ID: 72:11373</span>
+      </div>
+    </div>
+
+    <!-- RADIO GROUP -->
+    <section class="component-section" id="radio-group">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Radio Group</h2>
+          <p class="component-section-subtitle">Grouped radio selection with optional descriptions · Node: 72:11557</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">3 variants</span></div>
+      </div>
+      <div class="component-canvas">
+        <div class="variant-row" style="align-items:flex-start;flex-wrap:wrap;gap:var(--sp-6)">
+          <!-- Default group -->
+          <div class="variant-item" style="align-items:flex-start">
+            <div class="radio-group radio-group-interactive">
+              <div class="radio-group-label">Select Option</div>
+              <div class="radio checked">
+                <div class="radio-circle"><div class="radio-dot"></div></div>
+                <span class="radio-label">Alpha Team</span>
+              </div>
+              <div class="radio">
+                <div class="radio-circle"><div class="radio-dot"></div></div>
+                <span class="radio-label">Bravo Team</span>
+              </div>
+              <div class="radio">
+                <div class="radio-circle"><div class="radio-dot"></div></div>
+                <span class="radio-label">Charlie Team</span>
+              </div>
+            </div>
+            <span class="variant-label">State=true/false</span>
+          </div>
+          <!-- With description -->
+          <div class="variant-item" style="align-items:flex-start">
+            <div class="radio-group" style="min-width:240px">
+              <div class="radio-group-label">Priority Level</div>
+              <div class="radio-with-desc">
+                <div class="radio-circle" style="background:var(--accent);border-color:var(--accent);margin-top:2px"><div class="radio-dot" style="opacity:1"></div></div>
+                <div>
+                  <div class="radio-option-label">Critical</div>
+                  <div class="radio-option-desc">Immediate action required</div>
+                </div>
+              </div>
+              <div class="radio-with-desc">
+                <div class="radio-circle" style="margin-top:2px"><div class="radio-dot"></div></div>
+                <div>
+                  <div class="radio-option-label">High</div>
+                  <div class="radio-option-desc">Action within 24 hours</div>
+                </div>
+              </div>
+              <div class="radio-with-desc">
+                <div class="radio-circle" style="margin-top:2px"><div class="radio-dot"></div></div>
+                <div>
+                  <div class="radio-option-label">Normal</div>
+                  <div class="radio-option-desc">Standard processing</div>
+                </div>
+              </div>
+            </div>
+            <span class="variant-label">Type=Default with description</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHECKBOX GROUP -->
+    <section class="component-section" id="checkbox-group">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Checkbox Group</h2>
+          <p class="component-section-subtitle">Multi-select checkbox collection · Node: 56:27291</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">3 variants</span></div>
+      </div>
+      <div class="component-canvas">
+        <div class="variant-row" style="align-items:flex-start;gap:var(--sp-6)">
+          <div class="variant-item" style="align-items:flex-start">
+            <div class="checkbox-group">
+              <div style="font-size:var(--text-xs);font-weight:var(--fw-semibold);color:var(--text-primary);margin-bottom:var(--sp-1)">Filter by Type</div>
+              <div class="checkbox checked" data-toggle>
+                <div class="checkbox-box"><i class="ph ph-check"></i></div>
+                <span class="checkbox-label">Intelligence Reports</span>
+              </div>
+              <div class="checkbox checked" data-toggle>
+                <div class="checkbox-box"><i class="ph ph-check"></i></div>
+                <span class="checkbox-label">Field Operations</span>
+              </div>
+              <div class="checkbox" data-toggle>
+                <div class="checkbox-box"></div>
+                <span class="checkbox-label">Surveillance Data</span>
+              </div>
+              <div class="checkbox" data-toggle>
+                <div class="checkbox-box"></div>
+                <span class="checkbox-label">Threat Analysis</span>
+              </div>
+            </div>
+            <span class="variant-label">Type=1 (vertical)</span>
+          </div>
+          <div class="variant-item" style="align-items:flex-start">
+            <div class="checkbox-group" style="min-width:280px">
+              <div style="font-size:var(--text-xs);font-weight:var(--fw-semibold);color:var(--text-primary);margin-bottom:var(--sp-1)">Permissions</div>
+              <div style="display:flex;gap:var(--sp-4);flex-wrap:wrap">
+                <div class="checkbox checked" data-toggle>
+                  <div class="checkbox-box"><i class="ph ph-check"></i></div>
+                  <span class="checkbox-label">Read</span>
+                </div>
+                <div class="checkbox checked" data-toggle>
+                  <div class="checkbox-box"><i class="ph ph-check"></i></div>
+                  <span class="checkbox-label">Write</span>
+                </div>
+                <div class="checkbox" data-toggle>
+                  <div class="checkbox-box"></div>
+                  <span class="checkbox-label">Delete</span>
+                </div>
+              </div>
+            </div>
+            <span class="variant-label">Type=2 (horizontal)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGINATION -->
+    <section class="component-section" id="pagination">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Pagination</h2>
+          <p class="component-section-subtitle">3 visual styles with control variants · Node: 75:11725</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">3 styles</span></div>
+      </div>
+      <div class="component-canvas">
+        <div class="component-canvas-grid">
+          <!-- V1 Square -->
+          <div class="variant-group">
+            <div class="variant-group-label">Style=v1 (Square)</div>
+            <nav class="pagination pagination-v1">
+              <button class="page-btn" title="Previous">
+                <i class="ph ph-caret-left"></i>
+              </button>
+              <button class="page-btn">1</button>
+              <button class="page-btn">2</button>
+              <button class="page-btn current">3</button>
+              <button class="page-btn">4</button>
+              <button class="page-btn">5</button>
+              <button class="page-btn" style="letter-spacing:2px;font-size:10px">···</button>
+              <button class="page-btn">12</button>
+              <button class="page-btn" title="Next">
+                <i class="ph ph-caret-right"></i>
+              </button>
+            </nav>
+          </div>
+          <!-- V2 Round -->
+          <div class="variant-group">
+            <div class="variant-group-label">Style=v2 (Full Rounded)</div>
+            <nav class="pagination pagination-v2">
+              <button class="page-btn" title="Previous">
+                <i class="ph ph-caret-left"></i>
+              </button>
+              <button class="page-btn">1</button>
+              <button class="page-btn">2</button>
+              <button class="page-btn current">3</button>
+              <button class="page-btn">4</button>
+              <button class="page-btn">5</button>
+              <button class="page-btn" title="Next">
+                <i class="ph ph-caret-right"></i>
+              </button>
+            </nav>
+          </div>
+          <!-- V3 Rounded Rect -->
+          <div class="variant-group">
+            <div class="variant-group-label">Style=v3 (Rounded Rect)</div>
+            <nav class="pagination pagination-v3">
+              <button class="page-btn disabled" title="Previous">
+                <i class="ph ph-caret-left"></i>
+              </button>
+              <button class="page-btn current">1</button>
+              <button class="page-btn">2</button>
+              <button class="page-btn">3</button>
+              <button class="page-btn">4</button>
+              <button class="page-btn" title="Next">
+                <i class="ph ph-caret-right"></i>
+              </button>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- OTP -->
+    <section class="component-section" id="otp">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">OTP Input</h2>
+          <p class="component-section-subtitle">One-time password entry fields · Node: 75:12470</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">4 variants</span></div>
+      </div>
+      <div class="component-canvas">
+        <div class="component-canvas-grid">
+          <div class="variant-group">
+            <div class="variant-group-label">4-digit OTP</div>
+            <div class="otp-wrapper">
+              <div class="otp-cell filled">7</div>
+              <div class="otp-cell active" contenteditable="true"></div>
+              <div class="otp-cell"></div>
+              <div class="otp-cell"></div>
+            </div>
+          </div>
+          <div class="variant-group">
+            <div class="variant-group-label">6-digit OTP</div>
+            <div class="otp-wrapper">
+              <div class="otp-cell filled" contenteditable="true">3</div>
+              <div class="otp-cell filled" contenteditable="true">8</div>
+              <div class="otp-cell filled" contenteditable="true">9</div>
+              <div class="otp-cell active" contenteditable="true"></div>
+              <div class="otp-cell" contenteditable="true"></div>
+              <div class="otp-cell" contenteditable="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BREADCRUMB -->
+    <section class="component-section" id="breadcrumb">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Breadcrumb</h2>
+          <p class="component-section-subtitle">Navigation trail with chevron and arrow separators · Node: 105:15107</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">3 types</span></div>
+      </div>
+      <div class="component-canvas">
+        <div class="component-canvas-grid">
+          <!-- Chevron -->
+          <div class="variant-group">
+            <div class="variant-group-label">Type=chevron</div>
+            <nav class="breadcrumb">
+              <a class="breadcrumb-item">Dashboard</a>
+              <span class="breadcrumb-sep"><i class="ph ph-caret-right"></i></span>
+              <a class="breadcrumb-item">Operations</a>
+              <span class="breadcrumb-sep"><i class="ph ph-caret-right"></i></span>
+              <a class="breadcrumb-item active">Intelligence Report</a>
+            </nav>
+          </div>
+          <!-- Arrow -->
+          <div class="variant-group">
+            <div class="variant-group-label">Type=arrow</div>
+            <nav class="breadcrumb">
+              <a class="breadcrumb-item">Home</a>
+              <span class="breadcrumb-sep" style="color:var(--text-muted)">→</span>
+              <a class="breadcrumb-item">Field Ops</a>
+              <span class="breadcrumb-sep" style="color:var(--text-muted)">→</span>
+              <a class="breadcrumb-item active">Mission Alpha</a>
+            </nav>
+          </div>
+          <!-- Slash -->
+          <div class="variant-group">
+            <div class="variant-group-label">Type=Type3 (slash)</div>
+            <nav class="breadcrumb">
+              <a class="breadcrumb-item">Root</a>
+              <span class="breadcrumb-sep" style="color:var(--text-muted)">/</span>
+              <a class="breadcrumb-item">Section</a>
+              <span class="breadcrumb-sep" style="color:var(--text-muted)">/</span>
+              <a class="breadcrumb-item active">Current Page</a>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOGGLE GROUP -->
+    <section class="component-section" id="toggle-group">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Toggle Group</h2>
+          <p class="component-section-subtitle">Segmented control for mutually exclusive options</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">segmented</span></div>
+      </div>
+      <div class="component-canvas">
+        <div class="component-canvas-grid">
+          <div class="variant-group">
+            <div class="variant-group-label">Icon + Label</div>
+            <div class="toggle-group">
+              <div class="toggle-item active">
+                <i class="ph ph-squares-four"></i>
+                Grid
+              </div>
+              <div class="toggle-item">
+                <i class="ph ph-list"></i>
+                List
+              </div>
+              <div class="toggle-item">
+                <i class="ph ph-trend-up"></i>
+                Chart
+              </div>
+            </div>
+          </div>
+          <div class="variant-group">
+            <div class="variant-group-label">Text only</div>
+            <div class="toggle-group">
+              <div class="toggle-item">Day</div>
+              <div class="toggle-item active">Week</div>
+              <div class="toggle-item">Month</div>
+              <div class="toggle-item">Year</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACCORDION -->
+    <section class="component-section" id="accordion">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Accordion</h2>
+          <p class="component-section-subtitle">Collapsible content panels · Node: 101:16288</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">4 variants</span></div>
+      </div>
+      <div class="component-canvas">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-6)">
+          <!-- Without gap -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div style="font-size:10px;color:var(--text-muted);margin-bottom:var(--sp-2)">Type=without-gap</div>
+            <div class="accordion" style="width:100%">
+              <div class="accordion-item open">
+                <button class="accordion-trigger">
+                  Mission Brief
+                  <i class="ph ph-caret-down"></i>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-content-inner">Operation overview and primary objectives for field agents deployed in the target zone.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-trigger">
+                  Rules of Engagement
+                  <i class="ph ph-caret-down"></i>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-content-inner">Standard engagement protocols and escalation procedures for all field personnel.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-trigger">
+                  Communication Protocol
+                  <i class="ph ph-caret-down"></i>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-content-inner">Secure channel assignments and frequency rotation schedules.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- With gap -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div style="font-size:10px;color:var(--text-muted);margin-bottom:var(--sp-2)">Type=with-gap</div>
+            <div class="accordion with-gap" style="width:100%">
+              <div class="accordion-item open">
+                <button class="accordion-trigger">
+                  Intel Summary
+                  <i class="ph ph-caret-down"></i>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-content-inner">Consolidated intelligence from multiple sources for the current operation period.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-trigger">
+                  Asset Locations
+                  <i class="ph ph-caret-down"></i>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-content-inner">Real-time positions of all active assets in the operational theater.</div>
+                </div>
+              </div>
+              <div class="accordion-item">
+                <button class="accordion-trigger">
+                  Risk Assessment
+                  <i class="ph ph-caret-down"></i>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-content-inner">Current threat level analysis and mitigation strategies.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOAST -->
+    <section class="component-section" id="toast">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Toast / Chip Alert</h2>
+          <p class="component-section-subtitle">Contextual notification messages · Node: 74:12258</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">4 types</span></div>
+      </div>
+      <div class="component-canvas">
+        <div class="component-canvas-grid">
+          <div class="toast toast-success">
+            <div class="toast-icon-wrap"><i class="ph ph-check"></i></div>
+            <div class="toast-body">
+              <div class="toast-title">Operation completed</div>
+              <div class="toast-desc">Data sync finished successfully at 14:32 UTC</div>
+            </div>
+            <button class="toast-close"><i class="ph ph-x"></i></button>
+          </div>
+          <div class="toast toast-warning">
+            <div class="toast-icon-wrap"><i class="ph ph-warning"></i></div>
+            <div class="toast-body">
+              <div class="toast-title">Low bandwidth detected</div>
+              <div class="toast-desc">Connection quality has degraded. Some features may be limited.</div>
+            </div>
+            <button class="toast-close"><i class="ph ph-x"></i></button>
+          </div>
+          <div class="toast toast-error">
+            <div class="toast-icon-wrap"><i class="ph ph-x-circle"></i></div>
+            <div class="toast-body">
+              <div class="toast-title">Authentication failed</div>
+              <div class="toast-desc">Invalid credentials. Please verify and try again.</div>
+            </div>
+            <button class="toast-close"><i class="ph ph-x"></i></button>
+          </div>
+          <div class="toast toast-info">
+            <div class="toast-icon-wrap"><i class="ph ph-info"></i></div>
+            <div class="toast-body">
+              <div class="toast-title">New briefing available</div>
+              <div class="toast-desc">Updated intel report for Operation Nightfall is ready.</div>
+            </div>
+            <button class="toast-close"><i class="ph ph-x"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALERT -->
+    <section class="component-section" id="alert">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Alert</h2>
+          <p class="component-section-subtitle">Inline status messages with icon and close · Node: 101:17111</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">4 types</span></div>
+      </div>
+      <div class="component-canvas">
+        <div class="component-canvas-grid">
+          <div class="alert alert-success">
+            <div class="alert-icon"><i class="ph ph-check-circle"></i></div>
+            <div class="alert-body">
+              <div class="alert-title">Success — Operation complete</div>
+              <div class="alert-desc">All assets have been successfully extracted from the field.</div>
+            </div>
+            <button class="alert-close"><i class="ph ph-x"></i></button>
+          </div>
+          <div class="alert alert-warning">
+            <div class="alert-icon"><i class="ph ph-warning"></i></div>
+            <div class="alert-body">
+              <div class="alert-title">Warning — Zone compromised</div>
+              <div class="alert-desc">Perimeter security has been breached at checkpoint Delta. Proceed with caution.</div>
+            </div>
+            <button class="alert-close"><i class="ph ph-x"></i></button>
+          </div>
+          <div class="alert alert-error">
+            <div class="alert-icon"><i class="ph ph-x-circle"></i></div>
+            <div class="alert-body">
+              <div class="alert-title">Error — Connection lost</div>
+              <div class="alert-desc">Secure communication channel has been terminated. Reconnecting…</div>
+            </div>
+            <button class="alert-close"><i class="ph ph-x"></i></button>
+          </div>
+          <div class="alert alert-info">
+            <div class="alert-icon"><i class="ph ph-info"></i></div>
+            <div class="alert-body">
+              <div class="alert-title">Info — Maintenance window</div>
+              <div class="alert-desc">Scheduled downtime from 02:00–04:00 UTC. Some services will be unavailable.</div>
+            </div>
+            <button class="alert-close"><i class="ph ph-x"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB BAR -->
+    <section class="component-section" id="tab-bar">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Tab Bar</h2>
+          <p class="component-section-subtitle">Horizontal tab navigation · Node: 104:18042</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">4 variants</span></div>
+      </div>
+      <div class="component-canvas">
+        <div class="component-canvas-grid">
+          <div class="variant-group">
+            <div class="variant-group-label">Tabs with icons</div>
+            <div class="tab-bar" data-tabs="demo1">
+              <div class="tab-item active">
+                <i class="ph ph-squares-four"></i>
+                Overview
+              </div>
+              <div class="tab-item">
+                <i class="ph ph-trend-up"></i>
+                Analytics
+              </div>
+              <div class="tab-item">
+                <i class="ph ph-user"></i>
+                Personnel
+              </div>
+              <div class="tab-item">
+                <i class="ph-fill ph-star"></i>
+                Reports
+              </div>
+            </div>
+          </div>
+          <div class="variant-group">
+            <div class="variant-group-label">Text only</div>
+            <div class="tab-bar">
+              <div class="tab-item">All</div>
+              <div class="tab-item active">Active</div>
+              <div class="tab-item">Completed</div>
+              <div class="tab-item">Archived</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOOLTIP -->
+    <section class="component-section" id="tooltip">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Tooltip</h2>
+          <p class="component-section-subtitle">8 directional positions × 2 types · Node: 73:11802</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">16 variants</span></div>
+      </div>
+      <div class="component-canvas" style="overflow:visible">
+        <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:var(--sp-8);padding:var(--sp-12) var(--sp-6)">
+          <!-- Top positions -->
+          <div style="position:relative;display:flex;justify-content:center">
+            <button class="btn btn-border btn-sm" data-tooltip="Top-Left tooltip">TL</button>
+            <div class="tooltip tooltip-top" style="left:0;transform:none">Top-Left</div>
+          </div>
+          <div style="position:relative;display:flex;justify-content:center">
+            <button class="btn btn-border btn-sm">Top</button>
+            <div class="tooltip tooltip-top">Top center</div>
+          </div>
+          <div style="position:relative;display:flex;justify-content:center">
+            <button class="btn btn-border btn-sm">TR</button>
+            <div class="tooltip tooltip-top" style="right:0;left:auto;transform:none">Top-Right</div>
+          </div>
+          <div style="position:relative;display:flex;justify-content:center;align-items:center">
+            <button class="btn btn-border btn-sm">Right</button>
+            <div class="tooltip tooltip-right">Right tooltip</div>
+          </div>
+          <!-- Bottom positions -->
+          <div style="position:relative;display:flex;justify-content:center">
+            <button class="btn btn-border btn-sm">BL</button>
+            <div class="tooltip tooltip-bottom" style="left:0;transform:none">Bottom-Left</div>
+          </div>
+          <div style="position:relative;display:flex;justify-content:center">
+            <button class="btn btn-border btn-sm">Bot</button>
+            <div class="tooltip tooltip-bottom">Bottom center</div>
+          </div>
+          <div style="position:relative;display:flex;justify-content:center">
+            <button class="btn btn-border btn-sm">BR</button>
+            <div class="tooltip tooltip-bottom" style="right:0;left:auto;transform:none">Bottom-Right</div>
+          </div>
+          <div style="position:relative;display:flex;justify-content:center;align-items:center">
+            <button class="btn btn-border btn-sm">Left</button>
+            <div class="tooltip tooltip-left">Left tooltip</div>
+          </div>
+        </div>
+        <div style="margin-top:var(--sp-4);padding-top:var(--sp-4);border-top:1px solid var(--border-default)">
+          <div style="font-size:10px;color:var(--text-muted);margin-bottom:var(--sp-3)">Type=Primary vs Secondary</div>
+          <div style="display:flex;gap:var(--sp-8)">
+            <div style="position:relative;display:inline-flex">
+              <button class="btn btn-border btn-sm">Primary</button>
+              <div class="tooltip tooltip-top" style="background:var(--bg-elevated);border-color:var(--border-default)">Primary style</div>
+            </div>
+            <div style="position:relative;display:inline-flex">
+              <button class="btn btn-border btn-sm">Secondary</button>
+              <div class="tooltip tooltip-top" style="background:var(--bg-secondary);border:1px solid var(--accent)">Secondary style</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIALOG -->
+    <section class="component-section" id="dialog">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Dialog / Modal</h2>
+          <p class="component-section-subtitle">Confirmation and content modals · Node: 101:19176</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">4 variants</span></div>
+      </div>
+      <div class="component-canvas">
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-6)">
+          <!-- Default dialog -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div class="dialog" style="max-width:100%">
+              <div class="dialog-header">
+                <div class="dialog-title">Confirm Action</div>
+                <div class="dialog-subtitle">This operation cannot be undone</div>
+              </div>
+              <div class="dialog-body">
+                Are you sure you want to proceed with Operation Nightfall? All active assets will be recalled and the mission parameters will be locked.
+              </div>
+              <div class="dialog-footer">
+                <button class="btn btn-border btn-sm">Cancel</button>
+                <button class="btn btn-primary btn-sm">Confirm</button>
+              </div>
+            </div>
+            <span class="variant-label">Type=Mid · State=Default</span>
+          </div>
+          <!-- Danger dialog -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div class="dialog" style="max-width:100%">
+              <div class="dialog-header" style="border-bottom-color:var(--destructive)">
+                <div class="dialog-title" style="color:var(--destructive)">⚠ Delete Record</div>
+                <div class="dialog-subtitle">This action is permanent and irreversible</div>
+              </div>
+              <div class="dialog-body">
+                Permanently delete the HUMINT report "Op-2024-Delta"? This record and all associated data will be removed from the system.
+              </div>
+              <div class="dialog-footer">
+                <button class="btn btn-ghost btn-sm">Cancel</button>
+                <button class="btn btn-destructive btn-sm">Delete</button>
+              </div>
+            </div>
+            <span class="variant-label">Type=Mid · State=Danger</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HEADER -->
+    <section class="component-section" id="header">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Header / App Bar</h2>
+          <p class="component-section-subtitle">3 layout variants · Node: 189:14925</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">3 types</span></div>
+      </div>
+      <div class="component-canvas">
+        <div class="component-canvas-grid">
+          <!-- Type=Logo -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div style="font-size:10px;color:var(--text-muted);margin-bottom:var(--sp-2)">Type=Logo</div>
+            <div class="app-header" style="width:100%;border-radius:var(--radius-lg)">
+              <div class="app-header-logo">
+                <div class="app-header-logo-mark">
+                  <i class="ph-fill ph-star"></i>
+                </div>
+                <span class="app-header-logo-text">Tactical OS</span>
+              </div>
+              <div class="app-header-spacer"></div>
+              <div class="app-header-search">
+                <i class="ph ph-magnifying-glass"></i>
+                <span>Search…</span>
+              </div>
+              <div class="app-header-actions">
+                <button class="btn btn-border btn-xs">
+                  <i class="ph ph-sun"></i>
+                </button>
+                <div class="avatar avatar-sm" style="background:linear-gradient(135deg,#2a5a7a,#7CD2F3)">JD</div>
+              </div>
+            </div>
+          </div>
+          <!-- Type=Title only -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div style="font-size:10px;color:var(--text-muted);margin-bottom:var(--sp-2)">Type=Title only</div>
+            <div class="app-header" style="width:100%;border-radius:var(--radius-lg)">
+              <span style="font-family:var(--font-heading);font-size:var(--text-base);font-weight:var(--fw-semibold);color:var(--text-primary)">Intelligence Dashboard</span>
+              <div class="app-header-spacer"></div>
+              <button class="btn btn-primary btn-xs">+ New Report</button>
+              <button class="btn btn-border btn-xs">Export</button>
+            </div>
+          </div>
+          <!-- Type=Breadcrumb -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div style="font-size:10px;color:var(--text-muted);margin-bottom:var(--sp-2)">Type=Breadcrumb</div>
+            <div class="app-header" style="width:100%;border-radius:var(--radius-lg)">
+              <button class="btn btn-border btn-xs">
+                <i class="ph ph-caret-left"></i>
+              </button>
+              <div class="app-header-breadcrumb">
+                <nav class="breadcrumb">
+                  <a class="breadcrumb-item">Dashboard</a>
+                  <span class="breadcrumb-sep"><i class="ph ph-caret-right"></i></span>
+                  <a class="breadcrumb-item active">Operations</a>
+                </nav>
+              </div>
+              <div class="app-header-actions">
+                <button class="btn btn-border btn-xs">Settings</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SIDEBAR NAV -->
+    <section class="component-section" id="sidebar-nav">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Side Bar</h2>
+          <p class="component-section-subtitle">Navigation sidebar with grouped items and active states · Node: 56:29192</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">Level 1 &amp; 2</span></div>
+      </div>
+      <div class="component-canvas">
+        <div class="variant-row" style="align-items:flex-start;gap:var(--sp-6)">
+          <!-- Full sidebar -->
+          <div class="variant-item" style="align-items:flex-start">
+            <div class="nav-sidebar" style="border-radius:var(--radius-xl);overflow:hidden">
+              <div class="nav-group-label">Main</div>
+              <a class="nav-item active">
+                <i class="ph ph-squares-four"></i>
+                Dashboard
+              </a>
+              <a class="nav-item">
+                <i class="ph ph-check"></i>
+                Operations
+                <span class="nav-item-badge">3</span>
+              </a>
+              <a class="nav-item">
+                <i class="ph ph-clock"></i>
+                Intelligence
+              </a>
+              <a class="nav-item">
+                <i class="ph ph-trend-up"></i>
+                Analytics
+              </a>
+              <div class="nav-group-label" style="margin-top:var(--sp-2)">System</div>
+              <a class="nav-item">
+                <i class="ph-fill ph-circle"></i>
+                Settings
+              </a>
+              <a class="nav-item">
+                <i class="ph ph-user"></i>
+                Profile
+              </a>
+            </div>
+            <span class="variant-label">Sidebar fleet nav</span>
+          </div>
+
+          <!-- Sub-nav expanded -->
+          <div class="variant-item" style="align-items:flex-start">
+            <div class="nav-sidebar" style="border-radius:var(--radius-xl);overflow:hidden">
+              <div class="nav-group-label">Operations</div>
+              <a class="nav-item">
+                <i class="ph ph-caret-right"></i>
+                All Missions
+              </a>
+              <a class="nav-item active">
+                <i class="ph-fill ph-circle"></i>
+                Active Ops
+                <span class="nav-item-badge">2</span>
+              </a>
+              <a class="nav-item" style="padding-left:var(--sp-8);font-size:11px">
+                <i class="ph ph-caret-right"></i>
+                Op Nightfall
+              </a>
+              <a class="nav-item" style="padding-left:var(--sp-8);font-size:11px">
+                <i class="ph ph-caret-right"></i>
+                Op Stormwatch
+              </a>
+              <a class="nav-item">
+                <i class="ph ph-briefcase"></i>
+                Archived
+              </a>
+            </div>
+            <span class="variant-label">Active=sub menu (Level 2)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+<script src="js/catalog.js"></script>
+</body>
+</html>

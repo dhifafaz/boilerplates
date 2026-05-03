@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atoms — Fusion Mobile Design System</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { corePlugins: { preflight: false } };
+  </script>
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/bold/style.css" />
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="atoms.css" />
+</head>
+<body>
+<div class="catalog-page">
+
+  <!-- Header -->
+  <header class="catalog-header">
+    <h1>Fusion Mobile — Atoms</h1>
+    <p>Primitive UI building blocks. All values sourced from <code>design/tokens-mobile.json</code>.</p>
+  </header>
+
+  <!-- Nav -->
+  <nav class="catalog-nav">
+    <a href="index.html"><i class="ph ph-house"></i> Index</a>
+    <a href="atoms.html" class="active"><i class="ph ph-atom"></i> Atoms</a>
+    <a href="molecules.html"><i class="ph ph-circles-three-plus"></i> Molecules</a>
+    <a href="organisms.html"><i class="ph ph-tree-structure"></i> Organisms</a>
+    <a href="templates.html"><i class="ph ph-layout"></i> Templates</a>
+    <a href="pages.html"><i class="ph ph-device-mobile"></i> Pages</a>
+  </nav>
+
+  <!-- ═══════════════════════════════════════ BUTTONS ════ -->
+  <section class="section">
+    <h2 class="section-title">Button</h2>
+    <p class="section-desc">Touch-optimised buttons with 44px minimum tap target. Available in 5 variants × 3 sizes + icon-only.</p>
+
+    <div class="component-group">
+      <p class="component-label">Variants — Medium</p>
+      <div class="demo-row">
+        <button class="btn btn-primary btn-md"><i class="ph ph-check"></i> Primary</button>
+        <button class="btn btn-secondary btn-md"><i class="ph ph-lightning"></i> Secondary</button>
+        <button class="btn btn-outline btn-md"><i class="ph ph-pencil"></i> Outline</button>
+        <button class="btn btn-ghost btn-md">Ghost</button>
+        <button class="btn btn-destructive btn-md"><i class="ph ph-trash"></i> Delete</button>
+        <button class="btn btn-neutral btn-md">Neutral</button>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <p class="component-label">Sizes</p>
+      <div class="demo-row" style="align-items:flex-end;">
+        <button class="btn btn-primary btn-sm">Small</button>
+        <button class="btn btn-primary btn-md">Medium</button>
+        <button class="btn btn-primary btn-lg">Large</button>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <p class="component-label">States</p>
+      <div class="demo-row">
+        <button class="btn btn-primary btn-md disabled" disabled>Disabled</button>
+        <button class="btn btn-primary btn-md btn-loading">
+          <span class="btn-spinner"></span> Loading
+        </button>
+        <button class="btn btn-outline btn-md disabled" disabled>Disabled Outline</button>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <p class="component-label">Icon-only</p>
+      <div class="demo-row">
+        <button class="btn btn-primary btn-icon btn-sm"><i class="ph ph-plus"></i></button>
+        <button class="btn btn-primary btn-icon btn-md"><i class="ph ph-plus"></i></button>
+        <button class="btn btn-primary btn-icon btn-lg"><i class="ph ph-plus"></i></button>
+        <button class="btn btn-outline btn-icon btn-md"><i class="ph ph-magnifying-glass"></i></button>
+        <button class="btn btn-ghost btn-icon btn-md"><i class="ph ph-bell"></i></button>
+        <button class="btn btn-destructive btn-icon btn-md"><i class="ph ph-trash"></i></button>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <p class="component-label">Full Width</p>
+      <div class="demo-col" style="max-width:375px;">
+        <button class="btn btn-primary btn-md btn-full"><i class="ph ph-sign-in"></i> Sign In</button>
+        <button class="btn btn-outline btn-md btn-full">Create Account</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ AVATAR ════ -->
+  <section class="section">
+    <h2 class="section-title">Avatar</h2>
+    <p class="section-desc">User identity display with image and initials fallback. Includes status indicators and groups.</p>
+
+    <div class="component-group">
+      <p class="component-label">Sizes</p>
+      <div class="demo-row" style="align-items:flex-end;">
+        <span class="avatar avatar-xs">JS</span>
+        <span class="avatar avatar-sm">JS</span>
+        <span class="avatar avatar-md">JS</span>
+        <span class="avatar avatar-lg">JS</span>
+        <span class="avatar avatar-xl">JS</span>
+        <span class="avatar avatar-2xl">JS</span>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <p class="component-label">Color Variants</p>
+      <div class="demo-row">
+        <span class="avatar avatar-md" style="background:var(--color-primary-100);color:var(--color-primary-700);">AB</span>
+        <span class="avatar avatar-md" style="background:var(--color-secondary-100);color:var(--color-secondary-700);">CD</span>
+        <span class="avatar avatar-md" style="background:var(--color-tertiary-100);color:var(--color-tertiary-700);">EF</span>
+        <span class="avatar avatar-md" style="background:var(--color-quinary-100);color:var(--color-quinary-700);">GH</span>
+        <span class="avatar avatar-md" style="background:var(--color-quaternary-100);color:var(--color-quaternary-700);">IJ</span>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <p class="component-label">Status Indicators</p>
+      <div class="demo-row">
+        <span class="avatar avatar-lg avatar-online">ON</span>
+        <span class="avatar avatar-lg avatar-offline">OF</span>
+        <span class="avatar avatar-lg avatar-busy">BY</span>
+        <span class="avatar avatar-lg" style="background:var(--color-neutral-200);">
+          <i class="ph ph-user" style="color:var(--font-secondary);font-size:1.25rem;"></i>
+        </span>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <p class="component-label">Avatar Group</p>
+      <div class="demo-row">
+        <div class="avatar-group">
+          <span class="avatar avatar-md" style="background:var(--color-primary-100);color:var(--color-primary-700);">AB</span>
+          <span class="avatar avatar-md" style="background:var(--color-secondary-100);color:var(--color-secondary-700);">CD</span>
+          <span class="avatar avatar-md" style="background:var(--color-tertiary-100);color:var(--color-tertiary-700);">EF</span>
+          <span class="avatar avatar-md" style="background:var(--color-neutral-200);color:var(--font-secondary);font-size:var(--fs-xs);">+4</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ BADGE ════ -->
+  <section class="section">
+    <h2 class="section-title">Badge</h2>
+    <p class="section-desc">Status indicators and count displays.</p>
+
+    <div class="component-group">
+      <p class="component-label">Soft Variants</p>
+      <div class="demo-row">
+        <span class="badge badge-default">Default</span>
+        <span class="badge badge-primary">Primary</span>
+        <span class="badge badge-secondary">Secondary</span>
+        <span class="badge badge-tertiary">Tertiary</span>
+        <span class="badge badge-success">Success</span>
+        <span class="badge badge-warning">Warning</span>
+        <span class="badge badge-error">Error</span>
+        <span class="badge badge-info">Info</span>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <p class="component-label">Solid + Dot</p>
+      <div class="demo-row">
+        <span class="badge badge-solid-primary">Active</span>
+        <span class="badge badge-solid-error">Critical</span>
+        <span class="badge badge-solid-success">Done</span>
+        <span class="badge badge-success badge-dot">Online</span>
+        <span class="badge badge-error badge-dot">Offline</span>
+        <span class="badge badge-warning badge-dot">Away</span>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <p class="component-label">Notification (with avatar)</p>
+      <div class="demo-row">
+        <div style="position:relative;display:inline-flex;">
+          <button class="btn btn-neutral btn-icon btn-md"><i class="ph ph-bell"></i></button>
+          <span class="badge badge-solid-error badge-notification" style="position:absolute;top:-6px;right:-6px;">3</span>
+        </div>
+        <div style="position:relative;display:inline-flex;">
+          <span class="avatar avatar-md">JS</span>
+          <span class="badge badge-solid-success badge-notification" style="position:absolute;top:0;right:0;width:10px;height:10px;min-width:0;padding:0;"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ INPUT ════ -->
+  <section class="section">
+    <h2 class="section-title">Input</h2>
+    <p class="section-desc">Text fields with prefix/suffix icons, labels, helper text, and validation states.</p>
+
+    <div class="demo-grid demo-grid-2" style="max-width:800px;">
+      <!-- Default -->
+      <div class="input-wrapper">
+        <span class="input-label">Full Name</span>
+        <div class="input-field-wrap">
+          <span class="input-prefix"><i class="ph ph-user"></i></span>
+          <input class="input-field" type="text" placeholder="John Smith" />
+        </div>
+        <span class="input-helper">Enter your legal name</span>
+      </div>
+
+      <!-- With suffix -->
+      <div class="input-wrapper">
+        <span class="input-label">Password <span class="required">*</span></span>
+        <div class="input-field-wrap">
+          <span class="input-prefix"><i class="ph ph-lock"></i></span>
+          <input class="input-field" type="password" placeholder="••••••••" id="pwd" />
+          <span class="input-suffix" onclick="togglePwd()" style="cursor:pointer;">
+            <i class="ph ph-eye" id="pwd-icon"></i>
+          </span>
+        </div>
+      </div>
+
+      <!-- Search -->
+      <div class="input-wrapper">
+        <span class="input-label">Search</span>
+        <div class="input-field-wrap">
+          <span class="input-prefix"><i class="ph ph-magnifying-glass"></i></span>
+          <input class="input-field" type="search" placeholder="Search products..." />
+          <span class="input-suffix"><i class="ph ph-x-circle"></i></span>
+        </div>
+      </div>
+
+      <!-- Error -->
+      <div class="input-wrapper">
+        <span class="input-label">Email <span class="required">*</span></span>
+        <div class="input-field-wrap input-error">
+          <span class="input-prefix"><i class="ph ph-envelope"></i></span>
+          <input class="input-field" type="email" value="invalid@" />
+          <span class="input-suffix" style="color:var(--color-error-500);"><i class="ph ph-warning-circle"></i></span>
+        </div>
+        <span class="input-helper error"><i class="ph ph-warning"></i> Invalid email address</span>
+      </div>
+
+      <!-- Success -->
+      <div class="input-wrapper">
+        <span class="input-label">Username</span>
+        <div class="input-field-wrap input-success">
+          <span class="input-prefix"><i class="ph ph-at"></i></span>
+          <input class="input-field" type="text" value="nando_builds" />
+          <span class="input-suffix" style="color:var(--color-success-500);"><i class="ph ph-check-circle"></i></span>
+        </div>
+        <span class="input-helper success"><i class="ph ph-check"></i> Username available</span>
+      </div>
+
+      <!-- Disabled -->
+      <div class="input-wrapper">
+        <span class="input-label">Account ID</span>
+        <div class="input-field-wrap input-disabled">
+          <span class="input-prefix"><i class="ph ph-identification-badge"></i></span>
+          <input class="input-field" type="text" value="USR-00247" disabled />
+        </div>
+        <span class="input-helper">Read-only field</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ CHECKBOX ════ -->
+  <section class="section">
+    <h2 class="section-title">Checkbox</h2>
+    <p class="section-desc">Multi-select controls with three visual states.</p>
+
+    <div class="demo-row" style="flex-direction:column;align-items:flex-start;gap:var(--space-3);">
+      <label class="checkbox-wrap">
+        <input class="checkbox-input" type="checkbox" checked />
+        <span class="checkbox-label">I agree to the Terms of Service</span>
+      </label>
+      <label class="checkbox-wrap">
+        <input class="checkbox-input" type="checkbox" />
+        <span class="checkbox-label">Subscribe to newsletter</span>
+      </label>
+      <label class="checkbox-wrap">
+        <input class="checkbox-input" type="checkbox" id="indeterminate-cb" />
+        <span class="checkbox-label">Select all (indeterminate)</span>
+      </label>
+      <label class="checkbox-wrap">
+        <input class="checkbox-input" type="checkbox" disabled />
+        <span class="checkbox-label" style="color:var(--font-disabled);">Disabled option</span>
+      </label>
+      <label class="checkbox-wrap">
+        <input class="checkbox-input" type="checkbox" checked disabled />
+        <span class="checkbox-label" style="color:var(--font-disabled);">Checked & disabled</span>
+      </label>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ RADIO ════ -->
+  <section class="section">
+    <h2 class="section-title">Radio Button</h2>
+    <p class="section-desc">Single-select control for mutually exclusive options.</p>
+
+    <div class="demo-row" style="flex-direction:column;align-items:flex-start;gap:var(--space-3);">
+      <label class="radio-wrap">
+        <input class="radio-input" type="radio" name="plan" value="free" checked />
+        <span class="radio-label">Free plan — $0/month</span>
+      </label>
+      <label class="radio-wrap">
+        <input class="radio-input" type="radio" name="plan" value="pro" />
+        <span class="radio-label">Pro plan — $9/month</span>
+      </label>
+      <label class="radio-wrap">
+        <input class="radio-input" type="radio" name="plan" value="enterprise" />
+        <span class="radio-label">Enterprise — Custom pricing</span>
+      </label>
+      <label class="radio-wrap">
+        <input class="radio-input" type="radio" name="plan" disabled />
+        <span class="radio-label" style="color:var(--font-disabled);">Unavailable option</span>
+      </label>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ SWITCH ════ -->
+  <section class="section">
+    <h2 class="section-title">Switch</h2>
+    <p class="section-desc">Binary on/off toggles. Touch-friendly thumb size.</p>
+
+    <div class="demo-row" style="flex-direction:column;align-items:flex-start;gap:var(--space-4);">
+      <label class="switch-wrap">
+        <input class="switch-input" type="checkbox" id="sw1" checked onchange="handleSwitch(this,'sw1-lbl')" />
+        <span class="switch-track"><span class="switch-thumb"></span></span>
+        <span class="switch-label" id="sw1-lbl">Push notifications <strong>On</strong></span>
+      </label>
+      <label class="switch-wrap">
+        <input class="switch-input" type="checkbox" id="sw2" onchange="handleSwitch(this,'sw2-lbl')" />
+        <span class="switch-track"><span class="switch-thumb"></span></span>
+        <span class="switch-label" id="sw2-lbl">Dark mode <strong>Off</strong></span>
+      </label>
+      <label class="switch-wrap switch-sm">
+        <input class="switch-input" type="checkbox" checked />
+        <span class="switch-track"><span class="switch-thumb"></span></span>
+        <span class="switch-label">Small switch</span>
+      </label>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ PROGRESS ════ -->
+  <section class="section">
+    <h2 class="section-title">Progress</h2>
+    <p class="section-desc">Linear progress indicator for tasks and loading states.</p>
+
+    <div class="demo-col" style="max-width:480px;">
+      <div class="progress-wrap">
+        <div class="progress-header">
+          <span class="progress-title">Profile completion</span>
+          <span class="progress-value">72%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" style="width:72%"></div>
+        </div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-header">
+          <span class="progress-title">Upload progress</span>
+          <span class="progress-value">45%</span>
+        </div>
+        <div class="progress-track progress-sm">
+          <div class="progress-fill" style="width:45%"></div>
+        </div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-header">
+          <span class="progress-title">Order shipped</span>
+          <span class="progress-value">100%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill success" style="width:100%"></div>
+        </div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-header">
+          <span class="progress-title">Storage used</span>
+          <span class="progress-value">87%</span>
+        </div>
+        <div class="progress-track progress-lg">
+          <div class="progress-fill warning" style="width:87%"></div>
+        </div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress-header">
+          <span class="progress-title">Payment failed</span>
+          <span class="progress-value">23%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill error" style="width:23%"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ SLIDER ════ -->
+  <section class="section">
+    <h2 class="section-title">Slider</h2>
+    <p class="section-desc">Range input for continuous value selection.</p>
+
+    <div class="demo-col" style="max-width:480px;">
+      <div class="slider-wrap">
+        <div class="slider-header">
+          <span class="slider-label">Volume</span>
+          <span class="slider-value" id="vol-val">60%</span>
+        </div>
+        <input class="slider-input" type="range" min="0" max="100" value="60" id="vol-slider"
+               oninput="updateSlider('vol-slider','vol-val','%')" />
+      </div>
+
+      <div class="slider-wrap">
+        <div class="slider-header">
+          <span class="slider-label">Price Range</span>
+          <span class="slider-value" id="price-val">$250</span>
+        </div>
+        <input class="slider-input" type="range" min="0" max="1000" value="250" id="price-slider"
+               style="background-size:25% 100%;"
+               oninput="updateSlider('price-slider','price-val','$',true)" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ DIVIDER ════ -->
+  <section class="section">
+    <h2 class="section-title">Divider</h2>
+    <p class="section-desc">Visual separators between content sections.</p>
+
+    <div class="demo-col" style="max-width:480px;">
+      <div class="divider"></div>
+      <div class="divider">OR</div>
+      <div class="divider">Continue with</div>
+      <div style="display:flex;align-items:center;gap:var(--space-3);">
+        <span>Left</span>
+        <span class="divider-vertical"></span>
+        <span>Middle</span>
+        <span class="divider-vertical"></span>
+        <span>Right</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ SKELETON ════ -->
+  <section class="section">
+    <h2 class="section-title">Skeleton</h2>
+    <p class="section-desc">Loading placeholders matching content shape.</p>
+
+    <div class="demo-grid demo-grid-2" style="max-width:800px;">
+      <!-- Profile card skeleton -->
+      <div style="padding:var(--space-5);background:var(--bg-primary);border-radius:var(--radius-2xl);border:1px solid var(--border-primary);">
+        <div style="display:flex;align-items:center;gap:var(--space-3);margin-bottom:var(--space-4);">
+          <div class="skeleton skeleton-avatar-md"></div>
+          <div style="flex:1;display:flex;flex-direction:column;gap:var(--space-2);">
+            <div class="skeleton skeleton-text" style="width:60%;"></div>
+            <div class="skeleton skeleton-text" style="width:40%;height:12px;"></div>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:var(--space-2);">
+          <div class="skeleton skeleton-text" style="width:100%;"></div>
+          <div class="skeleton skeleton-text" style="width:80%;"></div>
+          <div class="skeleton skeleton-text" style="width:90%;"></div>
+        </div>
+      </div>
+
+      <!-- Product card skeleton -->
+      <div style="padding:var(--space-5);background:var(--bg-primary);border-radius:var(--radius-2xl);border:1px solid var(--border-primary);">
+        <div class="skeleton skeleton-card" style="margin-bottom:var(--space-3);"></div>
+        <div style="display:flex;flex-direction:column;gap:var(--space-2);">
+          <div class="skeleton skeleton-title" style="width:70%;"></div>
+          <div class="skeleton skeleton-text" style="width:50%;"></div>
+          <div class="skeleton skeleton-text" style="width:40%;height:20px;margin-top:var(--space-1);"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ LABEL / TAG ════ -->
+  <section class="section">
+    <h2 class="section-title">Label / Tag</h2>
+    <p class="section-desc">Categorization tags with optional dismiss action.</p>
+
+    <div class="component-group">
+      <p class="component-label">Variants</p>
+      <div class="demo-row">
+        <span class="label">Default</span>
+        <span class="label label-primary"><i class="ph ph-star"></i> Primary</span>
+        <span class="label label-secondary">Secondary</span>
+        <span class="label label-success"><i class="ph ph-check"></i> Success</span>
+        <span class="label label-warning"><i class="ph ph-warning"></i> Warning</span>
+        <span class="label label-error"><i class="ph ph-x-circle"></i> Error</span>
+      </div>
+    </div>
+
+    <div class="component-group">
+      <p class="component-label">Closeable</p>
+      <div class="demo-row">
+        <span class="label label-primary label-closeable">React <span class="label-close-btn">×</span></span>
+        <span class="label label-secondary label-closeable">TypeScript <span class="label-close-btn">×</span></span>
+        <span class="label label-success label-closeable">Tailwind <span class="label-close-btn">×</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ TOOLTIP ════ -->
+  <section class="section">
+    <h2 class="section-title">Tooltip</h2>
+    <p class="section-desc">Contextual hints on hover/focus.</p>
+
+    <div class="demo-row" style="padding-top:var(--space-10);">
+      <div class="tooltip-wrap">
+        <button class="btn btn-outline btn-md">Top tooltip</button>
+        <div class="tooltip-bubble">Opens profile settings</div>
+      </div>
+      <div class="tooltip-wrap tooltip-bottom">
+        <button class="btn btn-outline btn-md">Bottom tooltip</button>
+        <div class="tooltip-bubble">Shows below the element</div>
+      </div>
+      <div class="tooltip-wrap">
+        <button class="btn btn-ghost btn-icon btn-md"><i class="ph ph-info"></i></button>
+        <div class="tooltip-bubble">More information</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ TYPOGRAPHY ════ -->
+  <section class="section">
+    <h2 class="section-title">Typography</h2>
+    <p class="section-desc">Type scale — Outfit (headings), Inter (body). Mobile-optimised sizes.</p>
+
+    <div class="demo-col">
+      <p class="text-display text-primary">Display — Outfit Bold 36px</p>
+      <p class="text-h1 text-primary">Heading H1 — Outfit Bold 28px</p>
+      <p class="text-h2 text-primary">Heading H2 — Outfit SemiBold 24px</p>
+      <p class="text-h3 text-primary">Heading H3 — Outfit SemiBold 20px</p>
+      <p class="text-h4 text-primary">Heading H4 — Inter SemiBold 18px</p>
+      <p class="text-h5 text-primary">Heading H5 — Inter SemiBold 16px</p>
+      <p class="text-h6 text-primary">Heading H6 — Inter SemiBold 14px</p>
+      <div class="divider"></div>
+      <p class="text-body-lg text-primary">Body Large — Inter Regular 16px. Used for main readable content.</p>
+      <p class="text-body-md text-secondary">Body Medium — Inter Regular 14px. Secondary descriptions and metadata.</p>
+      <p class="text-body-sm text-placeholder">Body Small — Inter Regular 12px. Captions, footnotes, helper text.</p>
+      <div class="divider"></div>
+      <p class="text-label-lg text-primary">Label Large — Inter Medium 16px</p>
+      <p class="text-label-md text-secondary">Label Medium — Inter Medium 14px</p>
+      <p class="text-label-sm text-placeholder">Label Small — Inter Medium 12px</p>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════ COLOR PALETTE ════ -->
+  <section class="section">
+    <h2 class="section-title">Color Palette</h2>
+    <p class="section-desc">All palette values sourced from <code>tokens-mobile.json</code> base palette.</p>
+
+    <div style="display:flex;flex-direction:column;gap:var(--space-4);">
+      <!-- Neutral -->
+      <div>
+        <p class="component-label">Neutral</p>
+        <div style="display:flex;gap:var(--space-1-5);flex-wrap:wrap;">
+          <div class="swatch" style="background:var(--color-neutral-50);border:1px solid var(--border-primary);" title="neutral-50"></div>
+          <div class="swatch" style="background:var(--color-neutral-100);" title="neutral-100"></div>
+          <div class="swatch" style="background:var(--color-neutral-200);" title="neutral-200"></div>
+          <div class="swatch" style="background:var(--color-neutral-300);" title="neutral-300"></div>
+          <div class="swatch" style="background:var(--color-neutral-400);" title="neutral-400"></div>
+          <div class="swatch" style="background:var(--color-neutral-500);" title="neutral-500"></div>
+          <div class="swatch" style="background:var(--color-neutral-600);" title="neutral-600"></div>
+          <div class="swatch" style="background:var(--color-neutral-700);" title="neutral-700"></div>
+          <div class="swatch" style="background:var(--color-neutral-800);" title="neutral-800"></div>
+          <div class="swatch" style="background:var(--color-neutral-900);" title="neutral-900"></div>
+        </div>
+      </div>
+      <!-- Primary -->
+      <div>
+        <p class="component-label">Primary (Blue)</p>
+        <div style="display:flex;gap:var(--space-1-5);flex-wrap:wrap;">
+          <div class="swatch" style="background:var(--color-primary-50);border:1px solid var(--border-primary);" title="primary-50"></div>
+          <div class="swatch" style="background:var(--color-primary-100);" title="primary-100"></div>
+          <div class="swatch" style="background:var(--color-primary-200);" title="primary-200"></div>
+          <div class="swatch" style="background:var(--color-primary-300);" title="primary-300"></div>
+          <div class="swatch" style="background:var(--color-primary-400);" title="primary-400"></div>
+          <div class="swatch" style="background:var(--color-primary-500);" title="primary-500"></div>
+          <div class="swatch" style="background:var(--color-primary-600);" title="primary-600"></div>
+          <div class="swatch" style="background:var(--color-primary-700);" title="primary-700"></div>
+          <div class="swatch" style="background:var(--color-primary-800);" title="primary-800"></div>
+          <div class="swatch" style="background:var(--color-primary-900);" title="primary-900"></div>
+        </div>
+      </div>
+      <!-- Secondary -->
+      <div>
+        <p class="component-label">Secondary (Orange)</p>
+        <div style="display:flex;gap:var(--space-1-5);flex-wrap:wrap;">
+          <div class="swatch" style="background:var(--color-secondary-50);border:1px solid var(--border-primary);" title="secondary-50"></div>
+          <div class="swatch" style="background:var(--color-secondary-100);" title="secondary-100"></div>
+          <div class="swatch" style="background:var(--color-secondary-200);" title="secondary-200"></div>
+          <div class="swatch" style="background:var(--color-secondary-300);" title="secondary-300"></div>
+          <div class="swatch" style="background:var(--color-secondary-400);" title="secondary-400"></div>
+          <div class="swatch" style="background:var(--color-secondary-500);" title="secondary-500"></div>
+          <div class="swatch" style="background:var(--color-secondary-600);" title="secondary-600"></div>
+          <div class="swatch" style="background:var(--color-secondary-700);" title="secondary-700"></div>
+          <div class="swatch" style="background:var(--color-secondary-800);" title="secondary-800"></div>
+          <div class="swatch" style="background:var(--color-secondary-900);" title="secondary-900"></div>
+        </div>
+      </div>
+      <!-- State -->
+      <div>
+        <p class="component-label">State Colors</p>
+        <div style="display:flex;gap:var(--space-3);flex-wrap:wrap;">
+          <div style="display:flex;gap:var(--space-1-5);">
+            <div class="swatch" style="background:var(--color-success-50);border:1px solid var(--border-primary);" title="success-50"></div>
+            <div class="swatch" style="background:var(--color-success-500);" title="success-500"></div>
+            <div class="swatch" style="background:var(--color-success-700);" title="success-700"></div>
+          </div>
+          <div style="display:flex;gap:var(--space-1-5);">
+            <div class="swatch" style="background:var(--color-error-50);border:1px solid var(--border-primary);" title="error-50"></div>
+            <div class="swatch" style="background:var(--color-error-500);" title="error-500"></div>
+            <div class="swatch" style="background:var(--color-error-700);" title="error-700"></div>
+          </div>
+          <div style="display:flex;gap:var(--space-1-5);">
+            <div class="swatch" style="background:var(--color-warning-50);border:1px solid var(--border-primary);" title="warning-50"></div>
+            <div class="swatch" style="background:var(--color-warning-500);" title="warning-500"></div>
+            <div class="swatch" style="background:var(--color-warning-700);" title="warning-700"></div>
+          </div>
+          <div style="display:flex;gap:var(--space-1-5);">
+            <div class="swatch" style="background:var(--color-info-50);border:1px solid var(--border-primary);" title="info-50"></div>
+            <div class="swatch" style="background:var(--color-info-500);" title="info-500"></div>
+            <div class="swatch" style="background:var(--color-info-700);" title="info-700"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<style>
+  .swatch {
+    width: 40px;
+    height: 40px;
+    border-radius: var(--radius-lg);
+    cursor: default;
+    position: relative;
+  }
+  .swatch:hover::after {
+    content: attr(title);
+    position: absolute;
+    bottom: -28px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 10px;
+    white-space: nowrap;
+    background: var(--color-neutral-800);
+    color: var(--font-on-accent);
+    padding: 2px 6px;
+    border-radius: var(--radius-sm);
+    pointer-events: none;
+    z-index: 10;
+  }
+</style>
+
+<script src="atoms.js"></script>
+</body>
+</html>

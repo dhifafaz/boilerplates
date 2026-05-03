@@ -1,0 +1,22 @@
+[package]
+name = "be-storage"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+be-config = { workspace = true }
+tokio = { workspace = true }
+tracing = { workspace = true }
+
+# Heavy deps — enabled when actual implementation is built (Phase 3)
+[dependencies.aws-config]
+workspace = true
+optional = true
+
+[dependencies.aws-sdk-s3]
+workspace = true
+optional = true
+
+[features]
+default = []
+s3 = ["aws-config", "aws-sdk-s3"]

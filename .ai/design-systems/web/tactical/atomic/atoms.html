@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Atoms — Tactical Design System</title>
+  <link rel="stylesheet" href="css/tokens.css"/>
+  <link rel="stylesheet" href="css/catalog.css"/>
+  <link rel="stylesheet" href="css/components.css"/>
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+</head>
+<body>
+<div class="catalog-shell">
+
+  <!-- Topbar -->
+  <header class="topbar">
+    <a href="index.html" class="topbar-logo">
+      <div class="topbar-logo-mark">
+        <i class="ph ph-stack"></i>
+      </div>
+      <span class="topbar-title">Tactical DS</span>
+    </a>
+    <div class="topbar-divider"></div>
+    <span class="topbar-subtitle">Atoms</span>
+    <div class="topbar-spacer"></div>
+    <span class="topbar-badge">12 components</span>
+    <div class="topbar-search">
+      <i class="ph ph-magnifying-glass"></i>
+      <input id="catalog-search" type="text" placeholder="Search atoms…"/>
+    </div>
+  </header>
+
+  <!-- Sidebar -->
+  <nav class="sidebar">
+    <div class="sidebar-section">
+      <div class="sidebar-section-label">Navigation</div>
+      <a href="index.html" class="sidebar-link">
+        <i class="ph ph-squares-four"></i>
+        Overview
+      </a>
+      <a href="atoms.html" class="sidebar-link active">
+        <i class="ph-fill ph-circle"></i>
+        Atoms
+      </a>
+      <a href="molecules.html" class="sidebar-link">
+        <i class="ph ph-share-network"></i>
+        Molecules
+      </a>
+      <a href="organisms.html" class="sidebar-link">
+        <i class="ph ph-monitor"></i>
+        Organisms
+      </a>
+    </div>
+    <div class="sidebar-section">
+      <div class="sidebar-section-label">Atoms</div>
+      <a href="#button"      class="sidebar-link">Button      <span class="sidebar-count">32</span></a>
+      <a href="#checkbox"    class="sidebar-link">Checkbox    <span class="sidebar-count">7</span></a>
+      <a href="#radio"       class="sidebar-link">Radio       <span class="sidebar-count">6</span></a>
+      <a href="#badge"       class="sidebar-link">Badge       <span class="sidebar-count">10</span></a>
+      <a href="#progress"    class="sidebar-link">Progress    <span class="sidebar-count">2</span></a>
+      <a href="#slider"      class="sidebar-link">Slider      <span class="sidebar-count">6</span></a>
+      <a href="#scroll-area" class="sidebar-link">Scroll Area <span class="sidebar-count">2</span></a>
+      <a href="#divider"     class="sidebar-link">Divider     <span class="sidebar-count">2</span></a>
+      <a href="#skeleton"    class="sidebar-link">Skeleton    <span class="sidebar-count">5</span></a>
+      <a href="#switch"      class="sidebar-link">Switch      <span class="sidebar-count">24</span></a>
+      <a href="#avatar"      class="sidebar-link">Avatar      <span class="sidebar-count">9</span></a>
+      <a href="#input"       class="sidebar-link">Input       <span class="sidebar-count">12</span></a>
+    </div>
+  </nav>
+
+  <main class="catalog-main">
+
+    <!-- Page Header -->
+    <div class="page-header">
+      <div class="page-header-eyebrow">Atomic Design › Level 1</div>
+      <h1 class="page-header-title">Atoms</h1>
+      <p class="page-header-desc">The smallest indivisible UI building blocks. Each atom is a single-purpose, self-contained element that forms the foundation of the entire design system.</p>
+      <div class="page-header-meta">
+        <span class="page-header-meta-tag">12 component groups</span>
+        <span class="page-header-meta-tag">900+ total variants</span>
+        <span class="page-header-meta-tag">Node ID: 70:20319</span>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════════════
+         BUTTON
+    ══════════════════════════════════════ -->
+    <section class="component-section" id="button">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Button</h2>
+          <p class="component-section-subtitle">4 types × 4 sizes × 2 states = 32 variants · Node: 23:21355</p>
+        </div>
+        <div class="component-section-meta">
+          <span class="meta-chip">32 variants</span>
+          <span class="meta-chip">Atom</span>
+        </div>
+      </div>
+
+      <div class="component-canvas">
+        <!-- Primary -->
+        <div class="variant-group" style="margin-bottom:var(--sp-5)">
+          <div class="variant-group-label">Type = Primary</div>
+          <div class="variant-row">
+            <div class="variant-item">
+              <button class="btn btn-primary btn-xs">
+                <i class="ph ph-plus"></i>
+                Extra Small
+              </button>
+              <span class="variant-label">xs · 6px 12px</span>
+            </div>
+            <div class="variant-item">
+              <button class="btn btn-primary btn-sm">
+                <i class="ph ph-plus"></i>
+                Small
+              </button>
+              <span class="variant-label">sm · 8px 14px</span>
+            </div>
+            <div class="variant-item">
+              <button class="btn btn-primary btn-md">
+                <i class="ph ph-plus"></i>
+                Medium
+              </button>
+              <span class="variant-label">md · 12px 16px</span>
+            </div>
+            <div class="variant-item">
+              <button class="btn btn-primary btn-lg">
+                <i class="ph ph-plus"></i>
+                Large
+              </button>
+              <span class="variant-label">lg · 14px 16px</span>
+            </div>
+            <div class="variant-item">
+              <button class="btn btn-primary btn-md hover">Medium Hover</button>
+              <span class="variant-label">hover state</span>
+            </div>
+          </div>
+        </div>
+        <!-- Destructive -->
+        <div class="variant-group" style="margin-bottom:var(--sp-5)">
+          <div class="variant-group-label">Type = Destructive</div>
+          <div class="variant-row">
+            <div class="variant-item"><button class="btn btn-destructive btn-xs">Extra Small</button><span class="variant-label">xs</span></div>
+            <div class="variant-item"><button class="btn btn-destructive btn-sm">Small</button><span class="variant-label">sm</span></div>
+            <div class="variant-item"><button class="btn btn-destructive btn-md">Medium</button><span class="variant-label">md</span></div>
+            <div class="variant-item"><button class="btn btn-destructive btn-lg">Large</button><span class="variant-label">lg</span></div>
+            <div class="variant-item"><button class="btn btn-destructive btn-md hover">Hover</button><span class="variant-label">hover</span></div>
+          </div>
+        </div>
+        <!-- Border -->
+        <div class="variant-group" style="margin-bottom:var(--sp-5)">
+          <div class="variant-group-label">Type = Border (Outline)</div>
+          <div class="variant-row">
+            <div class="variant-item"><button class="btn btn-border btn-xs">Extra Small</button><span class="variant-label">xs</span></div>
+            <div class="variant-item"><button class="btn btn-border btn-sm">Small</button><span class="variant-label">sm</span></div>
+            <div class="variant-item"><button class="btn btn-border btn-md">Medium</button><span class="variant-label">md</span></div>
+            <div class="variant-item"><button class="btn btn-border btn-lg">Large</button><span class="variant-label">lg</span></div>
+            <div class="variant-item"><button class="btn btn-border btn-md hover">Hover</button><span class="variant-label">hover</span></div>
+          </div>
+        </div>
+        <!-- Ghost -->
+        <div class="variant-group">
+          <div class="variant-group-label">Type = Ghost</div>
+          <div class="variant-row">
+            <div class="variant-item"><button class="btn btn-ghost btn-xs">Extra Small</button><span class="variant-label">xs</span></div>
+            <div class="variant-item"><button class="btn btn-ghost btn-sm">Small</button><span class="variant-label">sm</span></div>
+            <div class="variant-item"><button class="btn btn-ghost btn-md">Medium</button><span class="variant-label">md</span></div>
+            <div class="variant-item"><button class="btn btn-ghost btn-lg">Large</button><span class="variant-label">lg</span></div>
+            <div class="variant-item"><button class="btn btn-ghost btn-md hover">Hover</button><span class="variant-label">hover</span></div>
+            <div class="variant-item"><button class="btn btn-ghost btn-md disabled" disabled>Disabled</button><span class="variant-label">disabled</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="spec-grid">
+        <div class="spec-card">
+          <div class="spec-card-title">Colors</div>
+          <div class="spec-row"><span class="spec-key">Primary bg</span><span class="spec-val">#7CD2F3</span></div>
+          <div class="spec-row"><span class="spec-key">Primary hover</span><span class="spec-val">#B5E5F8</span></div>
+          <div class="spec-row"><span class="spec-key">Destructive bg</span><span class="spec-val">#C84747</span></div>
+          <div class="spec-row"><span class="spec-key">Destructive hover</span><span class="spec-val">#E8AFAF</span></div>
+          <div class="spec-row"><span class="spec-key">Border border</span><span class="spec-val">#232426</span></div>
+          <div class="spec-row"><span class="spec-key">Text (primary)</span><span class="spec-val">#06080C</span></div>
+          <div class="spec-row"><span class="spec-key">Text (ghost/border)</span><span class="spec-val">#FFFFFF</span></div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-card-title">Sizes</div>
+          <div class="spec-row"><span class="spec-key">Extra Small</span><span class="spec-val">6px 12px</span></div>
+          <div class="spec-row"><span class="spec-key">Small</span><span class="spec-val">8px 14px</span></div>
+          <div class="spec-row"><span class="spec-key">Medium</span><span class="spec-val">12px 16px</span></div>
+          <div class="spec-row"><span class="spec-key">Large</span><span class="spec-val">14px 16px</span></div>
+          <div class="spec-row"><span class="spec-key">Border Radius</span><span class="spec-val">8px</span></div>
+          <div class="spec-row"><span class="spec-key">Icon size</span><span class="spec-val">14×14px</span></div>
+          <div class="spec-row"><span class="spec-key">Gap (icon+label)</span><span class="spec-val">8px</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         CHECKBOX
+    ══════════════════════════════════════ -->
+    <section class="component-section" id="checkbox">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Checkbox</h2>
+          <p class="component-section-subtitle">5 states including numbered variants · Node: 37:22137</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">7 variants</span></div>
+      </div>
+      <div class="component-canvas">
+        <div class="variant-row">
+          <div class="variant-item">
+            <div class="checkbox" data-toggle>
+              <div class="checkbox-box"></div>
+              <span class="checkbox-label">Empty</span>
+            </div>
+            <span class="variant-label">State=empty</span>
+          </div>
+          <div class="variant-item">
+            <div class="checkbox checked" data-toggle>
+              <div class="checkbox-box">
+                <i class="ph ph-check"></i>
+              </div>
+              <span class="checkbox-label">Checked</span>
+            </div>
+            <span class="variant-label">State=checked</span>
+          </div>
+          <div class="variant-item">
+            <div class="checkbox disabled">
+              <div class="checkbox-box"></div>
+              <span class="checkbox-label" style="color:var(--text-disabled)">Disabled</span>
+            </div>
+            <span class="variant-label">State=disabled</span>
+          </div>
+          <div class="variant-item">
+            <div class="checkbox number">
+              <div class="checkbox-box" style="color:var(--text-primary);font-size:9px;font-weight:600">3</div>
+              <span class="checkbox-label">Number</span>
+            </div>
+            <span class="variant-label">State=number</span>
+          </div>
+          <div class="variant-item">
+            <div class="checkbox number-active">
+              <div class="checkbox-box" style="background:var(--accent);border-color:var(--accent);color:var(--bg-base);font-size:9px;font-weight:600">3</div>
+              <span class="checkbox-label">Active</span>
+            </div>
+            <span class="variant-label">State=number-active</span>
+          </div>
+          <div class="variant-item" style="margin-left:var(--sp-4)">
+            <div class="checkbox" data-toggle style="align-items:flex-start">
+              <div class="checkbox-box" style="margin-top:1px"></div>
+              <div>
+                <div class="checkbox-label">With Label</div>
+                <div style="font-size:11px;color:var(--text-secondary)">Secondary description text</div>
+              </div>
+            </div>
+            <span class="variant-label">with description</span>
+          </div>
+        </div>
+      </div>
+      <div class="spec-grid">
+        <div class="spec-card">
+          <div class="spec-card-title">Specs</div>
+          <div class="spec-row"><span class="spec-key">Size</span><span class="spec-val">16×16px</span></div>
+          <div class="spec-row"><span class="spec-key">Border Radius</span><span class="spec-val">4px</span></div>
+          <div class="spec-row"><span class="spec-key">Empty bg</span><span class="spec-val">#171A1F</span></div>
+          <div class="spec-row"><span class="spec-key">Checked bg</span><span class="spec-val">#7CD2F3</span></div>
+          <div class="spec-row"><span class="spec-key">Disabled bg</span><span class="spec-val">#232426</span></div>
+          <div class="spec-row"><span class="spec-key">Border</span><span class="spec-val">#232426 · 1.5px</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         RADIO
+    ══════════════════════════════════════ -->
+    <section class="component-section" id="radio">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Radio</h2>
+          <p class="component-section-subtitle">Circular selection control · Node: 37:22150</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">6 variants</span></div>
+      </div>
+      <div class="component-canvas">
+        <div class="variant-row">
+          <div class="variant-item">
+            <div class="radio">
+              <div class="radio-circle"><div class="radio-dot"></div></div>
+              <span class="radio-label">Unchecked</span>
+            </div>
+            <span class="variant-label">State=false</span>
+          </div>
+          <div class="variant-item">
+            <div class="radio checked">
+              <div class="radio-circle"><div class="radio-dot"></div></div>
+              <span class="radio-label">Checked</span>
+            </div>
+            <span class="variant-label">State=true</span>
+          </div>
+          <div class="variant-item" style="margin-left:var(--sp-6)">
+            <div class="radio-group-interactive" style="display:flex;flex-direction:column;gap:var(--sp-2)">
+              <div class="radio checked">
+                <div class="radio-circle"><div class="radio-dot"></div></div>
+                <span class="radio-label">Option Alpha</span>
+              </div>
+              <div class="radio">
+                <div class="radio-circle"><div class="radio-dot"></div></div>
+                <span class="radio-label">Option Beta</span>
+              </div>
+              <div class="radio">
+                <div class="radio-circle"><div class="radio-dot"></div></div>
+                <span class="radio-label">Option Gamma</span>
+              </div>
+            </div>
+            <span class="variant-label">Radio group interactive</span>
+          </div>
+        </div>
+      </div>
+      <div class="spec-grid">
+        <div class="spec-card">
+          <div class="spec-card-title">Specs</div>
+          <div class="spec-row"><span class="spec-key">Size</span><span class="spec-val">16×16px</span></div>
+          <div class="spec-row"><span class="spec-key">Dot size</span><span class="spec-val">6×6px</span></div>
+          <div class="spec-row"><span class="spec-key">Border Radius</span><span class="spec-val">360px (full)</span></div>
+          <div class="spec-row"><span class="spec-key">Checked bg</span><span class="spec-val">#7CD2F3</span></div>
+          <div class="spec-row"><span class="spec-key">Border</span><span class="spec-val">#232426 · 1.5px</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         BADGE
+    ══════════════════════════════════════ -->
+    <section class="component-section" id="badge">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Badge</h2>
+          <p class="component-section-subtitle">Status indicators in Accent (dark) and Filled (light) styles · Node: 37:22073</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">10 variants</span></div>
+      </div>
+      <div class="component-canvas">
+        <div class="variant-group" style="margin-bottom:var(--sp-5)">
+          <div class="variant-group-label">Style = Status Accent (dark bg)</div>
+          <div class="variant-row">
+            <div class="variant-item">
+              <span class="badge badge-success-accent">
+                <i class="ph-fill ph-circle"></i>
+                Success
+              </span>
+              <span class="variant-label">Type=success</span>
+            </div>
+            <div class="variant-item">
+              <span class="badge badge-error-accent">
+                <i class="ph-fill ph-circle"></i>
+                Error
+              </span>
+              <span class="variant-label">Type=error</span>
+            </div>
+            <div class="variant-item">
+              <span class="badge badge-warning-accent">
+                <i class="ph-fill ph-circle"></i>
+                Warning
+              </span>
+              <span class="variant-label">Type=warning</span>
+            </div>
+            <div class="variant-item">
+              <span class="badge badge-info-accent">
+                <i class="ph-fill ph-circle"></i>
+                Info
+              </span>
+              <span class="variant-label">Type=info</span>
+            </div>
+            <div class="variant-item">
+              <span class="badge badge-default-accent">Default</span>
+              <span class="variant-label">Type=default</span>
+            </div>
+          </div>
+        </div>
+        <div class="variant-group">
+          <div class="variant-group-label">Style = Status Filled (light bg)</div>
+          <div class="variant-row">
+            <div class="variant-item">
+              <span class="badge badge-success-filled">Success</span>
+              <span class="variant-label">Type=success</span>
+            </div>
+            <div class="variant-item">
+              <span class="badge badge-error-filled">Error</span>
+              <span class="variant-label">Type=error</span>
+            </div>
+            <div class="variant-item">
+              <span class="badge badge-warning-filled">Warning</span>
+              <span class="variant-label">Type=warning</span>
+            </div>
+            <div class="variant-item">
+              <span class="badge badge-info-filled">Info</span>
+              <span class="variant-label">Type=info</span>
+            </div>
+            <div class="variant-item">
+              <span class="badge badge-default-filled">Default</span>
+              <span class="variant-label">Type=default</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         PROGRESS
+    ══════════════════════════════════════ -->
+    <section class="component-section" id="progress">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Progress</h2>
+          <p class="component-section-subtitle">Linear progress indicator · Node: 73:11405</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">2 variants</span></div>
+      </div>
+      <div class="component-canvas">
+        <div class="variant-group" style="margin-bottom:var(--sp-5)">
+          <div class="variant-group-label">Property 1 = no text</div>
+          <div style="max-width:400px">
+            <div class="progress">
+              <div class="progress-track"><div class="progress-fill" data-value="65" style="width:65%"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="variant-group" style="margin-bottom:var(--sp-5)">
+          <div class="variant-group-label">Property 1 = with text</div>
+          <div style="max-width:400px">
+            <div class="progress">
+              <div class="progress-labels"><span>Progress</span><span>65%</span></div>
+              <div class="progress-track"><div class="progress-fill" data-value="65" style="width:65%"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="variant-group">
+          <div class="variant-group-label">Various values</div>
+          <div style="max-width:400px;display:flex;flex-direction:column;gap:var(--sp-3)">
+            <div class="progress">
+              <div class="progress-labels"><span>Low</span><span>20%</span></div>
+              <div class="progress-track"><div class="progress-fill" style="width:20%;background:var(--error)"></div></div>
+            </div>
+            <div class="progress">
+              <div class="progress-labels"><span>Mid</span><span>50%</span></div>
+              <div class="progress-track"><div class="progress-fill" style="width:50%;background:var(--warning)"></div></div>
+            </div>
+            <div class="progress">
+              <div class="progress-labels"><span>High</span><span>90%</span></div>
+              <div class="progress-track"><div class="progress-fill" style="width:90%;background:var(--success)"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="spec-grid">
+        <div class="spec-card">
+          <div class="spec-card-title">Specs</div>
+          <div class="spec-row"><span class="spec-key">Track height</span><span class="spec-val">6px</span></div>
+          <div class="spec-row"><span class="spec-key">Track bg</span><span class="spec-val">#232426</span></div>
+          <div class="spec-row"><span class="spec-key">Fill color</span><span class="spec-val">#7CD2F3</span></div>
+          <div class="spec-row"><span class="spec-key">Border radius</span><span class="spec-val">9999px</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         SLIDER
+    ══════════════════════════════════════ -->
+    <section class="component-section" id="slider">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Slider</h2>
+          <p class="component-section-subtitle">Range input with single and dual handles · Node: 73:11419</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">6 variants</span></div>
+      </div>
+      <div class="component-canvas">
+        <div class="component-canvas-grid">
+          <div class="variant-group">
+            <div class="variant-group-label">Type=Default · Direction=Horizontal</div>
+            <div style="max-width:360px">
+              <div class="slider-wrapper">
+                <input class="slider-input" type="range" min="0" max="100" value="40"/>
+              </div>
+            </div>
+          </div>
+          <div class="variant-group">
+            <div class="variant-group-label">Type=Default · Title=yes · Direction=Horizontal</div>
+            <div style="max-width:360px">
+              <div class="slider-wrapper">
+                <div class="slider-title-row"><span>Intensity</span><span style="color:var(--accent)">40%</span></div>
+                <input class="slider-input" type="range" min="0" max="100" value="40"/>
+              </div>
+            </div>
+          </div>
+          <div class="variant-group">
+            <div class="variant-group-label">Direction=Vertical</div>
+            <div class="slider-vertical">
+              <input class="slider-input-vertical" type="range" min="0" max="100" value="60"/>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         SCROLL AREA
+    ══════════════════════════════════════ -->
+    <section class="component-section" id="scroll-area">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Scroll Area</h2>
+          <p class="component-section-subtitle">Scrollable list with icon items · Node: 73:11668</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">2 variants</span></div>
+      </div>
+      <div class="component-canvas">
+        <div class="variant-row" style="align-items:flex-start;gap:var(--sp-6)">
+          <div class="variant-item" style="align-items:flex-start">
+            <div class="scroll-area">
+              <div class="scroll-area-inner">
+                <div class="scroll-item">
+                  <div class="scroll-item-icon">
+                    <i class="ph-fill ph-star"></i>
+                  </div>
+                  <span class="scroll-item-text">Adaptive Intelligence</span>
+                </div>
+                <div class="scroll-item">
+                  <div class="scroll-item-icon">
+                    <i class="ph ph-clock"></i>
+                  </div>
+                  <span class="scroll-item-text">Media Intelligence</span>
+                </div>
+                <div class="scroll-item">
+                  <div class="scroll-item-icon">
+                    <i class="ph ph-chart-line-up"></i>
+                  </div>
+                  <span class="scroll-item-text">Financial Intelligence</span>
+                </div>
+                <div class="scroll-item">
+                  <div class="scroll-item-icon">
+                    <i class="ph ph-chart-bar"></i>
+                  </div>
+                  <span class="scroll-item-text">Statistic Intelligence</span>
+                </div>
+                <div class="scroll-item">
+                  <div class="scroll-item-icon">
+                    <i class="ph ph-list"></i>
+                  </div>
+                  <span class="scroll-item-text">Legal Intelligence</span>
+                </div>
+              </div>
+            </div>
+            <span class="variant-label">Dropdown scroll — default</span>
+          </div>
+          <div class="variant-item" style="align-items:flex-start">
+            <div class="scroll-area" style="width:200px">
+              <div style="padding:var(--sp-2) var(--sp-3);border-bottom:1px solid var(--border-default)">
+                <div style="display:flex;align-items:center;gap:var(--sp-2);background:var(--bg-base);border:1px solid var(--border-default);border-radius:var(--radius-md);padding:5px 8px">
+                  <i class="ph ph-magnifying-glass"></i>
+                  <span style="font-size:11px;color:var(--text-secondary)">Search…</span>
+                </div>
+              </div>
+              <div class="scroll-area-inner">
+                <div class="scroll-item"><span class="scroll-item-text">Item Alpha</span></div>
+                <div class="scroll-item"><span class="scroll-item-text">Item Beta</span></div>
+                <div class="scroll-item" style="background:var(--accent-muted)"><span class="scroll-item-text" style="color:var(--accent)">Item Gamma (selected)</span></div>
+                <div class="scroll-item"><span class="scroll-item-text">Item Delta</span></div>
+              </div>
+            </div>
+            <span class="variant-label">With search header</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         DIVIDER
+    ══════════════════════════════════════ -->
+    <section class="component-section" id="divider">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Divider</h2>
+          <p class="component-section-subtitle">Horizontal and dashed separator variants · Node: 73:11721</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">2 variants</span></div>
+      </div>
+      <div class="component-canvas">
+        <div class="component-canvas-grid" style="max-width:480px">
+          <div class="variant-group">
+            <div class="variant-group-label">Default — solid</div>
+            <hr class="divider"/>
+          </div>
+          <div class="variant-group">
+            <div class="variant-group-label">Dashed</div>
+            <hr class="divider divider-dashed"/>
+          </div>
+          <div class="variant-group">
+            <div class="variant-group-label">With Text</div>
+            <div class="divider-with-text">Section Break</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         SKELETON
+    ══════════════════════════════════════ -->
+    <section class="component-section" id="skeleton">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Skeleton</h2>
+          <p class="component-section-subtitle">Loading placeholders with shimmer animation · Node: 73:11733</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">5 variants</span></div>
+      </div>
+      <div class="component-canvas">
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:var(--sp-6)">
+          <!-- Profile -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div style="width:100%">
+              <div class="skeleton-profile" style="margin-bottom:var(--sp-2)">
+                <div class="skeleton skeleton-avatar" style="width:40px;height:40px;flex-shrink:0"></div>
+                <div class="skeleton-profile-lines">
+                  <div class="skeleton skeleton-title" style="width:60%"></div>
+                  <div class="skeleton skeleton-text" style="width:80%"></div>
+                </div>
+              </div>
+            </div>
+            <span class="variant-label">Property=Profile</span>
+          </div>
+          <!-- Card -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div style="width:100%">
+              <div class="skeleton skeleton-card" style="width:100%;height:80px;margin-bottom:var(--sp-2)"></div>
+              <div class="skeleton skeleton-text" style="width:90%;margin-bottom:var(--sp-1)"></div>
+              <div class="skeleton skeleton-text" style="width:70%"></div>
+            </div>
+            <span class="variant-label">Property=Card</span>
+          </div>
+          <!-- Text -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div style="width:100%;display:flex;flex-direction:column;gap:var(--sp-1)">
+              <div class="skeleton skeleton-title" style="width:50%"></div>
+              <div class="skeleton skeleton-text" style="width:95%"></div>
+              <div class="skeleton skeleton-text" style="width:90%"></div>
+              <div class="skeleton skeleton-text" style="width:75%"></div>
+            </div>
+            <span class="variant-label">Property=text</span>
+          </div>
+          <!-- Table -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div style="width:100%;display:flex;flex-direction:column;gap:var(--sp-2)">
+              <div class="skeleton skeleton-title" style="width:100%;height:28px;border-radius:var(--radius-sm)"></div>
+              <div class="skeleton skeleton-text" style="width:100%;height:24px;border-radius:var(--radius-sm)"></div>
+              <div class="skeleton skeleton-text" style="width:100%;height:24px;border-radius:var(--radius-sm)"></div>
+              <div class="skeleton skeleton-text" style="width:100%;height:24px;border-radius:var(--radius-sm)"></div>
+            </div>
+            <span class="variant-label">Property=Table</span>
+          </div>
+          <!-- Form -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div style="width:100%;display:flex;flex-direction:column;gap:var(--sp-3)">
+              <div>
+                <div class="skeleton skeleton-text" style="width:30%;margin-bottom:var(--sp-1)"></div>
+                <div class="skeleton" style="width:100%;height:36px;border-radius:var(--radius-lg)"></div>
+              </div>
+              <div>
+                <div class="skeleton skeleton-text" style="width:25%;margin-bottom:var(--sp-1)"></div>
+                <div class="skeleton" style="width:100%;height:36px;border-radius:var(--radius-lg)"></div>
+              </div>
+              <div class="skeleton" style="width:40%;height:36px;border-radius:var(--radius-lg)"></div>
+            </div>
+            <span class="variant-label">Property=Form</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         SWITCH
+    ══════════════════════════════════════ -->
+    <section class="component-section" id="switch">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Switch</h2>
+          <p class="component-section-subtitle">Toggle in Full Rounded and Sharp styles · Node: 73:11776</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">24 variants</span></div>
+      </div>
+      <div class="component-canvas">
+        <!-- Full Rounded -->
+        <div class="variant-group" style="margin-bottom:var(--sp-6)">
+          <div class="variant-group-label">Style = Full Rounded</div>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-4);max-width:600px">
+            <!-- XSM -->
+            <div>
+              <div style="font-size:10px;color:var(--text-muted);margin-bottom:var(--sp-2)">Size = xsm</div>
+              <div style="display:flex;flex-direction:column;gap:var(--sp-2)">
+                <div class="variant-item"><div class="switch switch-xsm" data-toggle><div class="switch-track" style="position:relative"><div class="switch-thumb"></div></div></div><span class="variant-label">off · enabled</span></div>
+                <div class="variant-item"><div class="switch switch-xsm on" data-toggle><div class="switch-track" style="position:relative"><div class="switch-thumb"></div></div></div><span class="variant-label">on · enabled</span></div>
+                <div class="variant-item"><div class="switch switch-xsm disabled"><div class="switch-track" style="position:relative"><div class="switch-thumb"></div></div></div><span class="variant-label">off · disabled</span></div>
+                <div class="variant-item"><div class="switch switch-xsm on disabled"><div class="switch-track" style="position:relative"><div class="switch-thumb"></div></div></div><span class="variant-label">on · disabled</span></div>
+              </div>
+            </div>
+            <!-- SM -->
+            <div>
+              <div style="font-size:10px;color:var(--text-muted);margin-bottom:var(--sp-2)">Size = sm</div>
+              <div style="display:flex;flex-direction:column;gap:var(--sp-2)">
+                <div class="variant-item"><div class="switch switch-sm" data-toggle><div class="switch-track" style="position:relative"><div class="switch-thumb"></div></div></div><span class="variant-label">off</span></div>
+                <div class="variant-item"><div class="switch switch-sm on" data-toggle><div class="switch-track" style="position:relative"><div class="switch-thumb"></div></div></div><span class="variant-label">on</span></div>
+                <div class="variant-item"><div class="switch switch-sm disabled"><div class="switch-track" style="position:relative"><div class="switch-thumb"></div></div></div><span class="variant-label">off · disabled</span></div>
+                <div class="variant-item"><div class="switch switch-sm on disabled"><div class="switch-track" style="position:relative"><div class="switch-thumb"></div></div></div><span class="variant-label">on · disabled</span></div>
+              </div>
+            </div>
+            <!-- MD -->
+            <div>
+              <div style="font-size:10px;color:var(--text-muted);margin-bottom:var(--sp-2)">Size = md</div>
+              <div style="display:flex;flex-direction:column;gap:var(--sp-2)">
+                <div class="variant-item"><div class="switch switch-md" data-toggle><div class="switch-track" style="position:relative"><div class="switch-thumb"></div></div></div><span class="variant-label">off</span></div>
+                <div class="variant-item"><div class="switch switch-md on" data-toggle><div class="switch-track" style="position:relative"><div class="switch-thumb"></div></div></div><span class="variant-label">on</span></div>
+                <div class="variant-item"><div class="switch switch-md disabled"><div class="switch-track" style="position:relative"><div class="switch-thumb"></div></div></div><span class="variant-label">off · disabled</span></div>
+                <div class="variant-item"><div class="switch switch-md on disabled"><div class="switch-track" style="position:relative"><div class="switch-thumb"></div></div></div><span class="variant-label">on · disabled</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sharp -->
+        <div class="variant-group">
+          <div class="variant-group-label">Style = Sharp (square corners)</div>
+          <div style="display:flex;gap:var(--sp-4)">
+            <div class="variant-item"><div class="switch switch-sm switch-sharp" data-toggle><div class="switch-track" style="position:relative"><div class="switch-thumb"></div></div></div><span class="variant-label">off</span></div>
+            <div class="variant-item"><div class="switch switch-sm switch-sharp on" data-toggle><div class="switch-track" style="position:relative"><div class="switch-thumb"></div></div></div><span class="variant-label">on</span></div>
+            <div class="variant-item"><div class="switch switch-md switch-sharp" data-toggle><div class="switch-track" style="position:relative"><div class="switch-thumb"></div></div></div><span class="variant-label">off md</span></div>
+            <div class="variant-item"><div class="switch switch-md switch-sharp on" data-toggle><div class="switch-track" style="position:relative"><div class="switch-thumb"></div></div></div><span class="variant-label">on md</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="spec-grid">
+        <div class="spec-card">
+          <div class="spec-card-title">Sizes</div>
+          <div class="spec-row"><span class="spec-key">xsm track</span><span class="spec-val">28×12px</span></div>
+          <div class="spec-row"><span class="spec-key">sm track</span><span class="spec-val">32×16px</span></div>
+          <div class="spec-row"><span class="spec-key">md track</span><span class="spec-val">40×20px</span></div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-card-title">Colors</div>
+          <div class="spec-row"><span class="spec-key">Off bg</span><span class="spec-val">#424345</span></div>
+          <div class="spec-row"><span class="spec-key">On bg</span><span class="spec-val">#7CD2F3</span></div>
+          <div class="spec-row"><span class="spec-key">Thumb</span><span class="spec-val">#FFFFFF</span></div>
+          <div class="spec-row"><span class="spec-key">Disabled</span><span class="spec-val">#232426</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         AVATAR
+    ══════════════════════════════════════ -->
+    <section class="component-section" id="avatar">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Avatar</h2>
+          <p class="component-section-subtitle">Single, group, and size variants · Node: 75:11613</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">9 variants</span></div>
+      </div>
+      <div class="component-canvas">
+        <!-- Single -->
+        <div class="variant-group" style="margin-bottom:var(--sp-5)">
+          <div class="variant-group-label">Single Avatar</div>
+          <div class="variant-row">
+            <div class="variant-item">
+              <div class="avatar avatar-lg" style="background:linear-gradient(135deg,#2a5a7a,#7CD2F3)">JD</div>
+              <span class="variant-label">Default</span>
+            </div>
+            <div class="variant-item">
+              <div class="avatar avatar-lg" style="background:linear-gradient(135deg,#1a4a6a,#5481C3);position:relative">
+                <span>MK</span>
+                <div class="avatar-status"></div>
+              </div>
+              <span class="variant-label">Online State</span>
+            </div>
+            <div class="variant-item">
+              <div class="avatar avatar-lg" style="background:var(--bg-elevated)">
+                <i class="ph ph-user"></i>
+              </div>
+              <span class="variant-label">With Icon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Group -->
+        <div class="variant-group" style="margin-bottom:var(--sp-5)">
+          <div class="variant-group-label">Avatar Group</div>
+          <div class="variant-row">
+            <div class="variant-item">
+              <div class="avatar-group">
+                <div class="avatar avatar-md" style="background:linear-gradient(135deg,#2a5a7a,#7CD2F3)">A</div>
+                <div class="avatar avatar-md" style="background:linear-gradient(135deg,#4a3a8a,#8A38F5)">B</div>
+                <div class="avatar avatar-md" style="background:linear-gradient(135deg,#1a4a3a,#50B29F)">C</div>
+              </div>
+              <span class="variant-label">Default (3)</span>
+            </div>
+            <div class="variant-item">
+              <div class="avatar-group">
+                <div class="avatar avatar-md" style="background:linear-gradient(135deg,#2a5a7a,#7CD2F3)">A</div>
+                <div class="avatar avatar-md" style="background:linear-gradient(135deg,#4a3a8a,#8A38F5)">B</div>
+                <div class="avatar avatar-md" style="background:linear-gradient(135deg,#1a4a3a,#50B29F)">C</div>
+                <div class="avatar avatar-md avatar-count">+5</div>
+              </div>
+              <span class="variant-label">With Count</span>
+            </div>
+            <div class="variant-item">
+              <div class="avatar-group">
+                <div class="avatar avatar-md" style="background:linear-gradient(135deg,#2a5a7a,#7CD2F3)">A</div>
+                <div class="avatar avatar-md" style="background:linear-gradient(135deg,#4a3a8a,#8A38F5)">B</div>
+                <div class="avatar avatar-md" style="background:var(--bg-elevated)">
+                  <i class="ph ph-plus"></i>
+                </div>
+              </div>
+              <span class="variant-label">With Icon</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sizes -->
+        <div class="variant-group">
+          <div class="variant-group-label">Sizes</div>
+          <div class="variant-row" style="align-items:flex-end">
+            <div class="variant-item">
+              <div class="avatar avatar-sm" style="background:linear-gradient(135deg,#2a5a7a,#7CD2F3)">A</div>
+              <span class="variant-label">sm · 24px</span>
+            </div>
+            <div class="variant-item">
+              <div class="avatar avatar-md" style="background:linear-gradient(135deg,#2a5a7a,#7CD2F3)">AB</div>
+              <span class="variant-label">md · 32px</span>
+            </div>
+            <div class="variant-item">
+              <div class="avatar avatar-lg" style="background:linear-gradient(135deg,#2a5a7a,#7CD2F3)">AB</div>
+              <span class="variant-label">lg · 44px</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════
+         INPUT
+    ══════════════════════════════════════ -->
+    <section class="component-section" id="input">
+      <div class="component-section-header">
+        <div>
+          <h2 class="component-section-title">Input</h2>
+          <p class="component-section-subtitle">12 input type variants with extensive property configuration · Node: 37:21815</p>
+        </div>
+        <div class="component-section-meta"><span class="meta-chip">12 variants</span></div>
+      </div>
+      <div class="component-canvas">
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:var(--sp-5)">
+
+          <!-- Default -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div class="input-wrapper" style="width:100%">
+              <div class="input-label">Label <span class="input-required">*</span></div>
+              <div class="input-field">
+                <i class="ph ph-magnifying-glass"></i>
+                <input type="text" placeholder="Placeholder text…"/>
+              </div>
+              <span class="input-hint">Hint / description text</span>
+            </div>
+            <span class="variant-label">Type=default</span>
+          </div>
+
+          <!-- Color Picker -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div class="input-wrapper" style="width:100%">
+              <div class="input-label">Color</div>
+              <div class="input-field">
+                <div class="input-color-preview" style="background:#7CD2F3"></div>
+                <input type="text" value="#7CD2F3"/>
+              </div>
+            </div>
+            <span class="variant-label">Type=colorPicker</span>
+          </div>
+
+          <!-- Phone Number -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div class="input-wrapper" style="width:100%">
+              <div class="input-label">Phone Number</div>
+              <div class="input-field">
+                <span class="input-flag">🇮🇩</span>
+                <span style="font-size:var(--text-xs);color:var(--text-secondary);margin-right:4px">+62</span>
+                <div style="width:1px;height:16px;background:var(--border-default)"></div>
+                <input type="tel" placeholder="8xx xxxx xxxx"/>
+              </div>
+            </div>
+            <span class="variant-label">Type=phone-number</span>
+          </div>
+
+          <!-- Unit -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div class="input-wrapper" style="width:100%">
+              <div class="input-label">Amount</div>
+              <div class="input-field">
+                <input type="number" placeholder="0.00"/>
+                <span class="input-unit">USD</span>
+              </div>
+            </div>
+            <span class="variant-label">Type=unit</span>
+          </div>
+
+          <!-- Calendar -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div class="input-wrapper" style="width:100%">
+              <div class="input-label">Date</div>
+              <div class="input-field">
+                <input type="text" placeholder="DD/MM/YYYY"/>
+                <i class="ph ph-calendar"></i>
+              </div>
+            </div>
+            <span class="variant-label">Type=calendar</span>
+          </div>
+
+          <!-- Multiple Tag -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div class="input-wrapper" style="width:100%">
+              <div class="input-label">Tags</div>
+              <div class="input-field" style="flex-wrap:wrap;gap:4px;min-height:44px">
+                <span class="input-tag">React <i class="ph ph-x"></i></span>
+                <span class="input-tag">TypeScript <i class="ph ph-x"></i></span>
+                <input type="text" placeholder="Add tag…" style="min-width:80px"/>
+              </div>
+            </div>
+            <span class="variant-label">Type=multiple-tag</span>
+          </div>
+
+          <!-- Filled -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div class="input-wrapper" style="width:100%">
+              <div class="input-label">Filled</div>
+              <div class="input-field filled">
+                <input type="text" value="Filled input value"/>
+              </div>
+            </div>
+            <span class="variant-label">Type=filled</span>
+          </div>
+
+          <!-- Destructive -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div class="input-wrapper" style="width:100%">
+              <div class="input-label">Email</div>
+              <div class="input-field destructive">
+                <input type="email" value="invalid@"/>
+                <i class="ph ph-warning-circle"></i>
+              </div>
+              <span class="input-hint error">Invalid email address</span>
+            </div>
+            <span class="variant-label">Type=destructive</span>
+          </div>
+
+          <!-- Focus -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div class="input-wrapper" style="width:100%">
+              <div class="input-label">Search</div>
+              <div class="input-field focus">
+                <i class="ph ph-magnifying-glass"></i>
+                <input type="text" value="Query text|" style="caret-color:var(--accent)"/>
+              </div>
+            </div>
+            <span class="variant-label">Type=focus</span>
+          </div>
+
+          <!-- Disabled -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div class="input-wrapper" style="width:100%">
+              <div class="input-label" style="color:var(--text-disabled)">Disabled Field</div>
+              <div class="input-field disabled">
+                <input type="text" placeholder="Cannot edit" disabled/>
+              </div>
+            </div>
+            <span class="variant-label">Type=disabled</span>
+          </div>
+
+          <!-- Background -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div class="input-wrapper" style="width:100%">
+              <div class="input-label">Background Variant</div>
+              <div class="input-field background">
+                <input type="text" placeholder="Tertiary bg input…"/>
+              </div>
+            </div>
+            <span class="variant-label">Type=background</span>
+          </div>
+
+          <!-- Textarea -->
+          <div class="variant-item" style="align-items:flex-start;width:100%">
+            <div class="input-wrapper" style="width:100%">
+              <div class="input-label">Description</div>
+              <div class="input-field" style="align-items:flex-start;padding-top:10px">
+                <textarea placeholder="Enter a longer description here…"></textarea>
+              </div>
+            </div>
+            <span class="variant-label">Type=text-area</span>
+          </div>
+
+        </div>
+      </div>
+      <div class="spec-grid">
+        <div class="spec-card">
+          <div class="spec-card-title">Colors</div>
+          <div class="spec-row"><span class="spec-key">Background</span><span class="spec-val">#171A1F</span></div>
+          <div class="spec-row"><span class="spec-key">Border</span><span class="spec-val">#232426</span></div>
+          <div class="spec-row"><span class="spec-key">Focus border</span><span class="spec-val">#7CD2F3</span></div>
+          <div class="spec-row"><span class="spec-key">Error border</span><span class="spec-val">#D12727</span></div>
+          <div class="spec-row"><span class="spec-key">Placeholder</span><span class="spec-val">#747578</span></div>
+          <div class="spec-row"><span class="spec-key">Text</span><span class="spec-val">#FFFFFF</span></div>
+          <div class="spec-row"><span class="spec-key">Disabled bg</span><span class="spec-val">rgba(255,255,255,0.04)</span></div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-card-title">Dimensions</div>
+          <div class="spec-row"><span class="spec-key">Min height</span><span class="spec-val">40px</span></div>
+          <div class="spec-row"><span class="spec-key">Padding</span><span class="spec-val">10px 12px</span></div>
+          <div class="spec-row"><span class="spec-key">Border radius</span><span class="spec-val">8px</span></div>
+          <div class="spec-row"><span class="spec-key">Border width</span><span class="spec-val">1px</span></div>
+          <div class="spec-row"><span class="spec-key">Icon size</span><span class="spec-val">14×14px</span></div>
+          <div class="spec-row"><span class="spec-key">Textarea min-h</span><span class="spec-val">80px</span></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+</div>
+<script src="js/catalog.js"></script>
+</body>
+</html>

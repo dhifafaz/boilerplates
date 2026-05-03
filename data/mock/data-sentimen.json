@@ -1,0 +1,17 @@
+{
+  "metadata": {
+    "title": "Data Statistik Sentimen Layanan Publik",
+    "tahun": 2024,
+    "total_responden": 24500
+  },
+  "ringkasan": {
+    "positif": { "jumlah": 11025, "persentase": 45.0 },
+    "netral": { "jumlah": 7350, "persentase": 30.0 },
+    "negatif": { "jumlah": 6125, "persentase": 25.0 }
+  },
+  "per_layanan": [
+    { "layanan": "Administrasi Kependudukan", "positif": 48.2, "netral": 29.1, "negatif": 22.7 },
+    { "layanan": "Kesehatan", "positif": 51.4, "netral": 27.3, "negatif": 21.3 },
+    { "layanan": "Infrastruktur", "positif": 38.1, "netral": 31.2, "negatif": 30.7 }
+  ]
+}

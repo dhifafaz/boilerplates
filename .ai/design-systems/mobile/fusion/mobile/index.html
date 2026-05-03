@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fusion Mobile Design System</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { corePlugins: { preflight: false } };</script>
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/bold/style.css" />
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="atoms.css" />
+</head>
+<body>
+<div class="catalog-page">
+
+  <!-- Hero -->
+  <div style="text-align:center;padding:var(--space-12) var(--space-6);background:linear-gradient(155deg,var(--color-primary-700),var(--color-primary-400));border-radius:var(--radius-3xl);margin-bottom:var(--space-8);color:var(--font-on-accent);">
+    <div style="font-size:2.5rem;margin-bottom:var(--space-4);"><i class="ph ph-device-mobile"></i></div>
+    <h1 style="font-family:var(--font-heading);font-size:var(--fs-4xl);font-weight:var(--fw-bold);margin-bottom:var(--space-2);">Fusion Design System</h1>
+    <p style="font-size:var(--fs-lg);opacity:0.85;margin-bottom:var(--space-1);">Mobile Component Catalog</p>
+    <p style="font-size:var(--fs-sm);opacity:0.65;">Tailwind CSS · Phosphor Icons · CSS Variables · <code>tokens-mobile.json</code></p>
+  </div>
+
+  <!-- Layer cards -->
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:var(--space-5);">
+
+    <a href="atoms.html" style="text-decoration:none;">
+      <div style="background:var(--bg-primary);border:1px solid var(--border-primary);border-radius:var(--radius-3xl);padding:var(--space-6);transition:all 0.2s ease;box-shadow:var(--shadow-sm);"
+           onmouseenter="this.style.boxShadow='var(--shadow-md)';this.style.transform='translateY(-2px)'"
+           onmouseleave="this.style.boxShadow='var(--shadow-sm)';this.style.transform=''">
+        <div style="width:52px;height:52px;border-radius:var(--radius-2xl);background:var(--color-primary-50);display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:var(--color-primary-500);margin-bottom:var(--space-4);"><i class="ph ph-atom"></i></div>
+        <h3 style="font-family:var(--font-heading);font-size:var(--fs-xl);font-weight:var(--fw-semibold);color:var(--font-primary);margin-bottom:var(--space-2);">Atoms</h3>
+        <p style="font-size:var(--fs-sm);color:var(--font-secondary);line-height:var(--lh-normal);">Button, Avatar, Badge, Input, Checkbox, Radio, Switch, Progress, Slider, Skeleton, Tooltip, Typography, Colors</p>
+        <div style="margin-top:var(--space-4);font-size:var(--fs-xs);font-weight:var(--fw-semibold);color:var(--color-primary-500);">14 components →</div>
+      </div>
+    </a>
+
+    <a href="molecules.html" style="text-decoration:none;">
+      <div style="background:var(--bg-primary);border:1px solid var(--border-primary);border-radius:var(--radius-3xl);padding:var(--space-6);transition:all 0.2s ease;box-shadow:var(--shadow-sm);"
+           onmouseenter="this.style.boxShadow='var(--shadow-md)';this.style.transform='translateY(-2px)'"
+           onmouseleave="this.style.boxShadow='var(--shadow-sm)';this.style.transform=''">
+        <div style="width:52px;height:52px;border-radius:var(--radius-2xl);background:var(--color-secondary-50);display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:var(--color-secondary-500);margin-bottom:var(--space-4);"><i class="ph ph-circles-three-plus"></i></div>
+        <h3 style="font-family:var(--font-heading);font-size:var(--fs-xl);font-weight:var(--fw-semibold);color:var(--font-primary);margin-bottom:var(--space-2);">Molecules</h3>
+        <p style="font-size:var(--fs-sm);color:var(--font-secondary);line-height:var(--lh-normal);">Radio Group, Button Group, Accordion, Alert, Breadcrumb, Pagination, OTP, Popover, Stepper, Upload</p>
+        <div style="margin-top:var(--space-4);font-size:var(--fs-xs);font-weight:var(--fw-semibold);color:var(--color-secondary-500);">10 components →</div>
+      </div>
+    </a>
+
+    <a href="organisms.html" style="text-decoration:none;">
+      <div style="background:var(--bg-primary);border:1px solid var(--border-primary);border-radius:var(--radius-3xl);padding:var(--space-6);transition:all 0.2s ease;box-shadow:var(--shadow-sm);"
+           onmouseenter="this.style.boxShadow='var(--shadow-md)';this.style.transform='translateY(-2px)'"
+           onmouseleave="this.style.boxShadow='var(--shadow-sm)';this.style.transform=''">
+        <div style="width:52px;height:52px;border-radius:var(--radius-2xl);background:var(--color-tertiary-50);display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:var(--color-tertiary-500);margin-bottom:var(--space-4);"><i class="ph ph-tree-structure"></i></div>
+        <h3 style="font-family:var(--font-heading);font-size:var(--fs-xl);font-weight:var(--fw-semibold);color:var(--font-primary);margin-bottom:var(--space-2);">Organisms</h3>
+        <p style="font-size:var(--fs-sm);color:var(--font-secondary);line-height:var(--lh-normal);">Top Bar, Bottom Nav, Card, Dropdown, Dialog, Toast, Calendar, Carousel, Empty State, Drawer, Filter, Data Table</p>
+        <div style="margin-top:var(--space-4);font-size:var(--fs-xs);font-weight:var(--fw-semibold);color:var(--color-tertiary-500);">17 components →</div>
+      </div>
+    </a>
+
+    <a href="templates.html" style="text-decoration:none;">
+      <div style="background:var(--bg-primary);border:1px solid var(--border-primary);border-radius:var(--radius-3xl);padding:var(--space-6);transition:all 0.2s ease;box-shadow:var(--shadow-sm);"
+           onmouseenter="this.style.boxShadow='var(--shadow-md)';this.style.transform='translateY(-2px)'"
+           onmouseleave="this.style.boxShadow='var(--shadow-sm)';this.style.transform=''">
+        <div style="width:52px;height:52px;border-radius:var(--radius-2xl);background:var(--color-quinary-50);display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:var(--color-quinary-500);margin-bottom:var(--space-4);"><i class="ph ph-layout"></i></div>
+        <h3 style="font-family:var(--font-heading);font-size:var(--fs-xl);font-weight:var(--fw-semibold);color:var(--font-primary);margin-bottom:var(--space-2);">Templates</h3>
+        <p style="font-size:var(--fs-sm);color:var(--font-secondary);line-height:var(--lh-normal);">Auth Layout, Home Layout, Product Detail Layout, Product Listing, Profile Layout — full 375px phone frames</p>
+        <div style="margin-top:var(--space-4);font-size:var(--fs-xs);font-weight:var(--fw-semibold);color:var(--color-quinary-500);">5 templates →</div>
+      </div>
+    </a>
+
+    <a href="pages.html" style="text-decoration:none;">
+      <div style="background:var(--bg-primary);border:1px solid var(--border-primary);border-radius:var(--radius-3xl);padding:var(--space-6);transition:all 0.2s ease;box-shadow:var(--shadow-sm);"
+           onmouseenter="this.style.boxShadow='var(--shadow-md)';this.style.transform='translateY(-2px)'"
+           onmouseleave="this.style.boxShadow='var(--shadow-sm)';this.style.transform=''">
+        <div style="width:52px;height:52px;border-radius:var(--radius-2xl);background:var(--color-quaternary-50);display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:var(--color-quaternary-500);margin-bottom:var(--space-4);"><i class="ph ph-device-mobile"></i></div>
+        <h3 style="font-family:var(--font-heading);font-size:var(--fs-xl);font-weight:var(--fw-semibold);color:var(--font-primary);margin-bottom:var(--space-2);">Pages</h3>
+        <p style="font-size:var(--fs-sm);color:var(--font-secondary);line-height:var(--lh-normal);">Login, Home Feed, Search, Cart, Order Success — complete pixel-ready screens in notched phone shells</p>
+        <div style="margin-top:var(--space-4);font-size:var(--fs-xs);font-weight:var(--fw-semibold);color:var(--color-quaternary-500);">5 screens →</div>
+      </div>
+    </a>
+
+  </div>
+
+  <!-- Token reference -->
+  <div style="margin-top:var(--space-10);padding:var(--space-6);background:var(--bg-primary);border-radius:var(--radius-3xl);border:1px solid var(--border-primary);">
+    <h2 style="font-family:var(--font-heading);font-size:var(--fs-xl);font-weight:var(--fw-semibold);color:var(--font-primary);margin-bottom:var(--space-4);">Token Reference</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:var(--space-4);">
+      <div>
+        <p style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:.06em;color:var(--font-placeholder);margin-bottom:var(--space-2);">Colors</p>
+        <p style="font-size:var(--fs-xs);color:var(--font-secondary);line-height:1.8;">5 palettes × 10 shades<br/>4 state colors<br/>Semantic mappings</p>
+      </div>
+      <div>
+        <p style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:.06em;color:var(--font-placeholder);margin-bottom:var(--space-2);">Spacing</p>
+        <p style="font-size:var(--fs-xs);color:var(--font-secondary);line-height:1.8;">4px → 64px scale<br/>14 steps<br/>--space-1 → --space-16</p>
+      </div>
+      <div>
+        <p style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:.06em;color:var(--font-placeholder);margin-bottom:var(--space-2);">Typography</p>
+        <p style="font-size:var(--fs-xs);color:var(--font-secondary);line-height:1.8;">Outfit (headings)<br/>Inter (body)<br/>Display → Label Small</p>
+      </div>
+      <div>
+        <p style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:.06em;color:var(--font-placeholder);margin-bottom:var(--space-2);">Radius</p>
+        <p style="font-size:var(--fs-xs);color:var(--font-secondary);line-height:1.8;">sm(4) md(6) lg(8)<br/>xl(10) 2xl(12) 3xl(16)<br/>full(360)</p>
+      </div>
+      <div>
+        <p style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:.06em;color:var(--font-placeholder);margin-bottom:var(--space-2);">Shadows</p>
+        <p style="font-size:var(--fs-xs);color:var(--font-secondary);line-height:1.8;">sm · base · md · lg<br/>modal<br/>All rgba, no hex</p>
+      </div>
+      <div>
+        <p style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);text-transform:uppercase;letter-spacing:.06em;color:var(--font-placeholder);margin-bottom:var(--space-2);">Mobile</p>
+        <p style="font-size:var(--fs-xs);color:var(--font-secondary);line-height:1.8;">375px viewport<br/>44px touch targets<br/>56px top · 64px bottom nav</p>
+      </div>
+    </div>
+  </div>
+
+</div>
+</body>
+</html>

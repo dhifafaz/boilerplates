@@ -1,0 +1,130 @@
+/* ============================================================
+   TACTICAL DESIGN SYSTEM — Design Tokens
+   Source: Figma file gqjfZI5Z288xSQCNTU2XCz
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700&display=swap');
+
+:root {
+  /* ── Background ── */
+  --bg-base:       #06080C;
+  --bg-secondary:  #171A1F;
+  --bg-tertiary:   #1A1B1F;
+  --bg-elevated:   #232426;
+  --bg-hover:      #2C2E31;
+  --bg-active:     #424345;
+
+  /* ── Brand Accent ── */
+  --accent:        #7CD2F3;
+  --accent-hover:  #B5E5F8;
+  --accent-muted:  rgba(124, 210, 243, 0.12);
+
+  /* ── Destructive ── */
+  --destructive:        #C84747;
+  --destructive-hover:  #E8AFAF;
+  --destructive-bg:     #3D1111;
+  --destructive-border: #C84747;
+
+  /* ── Semantic — Success ── */
+  --success:        #50B29F;
+  --success-bg:     #13443B;
+  --success-text:   #C3E4DE;
+  --success-dark:   #167C30;
+
+  /* ── Semantic — Warning ── */
+  --warning:        #FFC444;
+  --warning-bg:     #6B4D0D;
+  --warning-text:   #FFE1A3;
+
+  /* ── Semantic — Error ── */
+  --error:          #C84747;
+  --error-bg:       #3D1111;
+  --error-text:     #E8AFAF;
+  --error-light:    #D12727;
+
+  /* ── Semantic — Info ── */
+  --info:           #5481C3;
+  --info-bg:        #132128;
+  --info-text:      #C4D4EA;
+
+  /* ── Text ── */
+  --text-primary:   #FFFFFF;
+  --text-secondary: #747578;
+  --text-muted:     #5B5D63;
+  --text-disabled:  #424345;
+  --text-accent:    #7CD2F3;
+  --text-placeholder: #747578;
+
+  /* ── Border ── */
+  --border-default: #232426;
+  --border-subtle:  #1A1B1F;
+  --border-active:  #7CD2F3;
+  --border-focus:   #7CD2F3;
+  --border-error:   #D12727;
+
+  /* ── Typography ── */
+  --font-heading: 'Montserrat', sans-serif;
+  --font-body:    'Inter', sans-serif;
+
+  --text-xs:    12px;
+  --text-sm:    14px;
+  --text-base:  16px;
+  --text-lg:    18px;
+  --text-xl:    20px;
+  --text-2xl:   24px;
+  --text-3xl:   32px;
+
+  --lh-tight:   16px;
+  --lh-snug:    20px;
+  --lh-normal:  1.4;
+  --lh-relaxed: 1.5;
+
+  --fw-regular:  400;
+  --fw-medium:   500;
+  --fw-semibold: 600;
+  --fw-bold:     700;
+
+  /* ── Spacing ── */
+  --sp-1:  4px;
+  --sp-2:  8px;
+  --sp-3:  12px;
+  --sp-4:  16px;
+  --sp-5:  20px;
+  --sp-6:  24px;
+  --sp-8:  32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+
+  /* ── Border Radius ── */
+  --radius-xs:   2px;
+  --radius-sm:   4px;
+  --radius-md:   6px;
+  --radius-lg:   8px;
+  --radius-xl:   12px;
+  --radius-2xl:  16px;
+  --radius-full: 9999px;
+
+  /* ── Shadows ── */
+  --shadow-sm:  0px 2px 8px 0px rgba(51, 51, 51, 0.10);
+  --shadow-md:  4px 4px 16px 0px rgba(10, 24, 51, 0.08);
+  --shadow-lg:  0px 8px 32px 0px rgba(0, 0, 0, 0.40);
+  --shadow-xl:  0px 16px 48px 0px rgba(0, 0, 0, 0.60);
+
+  /* ── Transitions ── */
+  --duration-fast:   100ms;
+  --duration-base:   200ms;
+  --duration-slow:   300ms;
+  --ease-default:    ease;
+  --ease-in:         ease-in;
+  --ease-out:        ease-out;
+  --ease-in-out:     ease-in-out;
+
+  /* ── Z-index ── */
+  --z-dropdown:  100;
+  --z-sticky:    200;
+  --z-overlay:   300;
+  --z-modal:     400;
+  --z-toast:     500;
+  --z-tooltip:   600;
+}

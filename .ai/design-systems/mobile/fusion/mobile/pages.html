@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pages — Fusion Mobile Design System</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { corePlugins: { preflight: false } };</script>
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/bold/style.css" />
+  <link rel="stylesheet" href="tokens.css" />
+  <link rel="stylesheet" href="atoms.css" />
+  <link rel="stylesheet" href="molecules.css" />
+  <link rel="stylesheet" href="organisms.css" />
+  <link rel="stylesheet" href="templates.css" />
+  <link rel="stylesheet" href="pages.css" />
+</head>
+<body>
+<div class="catalog-page">
+
+  <header class="catalog-header">
+    <h1>Fusion Mobile — Pages</h1>
+    <p>Complete, pixel-ready screens assembled from all layers. All in 375px phone shells.</p>
+  </header>
+
+  <nav class="catalog-nav">
+    <a href="index.html"><i class="ph ph-house"></i> Index</a>
+    <a href="atoms.html"><i class="ph ph-atom"></i> Atoms</a>
+    <a href="molecules.html"><i class="ph ph-circles-three-plus"></i> Molecules</a>
+    <a href="organisms.html"><i class="ph ph-tree-structure"></i> Organisms</a>
+    <a href="templates.html"><i class="ph ph-layout"></i> Templates</a>
+    <a href="pages.html" class="active"><i class="ph ph-device-mobile"></i> Pages</a>
+  </nav>
+
+  <div class="pages-grid">
+
+    <!-- ══════════════════════ PAGE 1 — LOGIN ══════════════════════ -->
+    <div class="page-preview">
+      <div class="phone-mockup">
+        <div class="phone-notch"></div>
+        <div class="phone-content">
+          <div class="auth-layout">
+            <div class="auth-hero" style="padding-top:calc(var(--space-10) + 28px);">
+              <div class="auth-hero-logo"><i class="ph ph-lightning-slash"></i> Fusion</div>
+              <div class="auth-hero-title">Hello again 👋</div>
+              <div class="auth-hero-sub">Sign in to your account</div>
+            </div>
+            <div class="auth-body">
+              <div class="auth-tab-bar">
+                <div class="auth-tab active">Sign In</div>
+                <div class="auth-tab">Sign Up</div>
+              </div>
+              <div class="auth-form">
+                <div class="input-wrapper">
+                  <span class="input-label">Email Address</span>
+                  <div class="input-field-wrap">
+                    <span class="input-prefix"><i class="ph ph-envelope"></i></span>
+                    <input class="input-field" type="email" placeholder="john@example.com" />
+                  </div>
+                </div>
+                <div class="input-wrapper">
+                  <span class="input-label">Password</span>
+                  <div class="input-field-wrap">
+                    <span class="input-prefix"><i class="ph ph-lock"></i></span>
+                    <input class="input-field" type="password" placeholder="••••••••" />
+                    <span class="input-suffix" style="cursor:pointer;"><i class="ph ph-eye"></i></span>
+                  </div>
+                </div>
+                <div style="display:flex;align-items:center;justify-content:space-between;">
+                  <label class="checkbox-wrap">
+                    <input class="checkbox-input" type="checkbox" />
+                    <span class="checkbox-label">Remember me</span>
+                  </label>
+                  <a href="#" style="font-size:var(--fs-sm);color:var(--color-primary-500);font-weight:var(--fw-semibold);text-decoration:none;">Forgot?</a>
+                </div>
+                <button class="btn btn-primary btn-md btn-full"><i class="ph ph-sign-in"></i> Sign In</button>
+                <div class="auth-divider">or</div>
+                <button class="social-btn">
+                  <svg width="18" height="18" viewBox="0 0 24 24"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/><path fill="#FBBC05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/></svg>
+                  Continue with Google
+                </button>
+              </div>
+              <div class="auth-footer">No account? <a href="#">Create one →</a></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="page-preview-label">Login</div>
+    </div>
+
+    <!-- ══════════════════════ PAGE 2 — HOME ══════════════════════ -->
+    <div class="page-preview">
+      <div class="phone-mockup">
+        <div class="phone-notch"></div>
+        <div class="phone-content">
+          <div class="app-shell">
+            <div class="top-bar" style="position:relative;padding-top:calc(var(--space-3) + 28px);">
+              <div class="top-bar-brand"><i class="ph ph-lightning-slash" style="font-size:1.4rem;"></i> Fusion</div>
+              <div class="top-bar-right">
+                <button class="btn btn-ghost btn-icon btn-sm"><i class="ph ph-magnifying-glass"></i></button>
+                <div style="position:relative;">
+                  <button class="btn btn-ghost btn-icon btn-sm"><i class="ph ph-bell"></i></button>
+                  <span style="position:absolute;top:4px;right:4px;width:8px;height:8px;border-radius:var(--radius-full);background:var(--color-error-500);border:2px solid var(--bg-primary);"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="app-screen">
+              <!-- Greeting -->
+              <div style="padding:var(--space-4) var(--space-4) var(--space-2);">
+                <p style="font-size:var(--fs-sm);color:var(--font-secondary);">Good morning 🌤</p>
+                <h2 style="font-family:var(--font-heading);font-size:var(--fs-xl);font-weight:var(--fw-bold);color:var(--font-primary);">John Smith</h2>
+              </div>
+
+              <!-- Search -->
+              <div style="padding:0 var(--space-4) var(--space-3);">
+                <div class="search-input-bar">
+                  <i class="ph ph-magnifying-glass" style="color:var(--font-placeholder);"></i>
+                  <input type="search" placeholder="Search products..." />
+                  <i class="ph ph-sliders" style="color:var(--color-primary-500);"></i>
+                </div>
+              </div>
+
+              <!-- Banner -->
+              <div class="hero-banner" style="margin:0 var(--space-4) var(--space-4);">
+                <div class="hero-badge"><i class="ph ph-lightning"></i> Flash Sale</div>
+                <div class="hero-title">Up to 50% off!</div>
+                <div class="hero-cta">Shop Now <i class="ph ph-arrow-right"></i></div>
+              </div>
+
+              <!-- Categories -->
+              <div class="home-section" style="padding-bottom:0;">
+                <div class="home-section-header">
+                  <span class="home-section-title">Categories</span>
+                  <a href="#" class="home-section-link">See all</a>
+                </div>
+              </div>
+              <div class="category-scroll" style="margin-bottom:var(--space-2);">
+                <div class="category-chip"><div class="category-icon" style="background:var(--color-primary-50);color:var(--color-primary-500);"><i class="ph ph-device-mobile"></i></div><span class="category-label">Phones</span></div>
+                <div class="category-chip"><div class="category-icon" style="background:var(--color-secondary-50);color:var(--color-secondary-500);"><i class="ph ph-laptop"></i></div><span class="category-label">Laptops</span></div>
+                <div class="category-chip"><div class="category-icon" style="background:var(--color-tertiary-50);color:var(--color-tertiary-500);"><i class="ph ph-sneaker"></i></div><span class="category-label">Fashion</span></div>
+                <div class="category-chip"><div class="category-icon" style="background:var(--color-quinary-50);color:var(--color-quinary-500);"><i class="ph ph-house-line"></i></div><span class="category-label">Home</span></div>
+              </div>
+
+              <!-- Featured -->
+              <div class="home-section" style="padding-bottom:0;">
+                <div class="home-section-header">
+                  <span class="home-section-title">Featured</span>
+                  <a href="#" class="home-section-link">See all</a>
+                </div>
+              </div>
+              <div class="product-scroll" style="padding-bottom:var(--space-2);">
+                <div class="card" style="width:148px;flex-shrink:0;">
+                  <div class="card-image" style="font-size:2.5rem;height:110px;"><i class="ph ph-headphones"></i></div>
+                  <div class="card-body" style="padding:var(--space-3);">
+                    <span class="badge badge-success" style="margin-bottom:var(--space-1);font-size:9px;">In Stock</span>
+                    <div class="card-title" style="font-size:var(--fs-sm);">Noise XB500</div>
+                    <div class="card-price" style="margin-top:var(--space-1);"><span class="card-price-current" style="font-size:var(--fs-base);">$79</span><span class="card-price-original" style="font-size:var(--fs-xs);">$99</span></div>
+                  </div>
+                </div>
+                <div class="card" style="width:148px;flex-shrink:0;">
+                  <div class="card-image" style="font-size:2.5rem;height:110px;background:var(--color-secondary-50);"><i class="ph ph-watch" style="color:var(--color-secondary-500);"></i></div>
+                  <div class="card-body" style="padding:var(--space-3);">
+                    <span class="badge badge-error" style="margin-bottom:var(--space-1);font-size:9px;">Low Stock</span>
+                    <div class="card-title" style="font-size:var(--fs-sm);">Smart Watch X1</div>
+                    <div class="card-price" style="margin-top:var(--space-1);"><span class="card-price-current" style="font-size:var(--fs-base);">$299</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bottom-nav" style="position:relative;height:var(--bottom-nav-h);">
+              <a class="nav-item active"><i class="ph-bold ph-house"></i><span>Home</span></a>
+              <a class="nav-item"><i class="ph ph-magnifying-glass"></i><span>Search</span></a>
+              <a class="nav-item"><i class="ph ph-shopping-cart"></i><span class="nav-badge">2</span><span>Cart</span></a>
+              <a class="nav-item"><i class="ph ph-heart"></i><span>Wishlist</span></a>
+              <a class="nav-item"><i class="ph ph-user"></i><span>Profile</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="page-preview-label">Home Feed</div>
+    </div>
+
+    <!-- ══════════════════════ PAGE 3 — SEARCH ══════════════════════ -->
+    <div class="page-preview">
+      <div class="phone-mockup">
+        <div class="phone-notch"></div>
+        <div class="phone-content">
+          <div class="app-shell">
+            <div style="background:var(--bg-primary);padding:calc(var(--space-3) + 28px) var(--space-4) var(--space-3);border-bottom:1px solid var(--border-primary);">
+              <div class="search-input-bar">
+                <i class="ph ph-magnifying-glass" style="color:var(--font-placeholder);"></i>
+                <input type="search" placeholder="Search products..." />
+                <i class="ph ph-x-circle" style="color:var(--font-placeholder);"></i>
+              </div>
+            </div>
+
+            <div class="app-screen" style="padding-bottom:var(--bottom-nav-h);">
+              <!-- Recent -->
+              <div style="padding:var(--space-4);">
+                <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:var(--space-3);">
+                  <span class="home-section-title">Recent Searches</span>
+                  <a href="#" style="font-size:var(--fs-xs);color:var(--color-error-500);font-weight:var(--fw-medium);text-decoration:none;">Clear all</a>
+                </div>
+                <div style="display:flex;flex-wrap:wrap;gap:var(--space-2);">
+                  <span class="recent-chip"><i class="ph ph-clock"></i> Air Max</span>
+                  <span class="recent-chip"><i class="ph ph-clock"></i> Headphones</span>
+                  <span class="recent-chip"><i class="ph ph-clock"></i> iPhone 16</span>
+                  <span class="recent-chip"><i class="ph ph-clock"></i> Smart Watch</span>
+                </div>
+              </div>
+
+              <!-- Trending -->
+              <div style="padding:0 var(--space-4) var(--space-4);border-top:1px solid var(--border-primary);margin-top:var(--space-2);">
+                <div style="padding-top:var(--space-4);margin-bottom:var(--space-3);">
+                  <span class="home-section-title">Trending</span>
+                </div>
+                <div class="trending-item">
+                  <div class="trending-rank">1</div>
+                  <div style="flex:1;"><div style="font-size:var(--fs-sm);font-weight:var(--fw-medium);color:var(--font-primary);">iPhone 16 Pro</div><div style="font-size:var(--fs-xs);color:var(--font-secondary);">24.5k searches</div></div>
+                  <i class="ph ph-trending-up" style="color:var(--color-success-500);"></i>
+                </div>
+                <div class="trending-item">
+                  <div class="trending-rank">2</div>
+                  <div style="flex:1;"><div style="font-size:var(--fs-sm);font-weight:var(--fw-medium);color:var(--font-primary);">Nike Air Max 270</div><div style="font-size:var(--fs-xs);color:var(--font-secondary);">18.2k searches</div></div>
+                  <i class="ph ph-trending-up" style="color:var(--color-success-500);"></i>
+                </div>
+                <div class="trending-item">
+                  <div class="trending-rank">3</div>
+                  <div style="flex:1;"><div style="font-size:var(--fs-sm);font-weight:var(--fw-medium);color:var(--font-primary);">Sony WH-1000XM5</div><div style="font-size:var(--fs-xs);color:var(--font-secondary);">12.1k searches</div></div>
+                  <i class="ph ph-minus" style="color:var(--font-placeholder);"></i>
+                </div>
+                <div class="trending-item" style="border-bottom:none;">
+                  <div class="trending-rank">4</div>
+                  <div style="flex:1;"><div style="font-size:var(--fs-sm);font-weight:var(--fw-medium);color:var(--font-primary);">MacBook Air M3</div><div style="font-size:var(--fs-xs);color:var(--font-secondary);">10.8k searches</div></div>
+                  <i class="ph ph-trending-down" style="color:var(--color-error-500);"></i>
+                </div>
+              </div>
+
+              <!-- Filter -->
+              <div style="border-top:1px solid var(--border-primary);">
+                <div class="filter-bar">
+                  <button class="filter-chip active">All</button>
+                  <button class="filter-chip">Electronics</button>
+                  <button class="filter-chip">Fashion</button>
+                  <button class="filter-chip">Sports</button>
+                  <button class="filter-chip">Books</button>
+                </div>
+                <div class="product-grid" style="padding-top:0;">
+                  <div class="card">
+                    <div class="card-image" style="font-size:2rem;height:90px;"><i class="ph ph-headphones"></i></div>
+                    <div class="card-body" style="padding:var(--space-3);">
+                      <div class="card-title" style="font-size:var(--fs-xs);">Noise XB500</div>
+                      <div class="card-price" style="margin-top:var(--space-1);"><span class="card-price-current" style="font-size:var(--fs-sm);">$79</span></div>
+                    </div>
+                  </div>
+                  <div class="card">
+                    <div class="card-image" style="font-size:2rem;height:90px;background:var(--color-secondary-50);"><i class="ph ph-watch" style="color:var(--color-secondary-400);"></i></div>
+                    <div class="card-body" style="padding:var(--space-3);">
+                      <div class="card-title" style="font-size:var(--fs-xs);">Smart Watch</div>
+                      <div class="card-price" style="margin-top:var(--space-1);"><span class="card-price-current" style="font-size:var(--fs-sm);">$299</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="bottom-nav" style="position:relative;height:var(--bottom-nav-h);">
+              <a class="nav-item"><i class="ph ph-house"></i><span>Home</span></a>
+              <a class="nav-item active"><i class="ph-bold ph-magnifying-glass"></i><span>Search</span></a>
+              <a class="nav-item"><i class="ph ph-shopping-cart"></i><span>Cart</span></a>
+              <a class="nav-item"><i class="ph ph-heart"></i><span>Wishlist</span></a>
+              <a class="nav-item"><i class="ph ph-user"></i><span>Profile</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="page-preview-label">Search</div>
+    </div>
+
+    <!-- ══════════════════════ PAGE 4 — CART ══════════════════════ -->
+    <div class="page-preview">
+      <div class="phone-mockup">
+        <div class="phone-notch"></div>
+        <div class="phone-content">
+          <div class="app-shell">
+            <div class="top-bar" style="position:relative;padding-top:calc(var(--space-3) + 28px);">
+              <div class="top-bar-left"></div>
+              <div class="top-bar-title">My Cart</div>
+              <div class="top-bar-right"><span class="badge badge-primary">2 items</span></div>
+            </div>
+
+            <div class="app-screen">
+              <div style="padding:var(--space-4);display:flex;flex-direction:column;gap:var(--space-3);">
+                <!-- Cart items -->
+                <div class="cart-item">
+                  <div class="cart-item-img"><i class="ph ph-headphones"></i></div>
+                  <div class="cart-item-info">
+                    <div class="cart-item-name">Noise XB500 Wireless</div>
+                    <div class="cart-item-meta">Color: Black · BT 5.3</div>
+                    <div class="cart-item-price">$79.00</div>
+                    <div class="qty-control">
+                      <button class="qty-btn"><i class="ph ph-minus"></i></button>
+                      <span class="qty-value">1</span>
+                      <button class="qty-btn"><i class="ph ph-plus"></i></button>
+                      <button class="btn btn-ghost btn-icon btn-sm" style="width:28px;height:28px;margin-left:auto;color:var(--color-error-500);"><i class="ph ph-trash"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="cart-item">
+                  <div class="cart-item-img" style="background:var(--color-secondary-50);"><i class="ph ph-watch" style="color:var(--color-secondary-400);"></i></div>
+                  <div class="cart-item-info">
+                    <div class="cart-item-name">Smart Watch X1 Pro</div>
+                    <div class="cart-item-meta">Color: Silver · 44mm</div>
+                    <div class="cart-item-price">$299.00</div>
+                    <div class="qty-control">
+                      <button class="qty-btn"><i class="ph ph-minus"></i></button>
+                      <span class="qty-value">1</span>
+                      <button class="qty-btn"><i class="ph ph-plus"></i></button>
+                      <button class="btn btn-ghost btn-icon btn-sm" style="width:28px;height:28px;margin-left:auto;color:var(--color-error-500);"><i class="ph ph-trash"></i></button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Promo -->
+                <div class="promo-bar">
+                  <div class="input-field-wrap" style="flex:1;">
+                    <span class="input-prefix"><i class="ph ph-tag"></i></span>
+                    <input class="input-field" type="text" placeholder="Promo code" />
+                  </div>
+                  <button class="btn btn-outline btn-md" style="white-space:nowrap;">Apply</button>
+                </div>
+
+                <!-- Summary -->
+                <div class="order-summary">
+                  <div class="summary-title">Order Summary</div>
+                  <div class="summary-row"><span class="summary-label">Subtotal (2 items)</span><span class="summary-value">$378.00</span></div>
+                  <div class="summary-row"><span class="summary-label">Shipping</span><span class="summary-value" style="color:var(--color-success-500);">Free</span></div>
+                  <div class="summary-row"><span class="summary-label">Tax (7.5%)</span><span class="summary-value">$28.35</span></div>
+                  <div class="summary-row summary-total"><span class="summary-label">Total</span><span class="summary-value">$406.35</span></div>
+                </div>
+
+                <button class="btn btn-primary btn-lg btn-full"><i class="ph ph-lock"></i> Proceed to Checkout</button>
+              </div>
+            </div>
+
+            <div class="bottom-nav" style="position:relative;height:var(--bottom-nav-h);">
+              <a class="nav-item"><i class="ph ph-house"></i><span>Home</span></a>
+              <a class="nav-item"><i class="ph ph-magnifying-glass"></i><span>Search</span></a>
+              <a class="nav-item active"><i class="ph-bold ph-shopping-cart"></i><span class="nav-badge">2</span><span>Cart</span></a>
+              <a class="nav-item"><i class="ph ph-heart"></i><span>Wishlist</span></a>
+              <a class="nav-item"><i class="ph ph-user"></i><span>Profile</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="page-preview-label">Cart</div>
+    </div>
+
+    <!-- ══════════════════════ PAGE 5 — ORDER SUCCESS ══════════════════════ -->
+    <div class="page-preview">
+      <div class="phone-mockup">
+        <div class="phone-notch"></div>
+        <div class="phone-content">
+          <div style="min-height:100%;background:var(--bg-primary);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:var(--space-8) var(--space-6);text-align:center;gap:var(--space-5);">
+            <div style="width:96px;height:96px;border-radius:var(--radius-full);background:var(--color-success-50);display:flex;align-items:center;justify-content:center;font-size:3rem;color:var(--color-success-500);border:4px solid var(--color-success-100);">
+              <i class="ph ph-check-circle"></i>
+            </div>
+            <div>
+              <h2 style="font-family:var(--font-heading);font-size:var(--fs-2xl);font-weight:var(--fw-bold);color:var(--font-primary);margin-bottom:var(--space-2);">Order Placed!</h2>
+              <p style="font-size:var(--fs-sm);color:var(--font-secondary);">Your order #ORD-9204 has been confirmed and is being processed.</p>
+            </div>
+
+            <!-- Order card -->
+            <div style="width:100%;background:var(--bg-secondary);border-radius:var(--radius-2xl);padding:var(--space-4);text-align:left;">
+              <div style="display:flex;flex-direction:column;gap:var(--space-2);">
+                <div style="display:flex;justify-content:space-between;"><span style="font-size:var(--fs-xs);color:var(--font-secondary);">Order ID</span><span style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);">#ORD-9204</span></div>
+                <div style="display:flex;justify-content:space-between;"><span style="font-size:var(--fs-xs);color:var(--font-secondary);">Total Paid</span><span style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);color:var(--color-primary-500);">$406.35</span></div>
+                <div style="display:flex;justify-content:space-between;"><span style="font-size:var(--fs-xs);color:var(--font-secondary);">Estimated Delivery</span><span style="font-size:var(--fs-xs);font-weight:var(--fw-semibold);">Apr 25–28, 2026</span></div>
+              </div>
+            </div>
+
+            <!-- Stepper -->
+            <div class="stepper" style="width:100%;">
+              <div class="step completed"><div class="step-circle"><i class="ph ph-check" style="font-size:12px;"></i></div><span class="step-label">Placed</span></div>
+              <div class="step active"><div class="step-circle"><i class="ph ph-gear" style="font-size:12px;"></i></div><span class="step-label">Processing</span></div>
+              <div class="step"><div class="step-circle">3</div><span class="step-label">Shipped</span></div>
+              <div class="step"><div class="step-circle">4</div><span class="step-label">Delivered</span></div>
+            </div>
+
+            <div style="display:flex;flex-direction:column;gap:var(--space-3);width:100%;">
+              <button class="btn btn-primary btn-md btn-full"><i class="ph ph-package"></i> Track Order</button>
+              <button class="btn btn-outline btn-md btn-full"><i class="ph ph-storefront"></i> Continue Shopping</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="page-preview-label">Order Success</div>
+    </div>
+
+  </div><!-- end pages-grid -->
+
+</div>
+<script src="pages.js"></script>
+</body>
+</html>
